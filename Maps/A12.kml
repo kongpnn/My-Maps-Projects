@@ -1,0 +1,2012 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>A12</name>
+    <description/>
+    <Style id="icon-1899-DB4436-labelson-nodesc">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>Kast</name>
+      <Placemark>
+        <name>A12 10.350 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.430447,52.051547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 10.850 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.437713,52.050981,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 11.300 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.444203,52.050551,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 11.720 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.450325,52.050102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 12.260 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.458312,52.049598,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 12.550 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.462457,52.049347,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 12.860 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.466929,52.049089,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 13.040 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.469494,52.0489,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 13.450 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.475941,52.04828,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 13.485 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.47593,52.048283,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 13.780 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.480139,52.048014,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 14.100 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.48494,52.047737,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 14.610 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.492306,52.047184,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 14.825 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.495442,52.046856,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.180 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.500553,52.046324,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.770 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.508714,52.04477,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.050 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.512497,52.04369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.484 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.51808,52.041851,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.600 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.52052,52.041182,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.050 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.52528,52.040006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.430 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.530593,52.038277,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.650 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.533828,52.038046,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.910 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537289,52.037035,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 18.400 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.544185,52.035826,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 18.940 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.551377,52.033801,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19.000 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.551858,52.033165,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19.650 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.560945,52.031476,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.000 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.325798,52.084883,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.143 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.32679,52.0836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.310 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.328561,52.082531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.535 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.330764,52.081113,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.775 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.333235,52.079909,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 20.150 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.567671,52.029672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 20.870 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.577623,52.027682,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 21.380 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.584305,52.025595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 21.980 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.592203,52.023323,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 22.580 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.600371,52.021502,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 23.050 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.606841,52.020189,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 23.460 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.612748,52.0199,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 24.060 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.621487,52.019655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 24.560 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.628793,52.019722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 25.150 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.637481,52.019922,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 25.700</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.645412,52.020498,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.260 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.653289,52.021794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.420 h</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.655327,52.022794,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.700 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.659102,52.023563,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.800 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.660702,52.023543,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.883 h</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.660343,52.024108,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.150 Li AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.664418,52.024815,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.155 Re AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.66441,52.024811,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.410 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.667961,52.02576,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.500 Re AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.669029,52.026035,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.720 Li AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.67214,52.02685,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.810 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.673477,52.026944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.950 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.674974,52.027827,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.150 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.677619,52.028564,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.150 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.677983,52.028103,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.550 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.683286,52.029521,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.570 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.682937,52.030354,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.850 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.687029,52.030828,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.250 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.691749,52.033088,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.350 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.691927,52.034313,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.800 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.697957,52.036181,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.940 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.698607,52.037589,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 3.075 Li AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.335696,52.077608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 3.440 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.339379,52.075044,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 3.550 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.34011,52.073852,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 3.650 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.341747,52.073672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 30.350 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.70428,52.039374,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 30.450 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.704409,52.040471,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 30.900 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.709994,52.042788,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 30.950 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.709318,52.043627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 31.385 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.714127,52.046208,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 31.500 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.71405,52.047584,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 31.985 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.719235,52.050466,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 31.990 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.718259,52.051136,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 32.530 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.723126,52.055092,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 32.580 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.724438,52.054804,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 32.900 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.726563,52.057761,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.050 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.72873,52.058089,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.425 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.731351,52.061162,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.450 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.732678,52.060831,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.750 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.734796,52.063219,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.950 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.737806,52.063666,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.300 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.741433,52.065786,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.440 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.743545,52.065516,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.835</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.748868,52.067389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.960 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.750563,52.066664,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 35.480 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.757862,52.067411,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 35.480 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.757529,52.066644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 35.900 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.764056,52.067031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 35.900 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.763964,52.066315,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 36.480 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.772566,52.066608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 36.530 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.773145,52.065837,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.060 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.779761,52.066234,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.080 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.780754,52.065385,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.590 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.788486,52.064944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.800 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.79091,52.065654,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 38.125 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.79627,52.064512,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 38.550 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.80212,52.065016,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 38.725 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.80493,52.063992,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.250 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.812357,52.064768,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.320 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.813644,52.063908,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.691 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.818496,52.065583,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.800 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.820542,52.064938,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 4.060 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.346329,52.071343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 4.315 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.349617,52.070157,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 4.645 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.353996,52.069086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.165 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.825011,52.066847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.600 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.83153,52.067365,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.650 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.831779,52.068256,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 41.240 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.840089,52.069769,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 41.325 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.841514,52.069153,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 41.825 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.848876,52.070138,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.025 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.851712,52.069276,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.580 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.859896,52.070112,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.725 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.861806,52.069234,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 43.040 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.866587,52.070075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 43.450 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.872815,52.070064,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 43.450 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.872253,52.069163,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 43.900 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.879722,52.070046,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 44.106 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.882131,52.069106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 44.700 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.890838,52.070059,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 44.706 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.89096,52.069353,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.119 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.363914,52.054185,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.225 Li AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.36098,52.06638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.430 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.363512,52.065153,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.503 u</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.367569,52.057009,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.505 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.364783,52.065434,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.670 Re Spoor</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.366609,52.064193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>a12 5.796u</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.370573,52.058928,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.840 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369281,52.063977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.915 r</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369776,52.063149,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.145 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.373049,52.062642,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.300 u</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.372284,52.060697,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.370 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.376182,52.06212,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.500 u</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.378367,52.061932,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.595 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.37876,52.060729,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.780 u</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.381755,52.060572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.855 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.382257,52.059797,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 7.420 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.388793,52.057433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 7.895 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.396512,52.055306,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 8.390 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.402567,52.053942,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 8.850 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.408725,52.053129,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 8.975 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.410627,52.052979,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 9.395 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.416637,52.052501,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 9.880 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.423673,52.052062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 14.415 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.48942,52.047436,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.630 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.506539,52.045207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19.325 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.556504,52.032507,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 20.510 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.572608,52.028629,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 22.820 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.603558,52.020832,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.930 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.686862,52.031907,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.650 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.695079,52.035897,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 32.900 a DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.72738,52.056981,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 33.175 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.728926,52.059556,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 35.165 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.752231,52.067627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.425 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.784842,52.065978,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 38.150 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.796344,52.065341,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 38.900 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.807341,52.064783,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.650 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.818427,52.064482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.110 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.824655,52.065718,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.250 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.826121,52.067234,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.950 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.836167,52.068385,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 41.700 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.846654,52.069264,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.200 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.854226,52.070127,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.350 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.856413,52.069249,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 43.100 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.867689,52.069135,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 44.350 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.886008,52.070043,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.182 u DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.365312,52.054953,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 8.715 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.407008,52.053345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 1.815 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.323424,52.085625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 11.400 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.445654,52.050529,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 12.420 ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.460533,52.04949,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 13.500 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.475867,52.048301,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 14.610 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.492144,52.047192,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.700 ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.508598,52.045374,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.100 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.513847,52.04329,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.800 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.523236,52.040488,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.950 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538059,52.037339,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 18.570 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.546571,52.035256,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19.800 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.563055,52.03095,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 2.550 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.330516,52.081015,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 21.000 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.579297,52.027561,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 22.800 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.603612,52.020828,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 23.700 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.615999,52.020084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 25.500 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.642458,52.020195,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.000 ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.662307,52.025035,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.400 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.692845,52.034335,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 32.500 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.723078,52.054463,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.700 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.748105,52.06619,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.200 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.782076,52.065772,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 39.900 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.8219,52.065627,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 4.162 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.347797,52.071332,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 40.000 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.822031,52.065681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.300 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.855711,52.069665,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.300 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.855693,52.069615,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 7.950 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.39659,52.055534,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.050 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.358691,52.067382,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.225 Li RP VKM</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.361025,52.066367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.505 RP L VKM</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.3648,52.065208,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.648 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.366817,52.064723,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.000 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.498088,52.046562,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.680 Re RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.507217,52.044681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 15.980 Re RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.511218,52.043659,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 16.500 Re RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.517653,52.041538,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.660 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.534115,52.038002,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 17.860 Re RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536583,52.037175,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19.500 Re RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.558701,52.03162,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 24.560 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.628644,52.020079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 26.810 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.660678,52.02399,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.180 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.677811,52.028632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 27.800 Re SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.673342,52.026896,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 29.400 Li RP</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.692783,52.03479,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 34.835 Re SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.749017,52.066509,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.710 u SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369738,52.058295,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.875 Li SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369894,52.063835,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.900 Re SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369849,52.063133,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.295 r SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.37238,52.060783,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 7.030 Li SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.384897,52.059059,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 42.200 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.883494,52.070045,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
