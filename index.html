@@ -1,0 +1,2442 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Leaflet Map Complete</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <style>
+        :root {
+            --layer-col: 94px;
+            --ui-font: 'Inter', 'Noto Sans Thai', 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: var(--ui-font);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* every control Leaflet draws uses the same face as the rest of the page */
+        .leaflet-container,
+        .leaflet-control-layers,
+        .leaflet-popup-content,
+        .custom-controls,
+        .cluster-controls-box,
+        .marker-label,
+        #zoom-indicator,
+        button, input {
+            font-family: var(--ui-font);
+        }
+        #map { height: 100%; width: 100%; z-index: 1; }
+
+        /* Parked as a pill at the top middle; it drops toward the centre of the
+           screen and grows while you type, the way a phone search does. */
+        .top-center-wrapper {
+            position: absolute;
+            top: 12px;
+            left: calc(50% - 120px);
+            width: 240px;
+            z-index: 1000;
+            display: flex;
+            pointer-events: auto;
+            transition: top 0.3s cubic-bezier(0.22, 0.61, 0.36, 1),
+                        left 0.3s cubic-bezier(0.22, 0.61, 0.36, 1),
+                        width 0.3s cubic-bezier(0.22, 0.61, 0.36, 1);
+        }
+
+        .top-center-wrapper.is-expanded {
+            top: 19vh;
+            left: calc(50% - 170px);
+            width: 340px;
+        }
+
+        .custom-controls {
+            background: transparent;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            pointer-events: auto;
+        }
+
+        .cluster-controls-box {
+            position: relative;
+            width: 44px;
+            pointer-events: auto;
+        }
+
+        .cluster-btn {
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            border: none;
+            border-radius: 5px;
+            background: #fff;
+            color: #3c4257;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            font-family: inherit;
+        }
+
+        .cluster-btn:hover { background: #f4f4f4; }
+        .cluster-btn.is-on { background: #1a73e8; color: #fff; }
+        .cluster-btn svg { width: 17px; height: 17px; display: block; }
+
+        #cluster-radius-value {
+            font-size: 10px;
+            font-weight: 700;
+            line-height: 1;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .cluster-popover {
+            position: absolute;
+            right: 52px;
+            bottom: 0;
+            width: 190px;
+            padding: 12px 14px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 6px 24px -8px rgba(16,24,40,0.45);
+            display: none;
+        }
+
+        .cluster-popover.is-open { display: block; }
+
+        .cluster-popover-title {
+            font-size: 11px;
+            font-weight: 600;
+            color: #5a5f67;
+            margin-bottom: 8px;
+        }
+
+        .cluster-popover input[type="range"] {
+            -webkit-appearance: auto;
+            appearance: auto;
+            width: 100%;
+            height: auto;
+            margin: 0;
+            cursor: pointer;
+        }
+
+        #zoom-indicator {
+            position: absolute;
+            top: 10px;
+            right: 70px;
+            z-index: 1000;
+            background: white;
+            padding: 5px 12px;
+            border-radius: 4px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            font-weight: bold;
+            font-size: 14px;
+            color: #333;
+            pointer-events: none;
+        }
+
+        /* reel: 3 rows above (102px) + search bar (40px) + 4 rows below (136px) = 278px tall */
+        .search-box {
+            position: relative;
+            width: 100%;
+            min-height: 278px;
+        }
+
+        .top-center-wrapper:not(.is-expanded) .search-box {
+            min-height: 40px;
+        }
+
+        .reel-container {
+            display: flex;
+            position: relative;
+            width: calc(100% - 36px);
+            margin: 0 18px;
+            height: 278px;
+            background: rgba(250, 250, 249, 0.30);
+            -webkit-backdrop-filter: blur(5px) saturate(112%);
+            backdrop-filter: blur(5px) saturate(112%);
+            border: 1px solid rgba(55, 60, 70, 0.30);
+            border-radius: 20px;
+            box-sizing: border-box;
+            overflow: hidden;
+            touch-action: none;
+            user-select: none;
+            -webkit-user-select: none;
+            box-shadow: 0 10px 28px -16px rgba(16,24,40,0.45);
+            transition: height 0.3s cubic-bezier(0.22, 0.61, 0.36, 1),
+                        border-radius 0.3s ease;
+        }
+
+        /* collapsed: only the bar is left, as a small pill */
+        .top-center-wrapper:not(.is-expanded) .reel-container {
+            display: none;
+        }
+
+        .top-center-wrapper:not(.is-expanded) .reel-track,
+        .top-center-wrapper:not(.is-expanded) .reel-fade,
+        .top-center-wrapper:not(.is-expanded) .reel-empty {
+            display: none;
+        }
+
+        .top-center-wrapper:not(.is-expanded) .fixed-search-bar {
+            top: 0;
+            background: rgba(255, 255, 255, 0.95);
+        }
+
+        .top-center-wrapper:not(.is-expanded) #searchInput {
+            text-align: left;
+            font-weight: 600;
+        }
+
+        /* rows fade out towards the edges so the list reads as a wheel */
+        .reel-fade {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 15px;
+            z-index: 5;
+            pointer-events: none;
+        }
+
+        .reel-fade-top {
+            top: 0;
+            background: linear-gradient(to bottom, rgba(255,255,255,0.22), rgba(255,255,255,0));
+        }
+
+        .reel-fade-bottom {
+            bottom: 0;
+            background: linear-gradient(to top, rgba(255,255,255,0.22), rgba(255,255,255,0));
+        }
+
+        .fixed-search-bar {
+            position: absolute;
+            top: 102px;
+            left: 0;
+            right: 0;
+            height: 40px;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            padding: 0 8px 0 0;
+            background: rgba(255, 255, 255, 0.10);
+            border: 1.5px solid rgba(45, 50, 60, 0.6);
+            border-radius: 999px;
+            box-shadow: 0 4px 14px -8px rgba(16,24,40,0.5);
+            box-sizing: border-box;
+            pointer-events: auto;
+            transition: top 0.3s cubic-bezier(0.22, 0.61, 0.36, 1),
+                        background-color 0.16s ease,
+                        border-color 0.16s ease,
+                        box-shadow 0.16s ease;
+        }
+
+        .fixed-search-bar.is-focused {
+            background: rgba(255, 255, 255, 0.26);
+            border-color: rgba(30, 34, 42, 0.9);
+            box-shadow: 0 0 0 3px rgba(60, 66, 78, 0.14),
+                        0 4px 14px -8px rgba(16,24,40,0.5);
+        }
+
+        .search-icon {
+            flex: 0 0 auto;
+            width: 16px;
+            height: 16px;
+            color: #6b7079;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-icon svg { width: 16px; height: 16px; display: block; }
+
+        #searchInput {
+            font-variant-numeric: tabular-nums;
+            flex: 1 1 auto;
+            min-width: 0;
+            height: 100%;
+            padding: 4px 2px;
+            border: none;
+            outline: none;
+            box-sizing: border-box;
+            font-size: 15px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            text-align: center;
+            background: transparent;
+            color: #111827;
+        }
+
+        #searchInput::placeholder {
+            font-weight: 500;
+            color: #98a2b3;
+            letter-spacing: 0;
+        }
+
+        .search-count {
+            flex: 0 0 auto;
+            font-size: 11px;
+            font-weight: 700;
+            color: #5a5f67;
+            background: rgba(60, 66, 78, 0.10);
+            border-radius: 999px;
+            padding: 2px 8px;
+            min-width: 22px;
+            text-align: center;
+            visibility: hidden;
+        }
+
+        .search-count.is-visible { visibility: visible; }
+
+        .clear-search-btn {
+            flex: 0 0 auto;
+            width: 22px;
+            height: 22px;
+            border: none;
+            border-radius: 50%;
+            background: transparent;
+            color: #6b7280;
+            font-size: 17px;
+            line-height: 1;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 0;
+        }
+
+        .clear-search-btn:hover { background: #dfe6f5; color: #111827; }
+        .clear-search-btn.is-visible { display: flex; }
+
+        /* tap this instead of pressing Enter - handy on a phone */
+        .go-search-btn {
+            flex: 0 0 auto;
+            width: 30px;
+            height: 30px;
+            margin-left: 2px;
+            padding: 0;
+            border: none;
+            border-radius: 50%;
+            background: #2b3039;
+            color: #fff;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .go-search-btn svg { width: 16px; height: 16px; display: block; }
+        .go-search-btn:hover { background: #151a21; }
+        .go-search-btn:active { transform: scale(0.94); }
+        .go-search-btn:disabled { background: #c6cad1; cursor: default; }
+
+        /* two wheels side by side: the project on the left, its pins on the right */
+        .reel-col {
+            position: relative;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .reel-col-layers {
+            flex: 0 0 var(--layer-col);
+            border-right: 1px solid rgba(45, 50, 60, 0.22);
+        }
+
+        .reel-col-pins {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .bar-layer {
+            flex: 0 0 calc(var(--layer-col) + 10px);
+            padding: 0 6px;
+            box-sizing: border-box;
+            text-align: center;
+            font-size: 13px;
+            font-weight: 700;
+            color: #15181d;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .bar-divider {
+            flex: 0 0 1px;
+            height: 22px;
+            background: rgba(45, 50, 60, 0.3);
+            margin-right: 4px;
+        }
+
+        .reel-track {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 0;
+            will-change: transform;
+            z-index: 1;
+        }
+
+        .reel-row {
+            font-variant-numeric: tabular-nums;
+            height: 34px;
+            line-height: 34px;
+            padding: 0 12px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 14px;
+            color: #2b2f36;
+            text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85);
+            cursor: pointer;
+            box-sizing: border-box;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            border-top: 1px solid rgba(45, 50, 60, 0.13);
+            transition: transform 0.18s cubic-bezier(0.22, 0.61, 0.36, 1),
+                        color 0.12s ease,
+                        background-color 0.12s ease;
+        }
+
+        .reel-col-layers .reel-row {
+            font-size: 13px;
+            padding: 0 6px;
+        }
+
+        .reel-row .row-layer {
+            color: #5d636c;
+            font-size: 12px;
+            font-weight: 500;
+            margin-left: 6px;
+        }
+
+        .reel-row:hover {
+            background-color: rgba(255, 255, 255, 0.55);
+            color: #1f2937;
+        }
+
+        .reel-row.is-active {
+            font-weight: 700;
+            font-size: 16px;
+            color: #11141a;
+            letter-spacing: 0.2px;
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.95),
+                         0 0 10px rgba(255, 255, 255, 0.75);
+        }
+
+        .reel-col-layers .reel-row.is-active { font-size: 15px; }
+
+        /* While typing, the typed text owns the capsule and the row behind it
+           steps aside. While scrolling, the row owns it and the input fades. */
+        .top-center-wrapper.is-expanded.is-typing .reel-col-pins .reel-row.is-active {
+            visibility: hidden;
+        }
+
+        .top-center-wrapper.is-expanded:not(.is-typing) #searchInput {
+            color: transparent;
+        }
+
+        .top-center-wrapper.is-expanded:not(.is-typing) #searchInput::placeholder {
+            color: transparent;
+        }
+
+        .reel-row.is-active .row-layer { color: #6b7079; }
+
+        .reel-empty {
+            position: absolute;
+            top: 185px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 13px;
+            color: #98a2b3;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .add-layer-btn {
+            margin-top: 6px;
+            padding: 6px 8px;
+            background-color: #28a745;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .add-layer-btn:hover {
+            background-color: #218838;
+        }
+
+        .leaflet-touch .leaflet-bar a {
+            width: 44px !important;
+            height: 44px !important;
+            line-height: 44px !important;
+        }
+
+        .leaflet-bar {
+            width: 44px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+            border: none;
+        }
+
+        .custom-zoom-btn {
+            background: #fff;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            width: 100%;
+            height: 44px;
+            line-height: normal;
+            text-align: center;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 20px;
+            color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-sizing: border-box;
+            padding: 0;
+        }
+
+        .custom-zoom-btn:last-child {
+            border-bottom: none;
+        }
+
+        .custom-zoom-btn:hover {
+            background-color: #f4f4f4;
+        }
+
+        .custom-zoom-btn.is-active {
+            color: #1a73e8;
+            background-color: #e8f0fe;
+        }
+
+        .custom-zoom-btn.is-searching {
+            color: #999;
+        }
+
+        /* live location */
+        .user-location-icon { background: none; border: none; }
+
+        .user-location-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #1a73e8;
+            border: 3px solid #fff;
+            box-sizing: border-box;
+            box-shadow: 0 0 0 1px rgba(0,0,0,0.35);
+        }
+
+        .leaflet-control-layers {
+            box-shadow: 0 0 10px rgba(0,0,0,0.3) !important;
+            border: none !important;
+            border-radius: 5px !important;
+        }
+
+        .leaflet-control-layers-toggle {
+            width: 44px !important;
+            height: 44px !important;
+        }
+
+        .copy-gmaps-btn {
+            margin-top: 8px;
+            padding: 8px 10px;
+            background-color: #1a73e8;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            width: 100%;
+        }
+
+        .copy-gmaps-btn:hover {
+            background-color: #1558b0;
+        }
+
+        /* popup details */
+        .pin-popup { min-width: 180px; }
+
+        .pin-detail-table {
+            border-collapse: collapse;
+            margin-top: 6px;
+            width: 100%;
+            font-size: 12px;
+        }
+
+        .pin-detail-table th {
+            text-align: left;
+            padding: 2px 8px 2px 0;
+            color: #666;
+            font-weight: bold;
+            white-space: nowrap;
+            vertical-align: top;
+        }
+
+        .pin-detail-table td {
+            padding: 2px 0;
+            color: #111;
+            word-break: break-word;
+        }
+
+        .pin-detail-desc {
+            margin-top: 6px;
+            font-size: 12px;
+            color: #333;
+            line-height: 1.4;
+            word-break: break-word;
+        }
+
+        .pin-detail-desc img { max-width: 100%; height: auto; }
+        .pin-detail-desc table { border-collapse: collapse; font-size: 12px; }
+        .pin-detail-desc td, .pin-detail-desc th { padding: 2px 6px 2px 0; }
+
+        .pin-detail-empty {
+            margin-top: 6px;
+            font-size: 12px;
+            color: #999;
+        }
+
+        .leaflet-popup-content {
+            max-height: 320px;
+            overflow-y: auto;
+            margin: 10px 12px;
+        }
+
+        .marker-label {
+            font-variant-numeric: tabular-nums;
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid #aaa;
+            border-radius: 3px;
+            padding: 2px 6px;
+            font-size: 10px;
+            font-weight: bold;
+            color: #333;
+            white-space: nowrap;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+            cursor: pointer;
+        }
+        .leaflet-tooltip-top:before {
+            border-top-color: rgba(255, 255, 255, 0.85);
+        }
+
+        /* PDOK aerial photos come out flat and a little hazy - brighten them,
+           add contrast and colour so roads and verges stand out */
+        .pdok-photo {
+            filter: brightness(1.08) contrast(1.18) saturate(1.25);
+        }
+
+        /* labels are hidden when zoomed far out, so thousands of pins stay smooth */
+        .hide-labels .marker-label { display: none !important; }
+
+        /* all the map tools live in one column at the bottom right,
+           every button the same 44px square so the stack lines up */
+        .bottom-left-wrapper {
+            position: fixed !important;
+            bottom: 28px !important;
+            right: 10px !important;
+            left: auto !important;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 8px;
+            pointer-events: none;
+        }
+
+        .right-stack-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 8px;
+            pointer-events: none;
+        }
+
+        body.controls-hidden .hideable-controls {
+            display: none !important;
+        }
+
+        .leaflet-control {
+            pointer-events: auto;
+            margin: 0 !important;
+        }
+
+        .locate-bar { pointer-events: auto; }
+
+        .controls-toggle-btn {
+            pointer-events: auto;
+            flex: 0 0 auto;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            border: none;
+            border-radius: 5px;
+            background: #fff;
+            color: #3c4257;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        .controls-toggle-btn svg { width: 20px; height: 20px; display: block; }
+        .controls-toggle-btn:hover { background: #f4f4f4; }
+        .controls-toggle-btn.is-on { background: #1a73e8; color: #fff; }
+
+
+
+        .leaflet-layers-kml-section {
+            margin-top: 6px;
+            padding-top: 6px;
+            border-top: 1px solid #ddd;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            min-width: 170px;
+        }
+
+        .leaflet-layers-kml-title {
+            font-weight: bold;
+            font-size: 12px;
+            color: #333;
+            margin-bottom: 2px;
+        }
+
+        .selected-marker {
+            outline: 3px solid #ff0000 !important;
+            outline-offset: 1px;
+            border-radius: 50%;
+            z-index: 1000 !important;
+        }
+
+        @media (max-width: 600px) {
+            .top-center-wrapper {
+                top: 12px;
+                left: 15vw;
+                width: 70vw;
+            }
+
+            .top-center-wrapper.is-expanded {
+                top: 5vh;
+                left: 4vw;
+                width: 92vw;
+            }
+
+            .custom-controls {
+                width: 100% !important;
+                max-width: none !important;
+                box-sizing: border-box !important;
+                padding: 0 !important;
+            }
+
+            /* hide the zoom bar on touch devices but keep the locate button */
+            .leaflet-bar:not(.locate-bar) {
+                display: none !important;
+            }
+
+            .search-box {
+                width: 100% !important;
+                box-sizing: border-box !important;
+            }
+
+            .reel-row { font-size: 15px; }
+
+            .leaflet-popup-content { max-height: 50vh; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="map"></div>
+    <div id="zoom-indicator">Zoom: 8</div>
+
+    <div class="top-center-wrapper">
+        <div class="custom-controls">
+            <div class="search-box">
+                <div class="reel-container">
+                    <div class="reel-col reel-col-layers" id="layerCol">
+                        <div id="layerTrack" class="reel-track"></div>
+                    </div>
+                    <div class="reel-col reel-col-pins" id="pinCol">
+                        <div id="reelTrack" class="reel-track"></div>
+                    </div>
+                    <div class="reel-fade reel-fade-top"></div>
+                    <div class="reel-fade reel-fade-bottom"></div>
+                </div>
+                <div class="fixed-search-bar" id="searchBar">
+                    <span class="bar-layer" id="barLayer" aria-hidden="true"></span>
+                    <span class="bar-divider"></span>
+                    <input type="text" id="searchInput" placeholder="เช่น 80.800" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" inputmode="search">
+                    <span class="search-count" id="searchCount">0</span>
+                    <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="ล้างคำค้นหา">&times;</button>
+                    <button type="button" class="go-search-btn" id="goSearchBtn" aria-label="ไปที่หมุดนี้" title="ไปที่หมุดนี้">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+                            <circle cx="11" cy="11" r="7"></circle>
+                            <line x1="16.2" y1="16.2" x2="21" y2="21"></line>
+                        </svg>
+                    </button>
+                </div>
+                <input type="file" id="kmlFileInput" accept=".kml" multiple style="display: none;">
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom-left-wrapper" id="bottomLeftWrapper"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-omnivore@0.3.4/leaflet-omnivore.min.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+    <script>
+        /* ---------------- settings remembered in this browser ---------------- */
+        // Everything is wrapped in try/catch: private windows and blocked site data
+        // make localStorage throw, and the map has to keep working anyway.
+        const PREF_KEY = 'kmlMapPrefs.v1';
+
+        function loadPrefs() {
+            try {
+                const raw = localStorage.getItem(PREF_KEY);
+                return raw ? (JSON.parse(raw) || {}) : {};
+            } catch (err) {
+                return {};
+            }
+        }
+
+        let prefs = loadPrefs();
+
+        function savePrefs() {
+            try {
+                localStorage.setItem(PREF_KEY, JSON.stringify(prefs));
+            } catch (err) {
+                /* nothing we can do, and nothing that should break the map */
+            }
+        }
+
+        function setPref(key, value) {
+            prefs[key] = value;
+            savePrefs();
+        }
+
+        const GITHUB_CONFIG = {
+            owner: "kongpnn",
+            repo: "My-maps-project",
+            branch: "main",
+            folder: "Maps"
+        };
+
+        const FALLBACK_KML_FILES = [
+            { name: "A12", url: "Maps/A12.kml" },
+            { name: "A13", url: "Maps/A13.kml" },
+            { name: "A15", url: "Maps/A15.kml" },
+            { name: "A16", url: "Maps/A16.kml" },
+            { name: "A20", url: "Maps/A20.kml" },
+            { name: "A29", url: "Maps/A29.kml" },
+            { name: "A38", url: "Maps/A38.kml" },
+            { name: "DRIP", url: "Maps/DRIP.kml" },
+            { name: "PvB", url: "Maps/PvB.kml" },
+            { name: "S102", url: "Maps/S102.kml" },
+            { name: "VRI TDI", url: "Maps/VRI TDI.kml" }
+        ];
+
+        var openStreetMap = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            maxNativeZoom: 19,
+            maxZoom: 22,
+            attribution: '&copy; OpenStreetMap contributors'
+        });
+
+        // Dutch government aerial photo (PDOK / Beeldmateriaal Nederland), 8 cm per
+        // pixel - far sharper than Esri over the Netherlands, free, no key needed
+        var pdokLuchtfoto = L.tileLayer('https://service.pdok.nl/hwh/luchtfotorgb/wmts/v1_0/Actueel_orthoHR/EPSG:3857/{z}/{x}/{y}.jpeg', {
+            minZoom: 6,
+            maxNativeZoom: 21,
+            maxZoom: 22,
+            detectRetina: true,
+            className: 'pdok-photo',
+            attribution: 'Luchtfoto &copy; <a href="https://www.pdok.nl" target="_blank" rel="noopener">PDOK</a> / Beeldmateriaal Nederland'
+        });
+
+        // Dutch government street map (PDOK BRT Achtergrondkaart), the NL
+        // counterpart of OpenStreetMap
+        var pdokKaart = L.tileLayer('https://service.pdok.nl/kadaster/brt-achtergrondkaart/wmts/v2_0/standaard/EPSG:3857/{z}/{x}/{y}.png', {
+            minZoom: 6,
+            maxNativeZoom: 19,
+            maxZoom: 22,
+            attribution: 'Kaart &copy; <a href="https://www.pdok.nl" target="_blank" rel="noopener">PDOK</a> / Kadaster'
+        });
+
+        var esriSatellite = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+            maxNativeZoom: 19,
+            maxZoom: 22,
+            detectRetina: true,
+            attribution: 'Tiles &copy; Esri'
+        });
+
+        var map = L.map('map', {
+            center: [52.0859, 4.8833],
+            zoom: 8,
+            layers: [esriSatellite],
+            maxZoom: 22,
+            zoomControl: false,
+            tap: false
+        });
+
+        const zoomIndicator = document.getElementById('zoom-indicator');
+        function updateZoomIndicator() {
+            zoomIndicator.textContent = "Zoom: " + map.getZoom();
+        }
+        map.on('zoomend', updateZoomIndicator);
+
+        // marker labels only show up close, otherwise thousands of them slow the map down
+        const LABEL_MIN_ZOOM = 14;
+        function updateLabelVisibility() {
+            const el = map.getContainer();
+            if (map.getZoom() < LABEL_MIN_ZOOM) {
+                el.classList.add('hide-labels');
+            } else {
+                el.classList.remove('hide-labels');
+            }
+        }
+        map.on('zoomend', updateLabelVisibility);
+        updateLabelVisibility();
+
+        var baseMaps = {
+            "Satellite (Esri)": esriSatellite,
+            "Luchtfoto NL (PDOK)": pdokLuchtfoto,
+            "Kaart NL (PDOK)": pdokKaart,
+            "OpenStreetMap": openStreetMap
+        };
+
+        const layersControl = L.control.layers(baseMaps, null, { position: 'bottomright' }).addTo(map);
+
+        let layersControlKmlList = document.createElement('div');
+
+        (function initLayersControlKmlSection() {
+            const container = layersControl.getContainer();
+            const listEl = container.querySelector('.leaflet-control-layers-list');
+            if (!listEl) return;
+
+            const kmlSection = document.createElement('div');
+            kmlSection.className = 'leaflet-layers-kml-section';
+
+            const title = document.createElement('div');
+            title.className = 'leaflet-layers-kml-title';
+            title.textContent = 'Filter Layers';
+            kmlSection.appendChild(title);
+
+            layersControlKmlList.style.display = 'flex';
+            layersControlKmlList.style.flexDirection = 'column';
+            layersControlKmlList.style.gap = '4px';
+            kmlSection.appendChild(layersControlKmlList);
+
+            const addBtn = document.createElement('button');
+            addBtn.type = 'button';
+            addBtn.className = 'add-layer-btn';
+            addBtn.textContent = '+ เพิ่มเลเยอร์ (.kml)';
+            addBtn.onclick = function(e) {
+                e.stopPropagation();
+                document.getElementById('kmlFileInput').click();
+            };
+            kmlSection.appendChild(addBtn);
+
+            L.DomEvent.disableClickPropagation(kmlSection);
+            L.DomEvent.disableScrollPropagation(kmlSection);
+            listEl.appendChild(kmlSection);
+        })();
+
+        const BottomLeftZoomControl = L.Control.extend({
+            onAdd: function() {
+                const container = L.DomUtil.create('div', 'leaflet-bar');
+                const zoomInBtn = L.DomUtil.create('a', 'custom-zoom-btn', container);
+                zoomInBtn.href = '#';
+                zoomInBtn.title = 'ซูมเข้า';
+                zoomInBtn.innerHTML = '+';
+                zoomInBtn.onclick = function(e) {
+                    e.preventDefault();
+                    map.zoomIn(1, { animate: true });
+                };
+
+                const zoomOutBtn = L.DomUtil.create('a', 'custom-zoom-btn', container);
+                zoomOutBtn.href = '#';
+                zoomOutBtn.title = 'ซูมออก';
+                zoomOutBtn.innerHTML = '-';
+                zoomOutBtn.onclick = function(e) {
+                    e.preventDefault();
+                    map.zoomOut(1, { animate: true });
+                };
+
+                return container;
+            }
+        });
+
+        const zoomControlInstance = new BottomLeftZoomControl();
+        map.addControl(zoomControlInstance);
+
+        /* ---------------- live location ---------------- */
+
+        const locateBox = document.createElement('div');
+        locateBox.className = 'leaflet-bar locate-bar';
+        const locateBtn = document.createElement('a');
+        locateBtn.href = '#';
+        locateBtn.className = 'custom-zoom-btn locate-btn';
+        locateBtn.title = 'ตำแหน่งปัจจุบัน';
+        locateBtn.innerHTML = '&#9678;';
+        locateBox.appendChild(locateBtn);
+        L.DomEvent.disableClickPropagation(locateBox);
+
+        let geoWatchId = null;
+        let userMarker = null;
+        let userCircle = null;
+        let followUser = false;
+
+        locateBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleLocate();
+        });
+
+        function toggleLocate() {
+            if (geoWatchId !== null) {
+                if (!followUser && userMarker) {
+                    // already tracking but the map was dragged away: snap back
+                    followUser = true;
+                    locateBtn.classList.add('is-active');
+                    map.setView(userMarker.getLatLng(), Math.max(map.getZoom(), 16));
+                    return;
+                }
+                stopLocate();
+                return;
+            }
+
+            if (!navigator.geolocation) {
+                alert('เบราว์เซอร์นี้ไม่รองรับการระบุตำแหน่ง');
+                return;
+            }
+
+            followUser = true;
+            locateBtn.classList.add('is-active', 'is-searching');
+            geoWatchId = navigator.geolocation.watchPosition(onGeoSuccess, onGeoError, {
+                enableHighAccuracy: true,
+                maximumAge: 2000,
+                timeout: 20000
+            });
+        }
+
+        function stopLocate() {
+            if (geoWatchId !== null) {
+                navigator.geolocation.clearWatch(geoWatchId);
+                geoWatchId = null;
+            }
+            followUser = false;
+            locateBtn.classList.remove('is-active', 'is-searching');
+            if (userMarker) { map.removeLayer(userMarker); userMarker = null; }
+            if (userCircle) { map.removeLayer(userCircle); userCircle = null; }
+        }
+
+        function onGeoSuccess(pos) {
+            const latLng = [pos.coords.latitude, pos.coords.longitude];
+            const accuracy = pos.coords.accuracy || 0;
+            locateBtn.classList.remove('is-searching');
+
+            if (!userMarker) {
+                userMarker = L.marker(latLng, {
+                    icon: L.divIcon({
+                        className: 'user-location-icon',
+                        html: '<div class="user-location-dot"></div>',
+                        iconSize: [20, 20],
+                        iconAnchor: [10, 10]
+                    }),
+                    zIndexOffset: 2000,
+                    interactive: false
+                }).addTo(map);
+
+                userCircle = L.circle(latLng, {
+                    radius: accuracy,
+                    color: '#1a73e8',
+                    weight: 1,
+                    fillColor: '#1a73e8',
+                    fillOpacity: 0.12,
+                    interactive: false
+                }).addTo(map);
+
+                map.setView(latLng, Math.max(map.getZoom(), 16));
+            } else {
+                userMarker.setLatLng(latLng);
+                userCircle.setLatLng(latLng).setRadius(accuracy);
+                if (followUser) {
+                    map.panTo(latLng, { animate: true });
+                }
+            }
+        }
+
+        function onGeoError(err) {
+            let msg = 'ไม่สามารถอ่านตำแหน่งได้';
+            if (err && err.code === 1) msg = 'ไม่ได้รับอนุญาตให้เข้าถึงตำแหน่ง กรุณาอนุญาตในเบราว์เซอร์';
+            else if (err && err.code === 2) msg = 'หาสัญญาณตำแหน่งไม่เจอ ลองใหม่อีกครั้ง';
+            else if (err && err.code === 3) msg = 'อ่านตำแหน่งนานเกินไป ลองใหม่อีกครั้ง';
+            alert(msg);
+            stopLocate();
+        }
+
+        // dragging the map stops the auto-follow, tapping the button again resumes it
+        map.on('dragstart', function() {
+            cancelFlight();
+            if (geoWatchId !== null) {
+                followUser = false;
+                locateBtn.classList.remove('is-active');
+            }
+        });
+
+        const clusterBox = document.createElement('div');
+        clusterBox.className = 'cluster-controls-box';
+        clusterBox.innerHTML = `
+            <button type="button" class="cluster-btn" id="clusterBtn" title="ระยะรวมหมุด">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="8" cy="9" r="3"></circle>
+                    <circle cx="16" cy="8" r="2.2"></circle>
+                    <circle cx="13.5" cy="15" r="2.6"></circle>
+                </svg>
+                <span id="cluster-radius-value">80</span>
+            </button>
+            <div class="cluster-popover" id="clusterPopover">
+                <div class="cluster-popover-title">ระยะรวมหมุด</div>
+                <input type="range" id="cluster-radius" min="5" max="150" step="5" value="80">
+            </div>
+        `;
+        document.body.appendChild(clusterBox);
+
+        const clusterBtn = clusterBox.querySelector('#clusterBtn');
+        const clusterPopover = clusterBox.querySelector('#clusterPopover');
+
+        clusterBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const open = clusterPopover.classList.toggle('is-open');
+            clusterBtn.classList.toggle('is-on', open);
+        });
+
+        L.DomEvent.disableClickPropagation(clusterBox);
+        L.DomEvent.disableScrollPropagation(clusterBox);
+
+        const rightStack = document.createElement('div');
+        rightStack.className = 'right-stack-controls';
+
+        // button that hides or shows the cluster slider, the zoom bar,
+        // and the layer list, so the map can have the whole screen
+        const controlsToggleBtn = document.createElement('button');
+        controlsToggleBtn.type = 'button';
+        controlsToggleBtn.className = 'controls-toggle-btn';
+        controlsToggleBtn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">' +
+            '<line x1="4" y1="7" x2="20" y2="7"></line><circle cx="15" cy="7" r="2.4" fill="currentColor" stroke="none"></circle>' +
+            '<line x1="4" y1="12" x2="20" y2="12"></line><circle cx="9" cy="12" r="2.4" fill="currentColor" stroke="none"></circle>' +
+            '<line x1="4" y1="17" x2="20" y2="17"></line><circle cx="16" cy="17" r="2.4" fill="currentColor" stroke="none"></circle></svg>';
+
+        function setControlsHidden(hidden) {
+            document.body.classList.toggle('controls-hidden', hidden);
+            controlsToggleBtn.classList.toggle('is-on', !hidden);
+            controlsToggleBtn.title = hidden ? 'แสดงเครื่องมือ' : 'ซ่อนเครื่องมือ';
+            setPref('controlsHidden', hidden);
+            setTimeout(() => map.invalidateSize({ pan: false }), 320);
+        }
+
+        controlsToggleBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            setControlsHidden(!document.body.classList.contains('controls-hidden'));
+        });
+        L.DomEvent.disableClickPropagation(controlsToggleBtn);
+
+        const alwaysOnStack = document.createElement('div');
+        alwaysOnStack.className = 'right-stack-controls always-on-controls';
+
+        rightStack.classList.add('hideable-controls');
+
+        setTimeout(() => {
+            const wrapper = document.getElementById('bottomLeftWrapper');
+            if (wrapper) {
+                // top to bottom: layers, cluster, zoom  |  locate, hide-tools
+                const zoomContainer = zoomControlInstance.getContainer();
+                const layersContainer = layersControl.getContainer();
+                if (layersContainer) rightStack.appendChild(layersContainer);
+                rightStack.appendChild(clusterBox);
+                if (zoomContainer) rightStack.appendChild(zoomContainer);
+                wrapper.appendChild(rightStack);
+
+                alwaysOnStack.appendChild(locateBox);
+                alwaysOnStack.appendChild(controlsToggleBtn);
+                wrapper.appendChild(alwaysOnStack);
+
+                clusterRadiusInput.value = currentClusterRadius;
+                clusterRadiusValue.textContent = currentClusterRadius;
+
+                // on a phone the tools start out of the way; on a big screen they start visible
+                const defaultHidden = window.matchMedia('(max-width: 600px)').matches;
+                setControlsHidden(
+                    typeof prefs.controlsHidden === 'boolean' ? prefs.controlsHidden : defaultHidden
+                );
+            }
+        }, 100);
+
+        const savedRadius = parseInt(prefs.clusterRadius, 10);
+        let currentClusterRadius = (savedRadius >= 5 && savedRadius <= 150) ? savedRadius : 80;
+        let clusterGroup = createClusterGroup(currentClusterRadius);
+        map.addLayer(clusterGroup);
+
+        function createClusterGroup(radius) {
+            return L.markerClusterGroup({
+                maxClusterRadius: radius
+            });
+        }
+
+        function copyGoogleMapsLink(lat, lng) {
+            const url = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(() => {
+                    alert('คัดลอกลิงก์ Google Maps แล้ว:\n' + url);
+                }).catch(() => {
+                    fallbackCopyText(url);
+                });
+            } else {
+                fallbackCopyText(url);
+            }
+        }
+
+        function fallbackCopyText(text) {
+            const tempInput = document.createElement('textarea');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            alert('คัดลอกลิงก์ Google Maps แล้ว:\n' + text);
+        }
+
+        /* ---------------- pin details ---------------- */
+
+        const HIDDEN_PROPS = [
+            'name', 'description', 'styleurl', 'stylehash', 'stylemapurl', 'icon',
+            'visibility', 'tessellate', 'extrude', 'altitudemode', 'gx_media_links'
+        ];
+
+        function escapeHtml(str) {
+            return String(str == null ? '' : str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        // KML descriptions often contain HTML; keep the formatting but drop anything executable
+        function sanitizeHtml(html) {
+            const div = document.createElement('div');
+            div.innerHTML = String(html == null ? '' : html);
+            div.querySelectorAll('script, style, iframe, object, embed, form, input').forEach(n => n.remove());
+            div.querySelectorAll('*').forEach(n => {
+                Array.from(n.attributes).forEach(attr => {
+                    if (/^on/i.test(attr.name) || /javascript:/i.test(attr.value)) {
+                        n.removeAttribute(attr.name);
+                    }
+                });
+            });
+            div.querySelectorAll('a').forEach(a => {
+                a.setAttribute('target', '_blank');
+                a.setAttribute('rel', 'noopener noreferrer');
+            });
+            return div.innerHTML;
+        }
+
+        function buildDetailHtml(props) {
+            if (!props) return '';
+            const rows = [];
+            Object.keys(props).forEach(key => {
+                if (HIDDEN_PROPS.indexOf(String(key).toLowerCase()) !== -1) return;
+                const val = props[key];
+                if (val === null || val === undefined || val === '' || typeof val === 'object') return;
+                rows.push(`<tr><th>${escapeHtml(key)}</th><td>${escapeHtml(val)}</td></tr>`);
+            });
+
+            let html = '';
+            if (rows.length) {
+                html += `<table class="pin-detail-table">${rows.join('')}</table>`;
+            }
+            if (props.description) {
+                html += `<div class="pin-detail-desc">${sanitizeHtml(props.description)}</div>`;
+            }
+            return html;
+        }
+
+        function attachDetailPopup(layer, name, latLng, props) {
+            if (!latLng) return;
+            const safeName = escapeHtml(name || 'Marker');
+            const lat = latLng.lat;
+            const lng = latLng.lng;
+            const detail = buildDetailHtml(props);
+
+            const content = `
+                <div class="pin-popup">
+                    <strong>${safeName}</strong><br>
+                    <small>${lat.toFixed(6)}, ${lng.toFixed(6)}</small>
+                    ${detail || '<div class="pin-detail-empty">ไม่มีรายละเอียดเพิ่มเติมในไฟล์ KML</div>'}
+                    <button type="button" class="copy-gmaps-btn" onclick="copyGoogleMapsLink(${lat}, ${lng})">
+                        คัดลอกไป Google Maps
+                    </button>
+                </div>
+            `;
+
+            layer.bindPopup(content, { maxWidth: 300, minWidth: 180, autoPan: true, closeButton: true });
+
+            // tap the pin or its label once to show the details, tap again to hide them
+            layer.off('click');
+            layer.on('click', function(e) {
+                if (e && e.originalEvent) {
+                    L.DomEvent.stopPropagation(e);
+                }
+                if (layer.isPopupOpen && layer.isPopupOpen()) {
+                    layer.closePopup();
+                } else {
+                    layer.openPopup();
+                }
+            });
+        }
+
+        const kmlLayers = {};
+        let markerDatabase = [];
+        const searchInput = document.getElementById('searchInput');
+        const reelTrack = document.getElementById('reelTrack');
+        const clusterRadiusInput = clusterBox.querySelector('#cluster-radius');
+        const clusterRadiusValue = clusterBox.querySelector('#cluster-radius-value');
+        const kmlFileInput = document.getElementById('kmlFileInput');
+        const searchBar = document.getElementById('searchBar');
+        const searchCount = document.getElementById('searchCount');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        const reelContainer = document.querySelector('.reel-container');
+        const searchBoxEl = document.querySelector('.search-box');
+        const topWrapper = document.querySelector('.top-center-wrapper');
+        // collapsed = a small pill parked at the top, expanded = the full wheel
+        function setSearchExpanded(expanded) {
+            topWrapper.classList.toggle('is-expanded', !!expanded);
+        }
+
+        const layerTrack = document.getElementById('layerTrack');
+        const layerCol = document.getElementById('layerCol');
+        const pinCol = document.getElementById('pinCol');
+        const barLayer = document.getElementById('barLayer');
+        let emptyNote = null;
+
+        /* ---------------- the left wheel: which project / road ---------------- */
+        // null means "every project", and it always sits at the top of the wheel
+        const ALL_LAYERS = 'ทั้งหมด';
+        let layerOptions = [ALL_LAYERS];
+        let layerIndex = 0;
+        let layerRowPool = {};
+        let selectedLayer = null;   // null = search everything
+
+        // true only while the search is being rebuilt because the user typed
+        let layerSyncFromTyping = false;
+
+        function minQueryLength() {
+            return selectedLayer ? 0 : MIN_QUERY_LENGTH;
+        }
+
+        function refreshLayerOptions() {
+            const names = Object.keys(kmlLayers);
+            layerOptions = [ALL_LAYERS].concat(names);
+            const want = selectedLayer === null ? ALL_LAYERS : selectedLayer;
+            const found = layerOptions.indexOf(want);
+            layerIndex = found >= 0 ? found : 0;
+            if (found < 0) selectedLayer = null;
+            renderLayerReel();
+            updateBarLayer();
+        }
+
+        function updateBarLayer() {
+            // the left half of the capsule is a window onto the project wheel,
+            // so the name is drawn by the row behind it, not written here
+            barLayer.textContent = '';
+            searchInput.placeholder = selectedLayer ? 'เช่น 80.800' : 'เช่น A13 6.7';
+        }
+
+        function renderLayerReel() {
+            const start = Math.max(0, layerIndex - WINDOW_RADIUS);
+            const end = Math.min(layerOptions.length - 1, layerIndex + WINDOW_RADIUS);
+            const keep = {};
+
+            for (let idx = start; idx <= end; idx++) {
+                let div = layerRowPool[idx];
+                if (!div) {
+                    div = document.createElement('div');
+                    div.className = 'reel-row';
+                    div.dataset.index = String(idx);
+                    div.addEventListener('click', function() {
+                        if (dragMoved) return;
+                        setLayerIndex(Number(div.dataset.index));
+                    });
+                    layerTrack.appendChild(div);
+                }
+                div.textContent = layerOptions[idx];
+                div.classList.toggle('is-active', idx === layerIndex);
+                div.style.transform = `translateY(${SEARCH_BAR_TOP + (idx - layerIndex) * ROW_HEIGHT}px)`;
+                keep[idx] = div;
+            }
+
+            Object.keys(layerRowPool).forEach(k => {
+                if (!keep[k] && layerRowPool[k].parentNode) {
+                    layerRowPool[k].parentNode.removeChild(layerRowPool[k]);
+                }
+            });
+            layerRowPool = keep;
+        }
+
+        function setLayerIndex(idx) {
+            const next = Math.max(0, Math.min(idx, layerOptions.length - 1));
+            if (next === layerIndex) return;
+            layerIndex = next;
+
+            const name = layerOptions[layerIndex];
+            selectedLayer = (name === ALL_LAYERS) ? null : name;
+            setPref('selectedLayer', selectedLayer);
+
+            // a project you scroll to has to be switched on to be searchable
+            if (selectedLayer && kmlLayers[selectedLayer]) {
+                kmlLayers[selectedLayer].visible = true;
+                document.querySelectorAll(`.layer-toggle[data-layer="${CSS.escape(selectedLayer)}"]`)
+                    .forEach(cb => { cb.checked = true; });
+            }
+
+            renderLayerReel();
+            updateBarLayer();
+            setSearchExpanded(true);
+
+            // keep only the number from whatever was in the box - a full pin
+            // name from the last pick belongs to the old project and would
+            // leave the new one showing nothing
+            const kept = numbersOnly(searchInput.value);
+            isProgrammaticInput = true;
+            searchInput.value = kept;
+            isProgrammaticInput = false;
+            setPref('lastSearch', kept);
+
+            updateSearchAndMap(kept);
+            updateSearchChrome();
+        }
+
+        // "A12 65,300 Re VP" -> "65.300",  "65.3" -> "65.300",  "A12" -> ""
+        function numbersOnly(text) {
+            const parsed = parsePinName(cleanQuery(text));
+            if (parsed.nums.length === 0) return '';
+            if (parsed.nums.length === 1) return String(parsed.nums[0]);
+            const minor = String(parsed.nums[1]);
+            return parsed.nums[0] + '.' + ('000' + minor).slice(-3);
+        }
+
+        function stepLayerReel(delta) {
+            setLayerIndex(layerIndex + delta);
+        }
+
+        // typing a prefix that matches a project moves the left wheel to it
+        function syncLayerToTypedPrefix(prefix) {
+            if (!prefix) return;
+            for (let i = 1; i < layerOptions.length; i++) {
+                const name = layerOptions[i];
+                if (layerKey(name) === prefix || layerPrefix(name) === prefix) {
+                    if (i !== layerIndex) {
+                        layerIndex = i;
+                        renderLayerReel();
+                    }
+                    return;
+                }
+            }
+        }
+
+        const ROW_HEIGHT = 34;
+        const SEARCH_BAR_TOP = 102;   // 3 rows * 34px above the search bar
+        const SEARCH_BAR_HEIGHT = 40; // height of the fixed search bar
+        const MIN_QUERY_LENGTH = 2;
+        const WINDOW_RADIUS = 6;      // how many rows to keep in the DOM on each side
+
+        let suggestionList = [];
+        let activeIndex = 0;   // the best match / the currently selected row
+        let anchorIndex = 0;   // where the typed value would be inserted in the sorted list
+        let reelMode = 'typing';   // 'typing' = value sits between the rows, 'picking' = row sits in the bar
+        let rowElements = [];
+        let currentlyActiveMarker = { latLng: null, marker: null };
+        let highlightedItem = null;
+        let jumpPopupTimeout = null;
+        let isProgrammaticInput = false;
+        let wheelAccumulator = 0;
+        let dragStartY = null;
+        let dragMoved = false;
+
+        function normalizeString(str) {
+            return String(str).toLowerCase().replace(/[.,_]/g, ' ');
+        }
+
+        /* ---------------- name / query parsing ---------------- */
+
+        // A pin name is read as three levels of comparison:
+        //   level 1 - the prefix group, letters + the digits glued to them: A1, A13, A20, A99
+        //             (it may come from the pin name itself or from the name of its KML layer)
+        //   level 2 - the number before the dot: 6
+        //   level 3 - the three digits after the dot: 550
+        // The part after the dot is a three-digit field, so typing "6.7" means 6.700,
+        // which is why 6.550 is SMALLER than 6.7 and 6.725 is bigger.
+        //   "A13 6.550" -> { prefix: "A13", nums: [6, 550] }
+        //   "6.725"     -> { prefix: "",    nums: [6, 725] }
+        //   "5.525c"    -> { prefix: "",    nums: [5, 525] }
+        //   "A13 6.7"   -> { prefix: "A13", nums: [6, 700] }
+        function parsePinName(raw) {
+            const s = String(raw == null ? '' : raw).trim();
+            const m = s.match(/^([A-Za-z]+)\s*(\d*)/);
+            let prefix = '';
+            let rest = s;
+            if (m) {
+                prefix = (m[1] + (m[2] || '')).toUpperCase();
+                rest = s.slice(m[0].length);
+            }
+            const nums = [];
+            const token = rest.match(/(\d+)(?:[.,](\d+))?/);
+            if (token) {
+                nums.push(parseInt(token[1], 10));
+                if (token[2] !== undefined) {
+                    // pad on the right: "7" -> 700, "55" -> 550, "725" -> 725
+                    nums.push(parseInt((token[2] + '000').slice(0, 3), 10));
+                }
+            }
+            return { prefix: prefix, nums: nums };
+        }
+
+        function layerKey(layerName) {
+            return String(layerName || '').toUpperCase().replace(/\s+/g, '');
+        }
+
+        // "A12 PvB" -> "A12", so a pin whose own name carries no prefix still
+        // answers to the prefix of the layer it came from
+        function layerPrefix(layerName) {
+            return parsePinName(layerName).prefix;
+        }
+
+        const NUM_EPSILON = 1e-9;
+
+        // numeric ordering, level by level: [6,550] < [6,700] < [6,725] < [7,100]
+        function compareNumTuples(a, b) {
+            const len = Math.max(a.length, b.length);
+            for (let i = 0; i < len; i++) {
+                const av = (a[i] === undefined) ? -Infinity : a[i];
+                const bv = (b[i] === undefined) ? -Infinity : b[i];
+                if (Math.abs(av - bv) > NUM_EPSILON) return av - bv;
+            }
+            return 0;
+        }
+
+        // how well an item matches the typed numbers:
+        // level = how many levels matched exactly, diff = distance on the first level that differs
+        function matchQuality(queryNums, itemNums) {
+            if (queryNums.length === 0) return { level: 0, diff: 0 };
+            for (let i = 0; i < queryNums.length; i++) {
+                const v = itemNums[i];
+                if (v === undefined) return { level: i, diff: Infinity };
+                const d = Math.abs(v - queryNums[i]);
+                if (d > NUM_EPSILON) return { level: i, diff: d };
+            }
+            return { level: queryNums.length, diff: 0 };
+        }
+
+        function isBetterQuality(a, b) {
+            if (!b) return true;
+            if (a.level !== b.level) return a.level > b.level;
+            return a.diff < b.diff;
+        }
+
+        // strip the " (LayerName)" suffix that gets written into the input
+        function cleanQuery(query) {
+            return String(query || '').replace(/\s*\([^)]*\)\s*$/, '').trim();
+        }
+
+        function buildSuggestions(query) {
+            const cleaned = cleanQuery(query);
+            const q = parsePinName(cleaned);
+
+            // the prefix counts as finished once a space / dot / dash follows it, or numbers were typed
+            const pm = cleaned.match(/^([A-Za-z]+)\s*(\d*)/);
+            const after = pm ? cleaned.slice(pm[0].length) : cleaned;
+            const exactPrefix = (!!pm && /^[\s.,_\-]/.test(after)) || q.nums.length > 0;
+
+            // only a prefix the user just typed may move the project wheel;
+            // otherwise the name left in the box from an earlier pick would
+            // yank the wheel back every time it is scrolled
+            if (layerSyncFromTyping) {
+                syncLayerToTypedPrefix(exactPrefix ? q.prefix : '');
+            }
+
+            const list = markerDatabase.filter(item => {
+                if (selectedLayer && item.layerName !== selectedLayer) return false;
+                if (!q.prefix) return true;
+                const p = item.parsed.prefix;
+                const lk = item.layerKey;
+                const lp = item.layerPrefix;
+                if (exactPrefix) {
+                    // "A15 " must not bring up A15A / A153 / A13
+                    return p === q.prefix || lk === q.prefix || lp === q.prefix;
+                }
+                return p.indexOf(q.prefix) === 0 ||
+                       lk.indexOf(q.prefix) === 0 ||
+                       lp.indexOf(q.prefix) === 0;
+            });
+
+            list.sort((a, b) => {
+                const an = a.parsed.nums;
+                const bn = b.parsed.nums;
+                // names with no number at all go to the very end
+                if (an.length === 0 && bn.length > 0) return 1;
+                if (bn.length === 0 && an.length > 0) return -1;
+
+                const c = compareNumTuples(an, bn);
+                if (c !== 0) return c;
+                if (a.parsed.prefix !== b.parsed.prefix) {
+                    return a.parsed.prefix < b.parsed.prefix ? -1 : 1;
+                }
+                return String(a.name).localeCompare(String(b.name));
+            });
+
+            // where the typed number belongs in the sorted list
+            let insertIndex = 0;
+            let bestIndex = 0;
+            if (q.nums.length > 0) {
+                insertIndex = list.length;
+                for (let i = 0; i < list.length; i++) {
+                    if (compareNumTuples(list[i].parsed.nums, q.nums) >= 0) {
+                        insertIndex = i;
+                        break;
+                    }
+                }
+                let bestQuality = null;
+                for (let i = 0; i < list.length; i++) {
+                    const quality = matchQuality(q.nums, list[i].parsed.nums);
+                    if (isBetterQuality(quality, bestQuality)) {
+                        bestQuality = quality;
+                        bestIndex = i;
+                    }
+                }
+            }
+
+            return { list: list, insertIndex: insertIndex, bestIndex: bestIndex };
+        }
+
+        /* ---------------- reel rendering ---------------- */
+
+        // One unbroken wheel: every row sits ROW_HEIGHT apart and the chosen one
+        // lands inside the capsule, so rows glide through it instead of jumping.
+        function rowTopFor(idx) {
+            return SEARCH_BAR_TOP + (idx - activeIndex) * ROW_HEIGHT;
+        }
+
+        // Rows are kept between renders and only their transform changes, so the
+        // CSS transition makes the wheel glide instead of blinking to a new list.
+        let pinRowPool = {};
+
+        function renderRows() {
+            rowElements = [];
+            if (suggestionList.length === 0) {
+                reelTrack.innerHTML = '';
+                pinRowPool = {};
+                return;
+            }
+
+            const start = Math.max(0, activeIndex - WINDOW_RADIUS);
+            const end = Math.min(suggestionList.length - 1, activeIndex + WINDOW_RADIUS);
+            const keep = {};
+
+            for (let idx = start; idx <= end; idx++) {
+                const item = suggestionList[idx];
+                let div = pinRowPool[idx];
+                if (!div) {
+                    div = document.createElement('div');
+                    div.className = 'reel-row';
+                    div.dataset.index = String(idx);
+                    div.addEventListener('click', function() {
+                        if (dragMoved) return;
+                        const i = Number(div.dataset.index);
+                        const picked = suggestionList[i];
+                        if (!picked) return;
+                        activeIndex = i;
+                        anchorIndex = i;
+                        setTypingMode(false);
+                        jumpToMarker(picked, true);
+                    });
+                    reelTrack.appendChild(div);
+                }
+
+                const nameKey = String(item.name).toUpperCase().replace(/\s+/g, '');
+                const showLayer = !selectedLayer && item.layerKey &&
+                                  nameKey.indexOf(item.layerKey) !== 0 &&
+                                  (!item.layerPrefix || nameKey.indexOf(item.layerPrefix) !== 0);
+                div.innerHTML = escapeHtml(item.name) +
+                    (showLayer ? `<span class="row-layer">${escapeHtml(item.layerName)}</span>` : '');
+                div.classList.toggle('is-active', idx === activeIndex);
+                div.style.transform = `translateY(${rowTopFor(idx)}px)`;
+                keep[idx] = div;
+                rowElements.push(div);
+            }
+
+            Object.keys(pinRowPool).forEach(k => {
+                if (!keep[k] && pinRowPool[k].parentNode) {
+                    pinRowPool[k].parentNode.removeChild(pinRowPool[k]);
+                }
+            });
+            pinRowPool = keep;
+        }
+
+        function syncActive(syncInput) {
+            const activeItem = suggestionList[activeIndex];
+            if (!activeItem) return;
+            if (syncInput) {
+                isProgrammaticInput = true;
+                searchInput.value = `${activeItem.name} (${activeItem.layerName})`;
+                isProgrammaticInput = false;
+            }
+            currentlyActiveMarker.latLng = activeItem.latLng;
+            currentlyActiveMarker.marker = activeItem.marker;
+            handleMarkerHighlight(activeItem);
+        }
+
+        function clearReel() {
+            reelTrack.innerHTML = '';
+            pinRowPool = {};
+            rowElements = [];
+            suggestionList = [];
+            activeIndex = 0;
+            anchorIndex = 0;
+            updateSearchChrome();
+        }
+
+        // the little pill with the number of hits, the clear button and the "nothing found" line
+        function updateSearchChrome() {
+            const typed = cleanQuery(searchInput.value);
+            const hasText = typed.length > 0;
+
+            clearSearchBtn.classList.toggle('is-visible', hasText);
+
+            if (suggestionList.length > 0) {
+                searchCount.textContent = suggestionList.length > 999 ? '999+' : suggestionList.length;
+                searchCount.classList.add('is-visible');
+            } else {
+                searchCount.classList.remove('is-visible');
+            }
+
+            goSearchBtn.disabled = suggestionList.length === 0 && !currentlyActiveMarker.latLng;
+
+            const showEmpty = (hasText || selectedLayer) &&
+                              typed.length >= minQueryLength() &&
+                              suggestionList.length === 0;
+            if (showEmpty) {
+                if (!emptyNote) {
+                    emptyNote = document.createElement('div');
+                    emptyNote.className = 'reel-empty';
+                    emptyNote.textContent = 'ไม่พบหมุดที่ตรงกับคำค้นหา';
+                    reelContainer.appendChild(emptyNote);
+                }
+            } else if (emptyNote) {
+                emptyNote.remove();
+                emptyNote = null;
+            }
+        }
+
+        function renderSuggestions(result, mode) {
+            suggestionList = result.list;
+            activeIndex = result.bestIndex;
+            anchorIndex = result.bestIndex;
+            // only count as typing when there really is typed text in the box
+            setTypingMode(mode === 'typing' && cleanQuery(searchInput.value).length > 0);
+
+            if (suggestionList.length === 0) {
+                clearReel();
+                handleMarkerHighlight(null);
+                return;
+            }
+
+            activeIndex = Math.max(0, Math.min(activeIndex, suggestionList.length - 1));
+            anchorIndex = activeIndex;
+            renderRows();
+            syncActive(false);
+            updateSearchChrome();
+        }
+
+        function setTypingMode(typing) {
+            reelMode = typing ? 'typing' : 'picking';
+            topWrapper.classList.toggle('is-typing', !!typing);
+        }
+
+        function stepReel(delta) {
+            if (suggestionList.length === 0) return;
+            const nextIdx = activeIndex + delta;
+            activeIndex = Math.max(0, Math.min(nextIdx, suggestionList.length - 1));
+            anchorIndex = activeIndex;
+            setTypingMode(false);
+            renderRows();
+            syncActive(true);
+        }
+
+        function refreshVisibleMarkers() {
+            handleMarkerHighlight(null);
+            clusterGroup.clearLayers();
+            Object.keys(kmlLayers).forEach(layerName => {
+                const target = kmlLayers[layerName];
+                if (target && target.visible) {
+                    target.markers.forEach(m => {
+                        if (map.hasLayer(m)) {
+                            map.removeLayer(m);
+                        }
+                        clusterGroup.addLayer(m);
+                    });
+                }
+            });
+            if (clusterGroup.refreshClusters) {
+                clusterGroup.refreshClusters();
+            }
+        }
+
+        function refreshSearchOrMap() {
+            if (cleanQuery(searchInput.value).length < minQueryLength()) {
+                refreshVisibleMarkers();
+            } else {
+                updateSearchAndMap(searchInput.value);
+            }
+        }
+
+        function buildGeoJsonFeatureHandler(layerName) {
+            return L.geoJson(null, {
+                onEachFeature: function(feature, layer) {
+                    const props = (feature && feature.properties) ? feature.properties : {};
+                    const name = props.name ? props.name : null;
+                    const latLng = layer.getLatLng ? layer.getLatLng() : (layer.getBounds ? layer.getBounds().getCenter() : null);
+
+                    if (layer instanceof L.Marker && latLng) {
+                        attachDetailPopup(layer, name || 'Marker', latLng, props);
+
+                        if (name) {
+                            layer.bindTooltip(name, {
+                                permanent: true,
+                                interactive: true,
+                                direction: 'top',
+                                className: 'marker-label',
+                                offset: [0, -10]
+                            });
+                        }
+
+                        kmlLayers[layerName].markers.push(layer);
+                    }
+
+                    if (name && latLng) {
+                        markerDatabase.push({
+                            name: name,
+                            layerName: layerName,
+                            layerKey: layerKey(layerName),
+                            layerPrefix: layerPrefix(layerName),
+                            parsed: parsePinName(name),
+                            latLng: latLng,
+                            marker: layer
+                        });
+                    }
+                }
+            });
+        }
+
+        function bindCheckboxEvent(checkbox) {
+            checkbox.addEventListener('change', function() {
+                const layerName = this.getAttribute('data-layer');
+                const isChecked = this.checked;
+
+                document.querySelectorAll(`.layer-toggle[data-layer="${CSS.escape(layerName)}"]`).forEach(cb => {
+                    cb.checked = isChecked;
+                });
+
+                if (kmlLayers[layerName]) {
+                    kmlLayers[layerName].visible = isChecked;
+                    refreshSearchOrMap();
+                }
+
+                const saved = prefs.layers || {};
+                saved[layerName] = isChecked;
+                setPref('layers', saved);
+
+                if (!isChecked && selectedLayer === layerName) {
+                    selectedLayer = null;
+                    setPref('selectedLayer', null);
+                    refreshLayerOptions();
+                }
+            });
+        }
+
+        function ensureLayerCheckbox(layerName, checked = true) {
+            setTimeout(refreshLayerOptions, 0);
+            const existing = document.querySelectorAll(`.layer-toggle[data-layer="${CSS.escape(layerName)}"]`);
+            if (existing.length === 0) {
+                const createCheckboxLabel = () => {
+                    const label = document.createElement('label');
+                    label.style.cursor = 'pointer';
+                    const cb = document.createElement('input');
+                    cb.type = 'checkbox';
+                    cb.className = 'layer-toggle';
+                    cb.setAttribute('data-layer', layerName);
+                    cb.checked = checked;
+                    bindCheckboxEvent(cb);
+
+                    label.appendChild(cb);
+                    label.appendChild(document.createTextNode(' ' + layerName));
+                    return label;
+                };
+
+                if (layersControlKmlList) {
+                    layersControlKmlList.appendChild(createCheckboxLabel());
+                }
+            } else {
+                existing.forEach(cb => { cb.checked = checked; });
+            }
+        }
+
+        // a layer the user unticked last time stays unticked
+        function layerStartsVisible(layerName) {
+            const saved = prefs.layers || {};
+            return saved[layerName] === false ? false : true;
+        }
+
+        function loadKmlUrlLayer(fileInfo) {
+            const layerName = fileInfo.name;
+            const visible = layerStartsVisible(layerName);
+            kmlLayers[layerName] = { markers: [], visible: visible };
+            ensureLayerCheckbox(layerName, visible);
+
+            const runLayer = omnivore.kml(fileInfo.url, null, buildGeoJsonFeatureHandler(layerName));
+            runLayer.on('ready', function() {
+                refreshVisibleMarkers();
+            });
+            runLayer.on('error', function() {
+                console.warn('ไม่สามารถโหลดไฟล์ KML ได้:', fileInfo.url);
+            });
+        }
+
+        async function fetchGitHubKmlFiles() {
+            const { owner, repo, branch, folder } = GITHUB_CONFIG;
+
+            const apiUrl = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents/${encodeURIComponent(folder)}?ref=${encodeURIComponent(branch)}`;
+            try {
+                const response = await fetch(apiUrl, {
+                    headers: { "Accept": "application/vnd.github+json" }
+                });
+                if (!response.ok) {
+                    throw new Error(`GitHub API status ${response.status}`);
+                }
+
+                const items = await response.json();
+                if (!Array.isArray(items)) {
+                    throw new Error("Unexpected GitHub API response");
+                }
+
+                const kmlItems = items
+                    .filter(item => item.type === "file" && /\.kml$/i.test(item.name))
+                    .map(item => ({
+                        name: item.name.replace(/\.kml$/i, ""),
+                        url: item.download_url || `${folder}/${item.name}`
+                    }));
+
+                return kmlItems.length > 0 ? kmlItems : FALLBACK_KML_FILES;
+            } catch (err) {
+                console.warn("ดึงรายชื่อจาก GitHub API ไม่สำเร็จ ใช้รายการสำรองแทน:", err);
+                return FALLBACK_KML_FILES;
+            }
+        }
+
+        fetchGitHubKmlFiles().then(filesToLoad => {
+            filesToLoad.forEach(fileInfo => {
+                loadKmlUrlLayer(fileInfo);
+            });
+            if (prefs.selectedLayer && kmlLayers[prefs.selectedLayer]) {
+                selectedLayer = prefs.selectedLayer;
+            }
+            refreshLayerOptions();
+        });
+
+        kmlFileInput.addEventListener('change', function(e) {
+            const files = Array.from(e.target.files || []);
+            if (files.length === 0) return;
+
+            files.forEach(file => {
+                const layerName = file.name.replace(/\.kml$/i, '');
+
+                if (kmlLayers[layerName]) {
+                    markerDatabase = markerDatabase.filter(item => item.layerName !== layerName);
+                }
+
+                kmlLayers[layerName] = { markers: [], visible: true };
+                ensureLayerCheckbox(layerName, true);
+
+                const reader = new FileReader();
+                reader.onload = function(evt) {
+                    const kmlText = evt.target.result;
+                    omnivore.kml.parse(kmlText, null, buildGeoJsonFeatureHandler(layerName));
+                    refreshSearchOrMap();
+                };
+                reader.readAsText(file);
+            });
+
+            e.target.value = '';
+        });
+
+        clusterRadiusInput.addEventListener('input', function() {
+            currentClusterRadius = parseInt(this.value, 10);
+            clusterRadiusValue.textContent = currentClusterRadius;
+            setPref('clusterRadius', currentClusterRadius);
+
+            map.removeLayer(clusterGroup);
+            if (clusterGroup.clearLayers) {
+                clusterGroup.clearLayers();
+            }
+
+            clusterGroup = createClusterGroup(currentClusterRadius);
+            map.addLayer(clusterGroup);
+
+            refreshSearchOrMap();
+        });
+
+        // Apply wheel listeners and drag listeners directly to the track/container
+        // which wheel is under the pointer: the project column or the pin column
+        let dragTarget = 'pins';
+
+        // decide by where the pointer is, not by the element under it - rows get
+        // re-created as the wheel turns and a detached node reports nothing
+        function columnOf(clientX) {
+            const box = layerCol.getBoundingClientRect();
+            return (clientX >= box.left && clientX <= box.right) ? 'layers' : 'pins';
+        }
+
+        function stepColumn(col, delta) {
+            if (col === 'layers') {
+                stepLayerReel(delta);
+            } else {
+                stepReel(delta);
+            }
+        }
+
+        searchBoxEl.addEventListener('wheel', function(e) {
+            const col = columnOf(e.clientX);
+            if (col === 'pins' && suggestionList.length === 0) return;
+            e.preventDefault();
+            e.stopPropagation();
+            wheelAccumulator += e.deltaY;
+            if (Math.abs(wheelAccumulator) >= 30) {
+                const dir = wheelAccumulator > 0 ? 1 : -1;
+                wheelAccumulator = 0;
+                stepColumn(col, dir);
+            }
+        }, { passive: false });
+
+        searchBoxEl.addEventListener('pointerdown', function(e) {
+            if (e.target === searchInput) return;
+            dragTarget = columnOf(e.clientX);
+            dragStartY = e.clientY;
+            dragMoved = false;
+        });
+
+        window.addEventListener('pointermove', function(e) {
+            if (dragStartY === null) return;
+            if (dragTarget === 'pins' && suggestionList.length === 0) return;
+            const dy = e.clientY - dragStartY;
+            if (Math.abs(dy) >= ROW_HEIGHT) {
+                dragMoved = true;
+                const steps = Math.trunc(dy / ROW_HEIGHT);
+                dragStartY += steps * ROW_HEIGHT;
+                stepColumn(dragTarget, -steps);
+            }
+        });
+
+        window.addEventListener('pointerup', function() {
+            dragStartY = null;
+            setTimeout(() => { dragMoved = false; }, 0);
+        });
+
+        window.addEventListener('pointercancel', function() {
+            dragStartY = null;
+            dragMoved = false;
+        });
+
+        /* ---------------- cinematic (GTA-style) camera ---------------- */
+        // One continuous motion: the camera pulls back, glides across, and settles in.
+        // It is driven frame by frame so there is never a jump between the three parts.
+
+        let flightFrame = null;
+        let flightTimers = [];
+
+        function cancelFlight() {
+            if (flightFrame !== null) {
+                cancelAnimationFrame(flightFrame);
+                flightFrame = null;
+            }
+            flightTimers.forEach(t => clearTimeout(t));
+            flightTimers = [];
+        }
+
+        function easeInOutSine(t) {
+            return -(Math.cos(Math.PI * t) - 1) / 2;
+        }
+
+        function cinematicFlyTo(targetLatLng, finalZoom, onArrive) {
+            cancelFlight();
+
+            const target = L.latLng(targetLatLng);
+            const start = map.getCenter();
+            const startZoom = map.getZoom();
+            const dist = map.distance(start, target);
+
+            // fall back to Leaflet's own flight if the internals are not what we expect
+            if (typeof map._move !== 'function' || typeof map._moveEnd !== 'function') {
+                map.flyTo(target, finalZoom, { duration: 2.6 });
+                if (onArrive) flightTimers.push(setTimeout(onArrive, 2900));
+                return;
+            }
+
+            // how far back the camera has to pull so the whole trip fits on screen
+            const minZ = map.getMinZoom() || 2;
+            const widthPx = Math.max(map.getSize().x, 240);
+            const metersPerPixelAtZ0 = 156543.03392 * Math.cos(target.lat * Math.PI / 180);
+            const fitZoom = Math.log2((widthPx * metersPerPixelAtZ0 * 0.5) / Math.max(dist, 1));
+
+            let dipZoom = Math.min(startZoom, finalZoom, fitZoom);
+            // always pull back a little, even for a short hop, so the move reads as a flight
+            dipZoom = Math.min(dipZoom, Math.min(startZoom, finalZoom) - 1.2);
+            dipZoom = Math.max(dipZoom, minZ);
+
+            const span = Math.max(startZoom - dipZoom, finalZoom - dipZoom);
+            const duration = Math.min(5200, Math.max(1800, 1100 + span * 380));
+
+            // quadratic curve for the zoom, with a control point placed so the
+            // lowest point of the curve lands on dipZoom
+            const ctrlZoom = 2 * dipZoom - 0.5 * (startZoom + finalZoom);
+
+            map.stop();
+            const t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+
+            function frame(now) {
+                const clock = (typeof now === 'number') ? now : Date.now();
+                let t = (clock - t0) / duration;
+                if (t > 1) t = 1;
+
+                const e = easeInOutSine(t);
+                const lat = start.lat + (target.lat - start.lat) * e;
+                const lng = start.lng + (target.lng - start.lng) * e;
+                const z = (1 - e) * (1 - e) * startZoom +
+                          2 * (1 - e) * e * ctrlZoom +
+                          e * e * finalZoom;
+
+                map._move(L.latLng(lat, lng), z, { flyTo: true });
+
+                if (t < 1) {
+                    flightFrame = requestAnimationFrame(frame);
+                } else {
+                    flightFrame = null;
+                    map._move(target, finalZoom)._moveEnd(true);
+                    if (onArrive) flightTimers.push(setTimeout(onArrive, 260));
+                }
+            }
+
+            flightFrame = requestAnimationFrame(frame);
+        }
+
+        function handleMarkerHighlight(item) {
+            const prevItem = highlightedItem;
+            let clusterChanged = false;
+
+            if (prevItem && prevItem.marker && (!item || prevItem.marker !== item.marker)) {
+                try {
+                    if (prevItem.marker.getElement) {
+                        const el = prevItem.marker.getElement();
+                        if (el) el.classList.remove('selected-marker');
+                    }
+                    if (prevItem.marker.closePopup) {
+                        prevItem.marker.closePopup();
+                    }
+                    if (map.hasLayer(prevItem.marker)) {
+                        map.removeLayer(prevItem.marker);
+                    }
+                    const targetLayer = kmlLayers[prevItem.layerName];
+                    if (targetLayer && targetLayer.visible && !clusterGroup.hasLayer(prevItem.marker)) {
+                        clusterGroup.addLayer(prevItem.marker);
+                        clusterChanged = true;
+                    }
+                } catch (err) {
+                    console.warn("Unable to return marker to cluster:", err);
+                }
+                highlightedItem = null;
+            }
+
+            if (item && item.marker) {
+                try {
+                    if (clusterGroup.hasLayer(item.marker)) {
+                        clusterGroup.removeLayer(item.marker);
+                        clusterChanged = true;
+                    }
+                    if (!map.hasLayer(item.marker)) {
+                        item.marker.addTo(map);
+                    }
+                    if (item.marker.bringToFront) {
+                        item.marker.bringToFront();
+                    }
+
+                    setTimeout(() => {
+                        if (item.marker.getElement) {
+                            const el = item.marker.getElement();
+                            if (el) el.classList.add('selected-marker');
+                        }
+                    }, 50);
+
+                    highlightedItem = item;
+                } catch (err) {
+                    console.warn("Unable to highlight marker:", err);
+                }
+            }
+
+            if (clusterChanged && clusterGroup.refreshClusters) {
+                clusterGroup.refreshClusters();
+            }
+        }
+
+        function updateSearchAndMap(query) {
+            handleMarkerHighlight(null);
+
+            if (cleanQuery(query).length < minQueryLength()) {
+                clearReel();
+                refreshVisibleMarkers();
+                return;
+            }
+
+            const result = buildSuggestions(query);
+
+            clusterGroup.clearLayers();
+            result.list.forEach(item => {
+                const targetLayer = kmlLayers[item.layerName];
+                if (targetLayer && targetLayer.visible) {
+                    if (item.marker.getElement) {
+                        const el = item.marker.getElement();
+                        if (el) el.classList.remove('selected-marker');
+                    }
+                    if (map.hasLayer(item.marker)) {
+                        map.removeLayer(item.marker);
+                    }
+                    clusterGroup.addLayer(item.marker);
+                }
+            });
+            if (clusterGroup.refreshClusters) {
+                clusterGroup.refreshClusters();
+            }
+
+            renderSuggestions(result, 'typing');
+        }
+
+        searchInput.addEventListener('input', function() {
+            if (isProgrammaticInput) return;
+            layerSyncFromTyping = true;
+            updateSearchAndMap(this.value);
+            layerSyncFromTyping = false;
+            updateSearchChrome();
+            setPref('lastSearch', cleanQuery(this.value));
+        });
+
+        searchInput.addEventListener('focus', function() {
+            searchBar.classList.add('is-focused');
+            setSearchExpanded(true);
+            // the box may have opened with text remembered from last time
+            if (suggestionList.length === 0 && cleanQuery(searchInput.value).length >= minQueryLength()) {
+                updateSearchAndMap(searchInput.value);
+            }
+            updateSearchChrome();
+        });
+
+        searchInput.addEventListener('blur', function() {
+            searchBar.classList.remove('is-focused');
+        });
+
+        // tapping anywhere on the pill opens it
+        searchBar.addEventListener('click', function(e) {
+            if (e.target === clearSearchBtn) return;
+            setSearchExpanded(true);
+            searchInput.focus();
+        });
+
+        const goSearchBtn = document.getElementById('goSearchBtn');
+
+        // same as pressing Enter: fly to whatever is lined up in the bar
+        function runSearchGo() {
+            if (suggestionList.length > 0 && suggestionList[activeIndex]) {
+                jumpToMarker(suggestionList[activeIndex], true);
+            } else if (currentlyActiveMarker.latLng) {
+                cinematicFlyTo(currentlyActiveMarker.latLng, 18);
+                setSearchExpanded(false);
+                searchInput.blur();
+            }
+        }
+
+        goSearchBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            runSearchGo();
+        });
+
+        clearSearchBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            // only the typed text goes; the project stays where it is
+            searchInput.value = '';
+            setPref('lastSearch', '');
+            updateSearchAndMap('');
+            updateSearchChrome();
+            searchInput.focus();
+        });
+
+        // the arrows keep working even after Enter, or after a click somewhere else
+        document.addEventListener('keydown', function(e) {
+            if (e.target === searchInput) return;
+            const tag = e.target && e.target.tagName;
+            if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+            if (suggestionList.length === 0) return;
+
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                setSearchExpanded(true);
+                stepReel(1);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                setSearchExpanded(true);
+                stepReel(-1);
+            } else if (e.key === 'Enter' && suggestionList[activeIndex]) {
+                e.preventDefault();
+                jumpToMarker(suggestionList[activeIndex]);
+            }
+        });
+
+        searchInput.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowDown') {
+                if (suggestionList.length > 0) {
+                    e.preventDefault();
+                    stepReel(1);
+                }
+            } else if (e.key === 'ArrowUp') {
+                if (suggestionList.length > 0) {
+                    e.preventDefault();
+                    stepReel(-1);
+                }
+            } else if (e.key === 'PageDown') {
+                if (suggestionList.length > 0) {
+                    e.preventDefault();
+                    stepReel(5);
+                }
+            } else if (e.key === 'PageUp') {
+                if (suggestionList.length > 0) {
+                    e.preventDefault();
+                    stepReel(-5);
+                }
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (suggestionList.length > 0 && suggestionList[activeIndex]) {
+                    jumpToMarker(suggestionList[activeIndex]);
+                } else if (currentlyActiveMarker.latLng) {
+                    const currentZoom = map.getZoom();
+                    const maxZoom = map.getMaxZoom() || 19;
+                    const targetZoom = Math.min(currentZoom + 2, maxZoom);
+                    map.flyTo(currentlyActiveMarker.latLng, targetZoom, { duration: 1.2 });
+                }
+            } else if (e.key === 'Escape') {
+                e.preventDefault();
+                setSearchExpanded(false);
+                searchInput.blur();
+            } else if (e.key === '+' || e.key === '=') {
+                e.preventDefault();
+                map.zoomIn(1, { animate: true });
+            } else if (e.key === '-') {
+                e.preventDefault();
+                map.zoomOut(1, { animate: true });
+            }
+        });
+
+        function jumpToMarker(item, collapseAfter) {
+            if (jumpPopupTimeout) clearTimeout(jumpPopupTimeout);
+
+            handleMarkerHighlight(null);
+
+            document.querySelectorAll(`.layer-toggle[data-layer="${CSS.escape(item.layerName)}"]`).forEach(cb => {
+                cb.checked = true;
+            });
+            if (kmlLayers[item.layerName]) kmlLayers[item.layerName].visible = true;
+
+            currentlyActiveMarker.latLng = item.latLng;
+            currentlyActiveMarker.marker = item.marker;
+
+            cinematicFlyTo(item.latLng, 18, function() {
+                if (item.marker._map) {
+                    item.marker.openPopup();
+                }
+            });
+
+            isProgrammaticInput = true;
+            searchInput.value = `${item.name} (${item.layerName})`;
+            isProgrammaticInput = false;
+            updateSearchChrome();
+            setPref('lastSearch', item.name);
+
+            if (collapseAfter) {
+                setSearchExpanded(false);
+                searchInput.blur();
+            }
+
+            handleMarkerHighlight(item);
+        }
+
+        // the box opens showing what was searched for last time, but it does not
+        // filter the map until it is actually opened
+        if (prefs.lastSearch) {
+            isProgrammaticInput = true;
+            searchInput.value = prefs.lastSearch;
+            isProgrammaticInput = false;
+        }
+        updateSearchChrome();
+
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.layer-chips') &&
+                !e.target.closest('.custom-controls') &&
+                !e.target.closest('.cluster-controls-box') &&
+                !e.target.closest('.leaflet-popup') &&
+                !e.target.closest('.marker-label')) {
+                handleMarkerHighlight(null);
+                setSearchExpanded(false);
+            }
+            if (!e.target.closest('.cluster-controls-box')) {
+                clusterPopover.classList.remove('is-open');
+                clusterBtn.classList.remove('is-on');
+            }
+        });
+    </script>
+</body>
+</html>
