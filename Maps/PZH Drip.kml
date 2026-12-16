@@ -1,0 +1,3418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>PZH Drip.kml</name>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	<Schema name="assets_DRIP-6csv" id="S_assets_DRIP_6csv_SDD">
+		<SimpleField type="string" name="naam_">
+			<displayName>&lt;b&gt;naam:&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="latitude_">
+			<displayName>&lt;b&gt;latitude:&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="longitude_">
+			<displayName>&lt;b&gt;longitude:&lt;/b&gt;</displayName>
+		</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle00">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle01">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle1">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle3">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle4">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle5">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle50">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle51">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle510">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle511">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle512">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle513">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle514">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle515">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle516">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle517">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle518">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle519">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle52">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle520">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle521">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle522">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle523">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle524">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle525">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle526">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle527">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle528">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle529">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle53">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle530">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle531">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle532">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle533">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle534">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle535">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle536">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle537">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle538">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle539">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle54">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle540">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle541">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle542">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle543">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle544">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle545">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle546">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle547">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle548">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle549">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle55">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle56">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle57">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle58">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle59">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="hlightPointStyle6">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle00">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle01">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle2">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle3">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle30">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle31">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle310">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle311">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle312">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle313">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle314">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle315">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle316">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle317">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle318">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle319">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle32">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle320">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle321">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle322">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle323">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle324">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle325">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle326">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle327">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle328">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle329">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle33">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle330">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle331">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle332">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle333">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle334">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle335">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle336">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle337">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle338">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle339">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle34">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle340">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle341">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle342">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle343">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle344">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle345">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle346">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle347">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle348">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle349">
+		<IconStyle>
+			<color>ffff0000</color>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle35">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle36">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle37">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle38">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle39">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle4">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle5">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle6">
+		<IconStyle>
+			<heading>0</heading>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+			</Icon>
+			<hotSpot x="0.5" y="0.5" xunits="fraction" yunits="fraction"/>
+			<gx:headingMode>auto</gx:headingMode>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>naam:</b></td><td>$[assets_DRIP-6csv/naam_]</td></tr>
+  <tr><td><b>latitude:</b></td><td>$[assets_DRIP-6csv/latitude_]</td></tr>
+  <tr><td><b>longitude:</b></td><td>$[assets_DRIP-6csv/longitude_]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap0">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle00</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle4</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap00">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle4</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle3</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap10">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle5</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle00</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap2">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle328</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle529</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap20">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle319</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle518</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap21">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle35</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle58</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap210">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle327</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle533</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap211">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle3</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle548</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap212">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle330</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle527</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap213">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle331</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle534</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap214">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle342</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle535</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap215">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle340</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle540</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap216">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle347</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle542</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap217">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle339</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle539</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap218">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle317</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle57</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap219">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle341</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle56</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap22">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle39</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle50</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap220">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle33</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle54</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap221">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle325</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle522</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap222">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle313</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle514</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap223">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle38</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle516</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap224">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle36</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle511</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap225">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle345</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle52</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap226">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle334</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle541</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap227">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle318</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle528</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap228">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle316</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle59</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap229">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle348</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle547</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap23">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle344</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle536</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap230">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle310</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle513</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap231">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle323</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle519</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap232">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle346</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle549</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap233">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle321</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle523</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap234">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle326</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle524</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap235">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle37</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle521</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap236">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle322</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle526</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap237">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle320</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle530</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap238">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle30</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle5</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap239">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle31</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle53</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap24">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle337</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle537</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap240">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle34</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle510</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap241">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle349</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle546</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap242">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle312</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle520</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap243">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle324</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle525</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap244">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle338</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle544</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap245">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle335</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle543</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap246">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle329</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle532</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap247">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle332</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle531</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap248">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle32</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle55</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap249">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle314</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle515</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap25">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle311</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle512</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap26">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle343</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle51</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap27">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle333</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle538</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap28">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle315</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle517</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap29">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle336</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle545</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap3">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle2</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle01</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap4">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle6</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle6</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="pointStyleMap5">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle01</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle1</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>PZH Drip</name>
+		<Placemark>
+			<name>A44 R 8.2 toerit (tbv N206) (niet gevonden)</name>
+			<styleUrl>#pointStyleMap217</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">A44 R 8.2 toerit (tbv N206)</SimpleData>
+					<SimpleData name="latitude_">52.222</SimpleData>
+					<SimpleData name="longitude_">4.54401</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.544005393981894,52.22198968663903,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 01 - Prinses Beatrixlaan Noord Rijswijk</name>
+			<styleUrl>#pointStyleMap20</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Prinses Beatrixlaan Noord Rijswijk</SimpleData>
+					<SimpleData name="latitude_">52.0238</SimpleData>
+					<SimpleData name="longitude_">4.32627</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.326272976686498,52.02380664137702,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 03 - N211 L 21.3 Wateringen</name>
+			<styleUrl>#pointStyleMap226</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 L 21.3 Wateringen</SimpleData>
+					<SimpleData name="latitude_">52.0118</SimpleData>
+					<SimpleData name="longitude_">4.29681</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.296805174274501,52.01175090372201,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 09 - N211 L 14.3 Poeldijk</name>
+			<styleUrl>#pointStyleMap213</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 L 14.3 Poeldijk</SimpleData>
+					<SimpleData name="latitude_">52.0332</SimpleData>
+					<SimpleData name="longitude_">4.22635</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.22635139690688,52.03316279271998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 101 - D1 Sluisdijk 1 2809 NA Gouda</name>
+			<styleUrl>#pointStyleMap28</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">DRIP 101-D1 Sluisdijk 1 2809 NA Gouda</SimpleData>
+					<SimpleData name="latitude_">52.0163</SimpleData>
+					<SimpleData name="longitude_">4.69395</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.69399878685601,52.00205005554726,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 102 - D2 Nieuwe Gouwe OZ 2803 RA Gouda</name>
+			<styleUrl>#pointStyleMap222</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">DRIP 102-D2 Nieuwe Gouwe OZ 2803 RA Gouda</SimpleData>
+					<SimpleData name="latitude_">52.0231</SimpleData>
+					<SimpleData name="longitude_">4.67147</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.671474695205688,52.02312158531602,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 103 - D3 Otweg 2 2771 WB Boskoop</name>
+			<styleUrl>#pointStyleMap238</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">DRIP 103-D3 Otweg 2 2771 WB Boskoop</SimpleData>
+					<SimpleData name="latitude_">52.0864</SimpleData>
+					<SimpleData name="longitude_">4.6619</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.661904573440512,52.08636940632299,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 104 - D4 Kortsteekterbuurt 9 2407 AE Alphen a/d Rijn</name>
+			<styleUrl>#pointStyleMap248</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">DRIP 104-D4 Kortsteekterbuurt 9 2407 AE Alphen a/d Rijn</SimpleData>
+					<SimpleData name="latitude_">52.1193</SimpleData>
+					<SimpleData name="longitude_">4.67483</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.674832820892294,52.11927401466699,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 105 - D5 Wilhelminakade 10 2741 JV Waddinxveen</name>
+			<styleUrl>#pointStyleMap241</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">DRIP 105-D5 Wilhelminakade 10 2741 JV Waddinxveen</SimpleData>
+					<SimpleData name="latitude_">52.027</SimpleData>
+					<SimpleData name="longitude_">4.66457</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.663699248030831,52.02752451526734,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 107 - D7 Molenaarsweg 51 2401 LL Alphen a/d Rijn</name>
+			<styleUrl>#pointStyleMap212</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">107-D7 Molenaarsweg 51 2401 LL Alphen a/d Rijn</SimpleData>
+					<SimpleData name="latitude_">52.1431</SimpleData>
+					<SimpleData name="longitude_">4.64698</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.6469753980637,52.143118462957,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 13 - N213 R 10.7 Poeldijk</name>
+			<styleUrl>#pointStyleMap239</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N213 R 10.7 Poeldijk</SimpleData>
+					<SimpleData name="latitude_">52.0209</SimpleData>
+					<SimpleData name="longitude_">4.21307</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.213065469328781,52.02090395168501,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 14 - N211 R 12.7 Poeldijk</name>
+			<styleUrl>#pointStyleMap230</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 R 12.7 Poeldijk</SimpleData>
+					<SimpleData name="latitude_">52.0225</SimpleData>
+					<SimpleData name="longitude_">4.2107</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.210704556466132,52.02253516936702,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 15 - N211 R 10.6 Monster</name>
+			<styleUrl>#pointStyleMap234</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 R 10.6 Monster</SimpleData>
+					<SimpleData name="latitude_">52.0214</SimpleData>
+					<SimpleData name="longitude_">4.17945</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.17945030613418,52.021400825272,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 16 - N211 L 9.4 Monster</name>
+			<styleUrl>#pointStyleMap224</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 L 9.4 Monster</SimpleData>
+					<SimpleData name="latitude_">52.0204</SimpleData>
+					<SimpleData name="longitude_">4.16273</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.162725877315503,52.02043475868899,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 17 - N211 L 5.8 &apos;s Gravezande</name>
+			<styleUrl>#pointStyleMap236</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 L 5.8 &apos;s Gravezande</SimpleData>
+					<SimpleData name="latitude_">51.9979</SimpleData>
+					<SimpleData name="longitude_">4.14205</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.142046953373026,51.99789144012799,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 18 - N211 R 5.1 &apos;s Gravezande</name>
+			<styleUrl>#pointStyleMap237</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N211 R 5.1 &apos;s Gravezande</SimpleData>
+					<SimpleData name="latitude_">51.9924</SimpleData>
+					<SimpleData name="longitude_">4.13896</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.138956000000014,51.99240100000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 19 - N220 R 1.2 &apos;s Gravezande</name>
+			<styleUrl>#pointStyleMap232</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N220 R 1.2 &apos;s Gravezande</SimpleData>
+					<SimpleData name="latitude_">51.9892</SimpleData>
+					<SimpleData name="longitude_">4.15665</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.156648497028286,51.98916380288,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 20 - N220 L 1.9 &apos;s Gravenzande</name>
+			<styleUrl>#pointStyleMap228</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N220 L 1.9 &apos;s Gravenzande</SimpleData>
+					<SimpleData name="latitude_">51.9851</SimpleData>
+					<SimpleData name="longitude_">4.16736</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.167362730950077,51.98509880838299,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 21 - Piet Struijkweg Naaldwijk</name>
+			<styleUrl>#pointStyleMap225</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Piet Struijkweg Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9794</SimpleData>
+					<SimpleData name="longitude_">4.21301</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.213011999999976,51.97942299999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 22 - N223 R 7.5 Maasdijk</name>
+			<styleUrl>#pointStyleMap218</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N223 R 7.5 Maasdijk</SimpleData>
+					<SimpleData name="latitude_">51.97</SimpleData>
+					<SimpleData name="longitude_">4.2103</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.210304000000016,51.97004200000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 24 - A20 L 10.6 De Lier</name>
+			<styleUrl>#pointStyleMap243</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">A20 L 10.6 De Lier</SimpleData>
+					<SimpleData name="latitude_">51.6785</SimpleData>
+					<SimpleData name="longitude_">4.22033</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.220068751782355,51.96808832490584,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 25 - N223 L 9.0 De Lier</name>
+			<styleUrl>#pointStyleMap235</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N223 L 9.0 De Lier</SimpleData>
+					<SimpleData name="latitude_">51.9729</SimpleData>
+					<SimpleData name="longitude_">4.23173</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.231734,51.972901,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 28 - Middel Broekweg Naaldwijk</name>
+			<styleUrl>#pointStyleMap219</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Middel Broekweg Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9906</SimpleData>
+					<SimpleData name="longitude_">4.21624</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.216236705522505,51.99059825839897,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 29 - N213 R 5.4 Naaldwijk</name>
+			<styleUrl>#pointStyleMap220</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N213 R 5.4 Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9766</SimpleData>
+					<SimpleData name="longitude_">4.21848</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.2184802703559,51.97658089288801,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 30 - N470 L 1.0 Delft</name>
+			<styleUrl>#pointStyleMap214</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N470 L 1.0 Delft</SimpleData>
+					<SimpleData name="latitude_">51.9844</SimpleData>
+					<SimpleData name="longitude_">4.33417</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.334171086549783,51.984396315064,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 31 - Buitenhofdreef Delft</name>
+			<styleUrl>#pointStyleMap3</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">1</SimpleData>
+					<SimpleData name="latitude_">51.9869</SimpleData>
+					<SimpleData name="longitude_">4.34453</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.344530000000009,51.98687,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 32 - Derde Wereldreef Delft</name>
+			<styleUrl>#pointStyleMap0</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">2</SimpleData>
+					<SimpleData name="latitude_">51.9848</SimpleData>
+					<SimpleData name="longitude_">4.34602</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.34601999999999,51.98483999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 33 - Pr. Beatrixlaan Delft</name>
+			<styleUrl>#pointStyleMap4</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">3</SimpleData>
+					<SimpleData name="latitude_">51.989</SimpleData>
+					<SimpleData name="longitude_">4.35139</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.351390000000022,51.98902,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 34 - Voorhofdreef Delft</name>
+			<styleUrl>#pointStyleMap10</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">4</SimpleData>
+					<SimpleData name="latitude_">51.9905</SimpleData>
+					<SimpleData name="longitude_">4.35785</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.357850000000032,51.99049000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 35 - Tanthofdreef Delft</name>
+			<styleUrl>#pointStyleMap5</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">5</SimpleData>
+					<SimpleData name="latitude_">51.9886</SimpleData>
+					<SimpleData name="longitude_">4.36072</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.360719999999967,51.98862999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 36 - N465 R 1.5 Honselersdijk</name>
+			<styleUrl>#pointStyleMap246</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N465 R 1.5 Honselersdijk</SimpleData>
+					<SimpleData name="latitude_">51.9911</SimpleData>
+					<SimpleData name="longitude_">4.23908</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.239081999999983,51.99112599999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 37 - N222 L 2.8(4.4) Honselersdijk</name>
+			<styleUrl>#pointStyleMap27</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N222 L 2.8 Honselersdijk</SimpleData>
+					<SimpleData name="latitude_">51.9905</SimpleData>
+					<SimpleData name="longitude_">4.24721</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.247557048235104,51.99046054196956,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 41 - Strijplaan Oost Veiling Naaldwijk</name>
+			<styleUrl>#pointStyleMap29</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Strijplaan Oost Veiling Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9974</SimpleData>
+					<SimpleData name="longitude_">4.22844</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.228439999999996,51.99737,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 42 - Strijplaan West Veiling Naaldwijk</name>
+			<styleUrl>#pointStyleMap223</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Strijplaan West Veiling Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9959</SimpleData>
+					<SimpleData name="longitude_">4.22644</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.226437201223292,51.99589009109501,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 46 - Coldenhovelaan Maasdijk</name>
+			<styleUrl>#pointStyleMap229</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Coldenhovelaan Maasdijk</SimpleData>
+					<SimpleData name="latitude_">51.9512</SimpleData>
+					<SimpleData name="longitude_">4.2297</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.229699847885211,51.951188065586,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 50 - Van Berckelweg Noordwijk</name>
+			<styleUrl>#pointStyleMap244</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Van Berckelweg Noordwijk</SimpleData>
+					<SimpleData name="latitude_">52.2349</SimpleData>
+					<SimpleData name="longitude_">4.46023</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.46022760978702,52.23490723064998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 51 - N206 R 23.6 Noordwijk</name>
+			<styleUrl>#pointStyleMap227</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 R 23.6 Noordwijk</SimpleData>
+					<SimpleData name="latitude_">52.2236</SimpleData>
+					<SimpleData name="longitude_">4.45575</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.455750203704807,52.22363273504898,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 52 - N206 L 28.3 Noordwijkerhout</name>
+			<styleUrl>#pointStyleMap215</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 L 28.3 Noordwijkerhout</SimpleData>
+					<SimpleData name="latitude_">52.2584</SimpleData>
+					<SimpleData name="longitude_">4.49252</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.492520000000031,52.25836000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 53 - N206 R 25.6 Noordwijkerhout</name>
+			<styleUrl>#pointStyleMap22</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 R 25.6 Noordwijkerhout</SimpleData>
+					<SimpleData name="latitude_">52.2393</SimpleData>
+					<SimpleData name="longitude_">4.47025</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.470250000000009,52.23930000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 54 - N207 R 59.0 Lisse</name>
+			<styleUrl>#pointStyleMap24</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N207 R 59.0 Lisse</SimpleData>
+					<SimpleData name="latitude_">52.2746</SimpleData>
+					<SimpleData name="longitude_">4.57589</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.575887606325195,52.27458090332901,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 60 - N470 L 5.8 Delfgauw</name>
+			<styleUrl>#pointStyleMap231</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N470 L 5.8 Delfgauw</SimpleData>
+					<SimpleData name="latitude_">51.9978</SimpleData>
+					<SimpleData name="longitude_">4.39532</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.395321194529469,51.99781721858701,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 61 - N218 L 2.8 Spijkenisse</name>
+			<styleUrl>#pointStyleMap2</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N218 L 2.8 Spijkenisse</SimpleData>
+					<SimpleData name="latitude_">51.8585</SimpleData>
+					<SimpleData name="longitude_">4.29619</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.296186906919508,51.85852302090199,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 62 - N470 R 4.4 Delft</name>
+			<styleUrl>#pointStyleMap211</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N470 R 4.4 Delft</SimpleData>
+					<SimpleData name="latitude_">51.9931</SimpleData>
+					<SimpleData name="longitude_">4.37623</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.376230635929086,51.993099324235,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 66 - Oostweg Zuid Zoetermeer</name>
+			<styleUrl>#pointStyleMap245</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Oostweg Zuid Zoetermeer</SimpleData>
+					<SimpleData name="latitude_">52.0495</SimpleData>
+					<SimpleData name="longitude_">4.51486</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.514864535057099,52.04948017639902,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 70 - Nieuwe Gouwe OZ Gouda</name>
+			<styleUrl>#pointStyleMap23</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Nieuwe Gouwe OZ Gouda</SimpleData>
+					<SimpleData name="latitude_">52.0234</SimpleData>
+					<SimpleData name="longitude_">4.67161</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.671608552631392,52.02344423388001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 71 - N452 R 3.0 Waddinxveen</name>
+			<styleUrl>#pointStyleMap247</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N452 R 3.0 Waddinxveen</SimpleData>
+					<SimpleData name="latitude_">52.0276</SimpleData>
+					<SimpleData name="longitude_">4.66964</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.670406544145087,52.02770627274058,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 72 - N207 R 32.2 Alphen a/d Rijn</name>
+			<styleUrl>#pointStyleMap233</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N207 R 32.2 Alphen a/d Rijn</SimpleData>
+					<SimpleData name="latitude_">52.1107</SimpleData>
+					<SimpleData name="longitude_">4.67199</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.671994790729497,52.11072973146,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 73 - N207 L 32.7 Alphen a/d Rijn</name>
+			<styleUrl>#pointStyleMap216</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N207 L 32.7 Alphen a/d Rijn</SimpleData>
+					<SimpleData name="latitude_">52.115</SimpleData>
+					<SimpleData name="longitude_">4.67664</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.676636849212583,52.11501681925699,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 75 - N207 R 18.7 Gouda</name>
+			<styleUrl>#pointStyleMap242</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N207 R 18.7 Gouda</SimpleData>
+					<SimpleData name="latitude_">52.0083</SimpleData>
+					<SimpleData name="longitude_">4.67588</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.67587780952452,52.00833515163799,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 76 - N451 L 3.4 Gouda</name>
+			<styleUrl>#pointStyleMap221</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N451 L 3.4 Gouda</SimpleData>
+					<SimpleData name="latitude_">52.028</SimpleData>
+					<SimpleData name="longitude_">4.68446</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.684460878372176,52.027984640814,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Drip 77 - N207 L 22.9 Waddinxveen</name>
+			<styleUrl>#pointStyleMap26</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N207 L 22.9 Waddinxveen</SimpleData>
+					<SimpleData name="latitude_">52.0286</SimpleData>
+					<SimpleData name="longitude_">4.66304</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.66140287461249,52.03003855877773,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N206 L 15.8 Valkenburg</name>
+			<styleUrl>#pointStyleMap25</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 L 15.8 Valkenburg</SimpleData>
+					<SimpleData name="latitude_">52.1692</SimpleData>
+					<SimpleData name="longitude_">4.44402</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.442409904494791,52.17026140375861,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N206 L 9.5 Leiden</name>
+			<styleUrl>#pointStyleMap240</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 L 9.5 Leiden</SimpleData>
+					<SimpleData name="latitude_">52.1341</SimpleData>
+					<SimpleData name="longitude_">4.49019</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.490190000000012,52.13414000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N206 R 14.790 (rijnlandroute?)</name>
+			<LookAt>
+				<longitude>4.45749929624685</longitude>
+				<latitude>52.16533581651254</latitude>
+				<altitude>0</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<range>300</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#pointStyleMap249</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>4.45749929624685,52.16533581651254,554.9343428825114</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N206 R 8.6 Zoeterwoude</name>
+			<styleUrl>#pointStyleMap240</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N206 R 8.6 Zoeterwoude</SimpleData>
+					<SimpleData name="latitude_">52.1273</SimpleData>
+					<SimpleData name="longitude_">4.49556</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.495556999999994,52.12733100000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N213 L 8.0 Naaldwijk</name>
+			<styleUrl>#pointStyleMap21</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N213 L 8.0 Naaldwijk</SimpleData>
+					<SimpleData name="latitude_">51.9993</SimpleData>
+					<SimpleData name="longitude_">4.22072</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.220838554826425,51.99944899996989,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N223 R 14.9 Schipluiden</name>
+			<styleUrl>#pointStyleMap240</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/electronics.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">N223 R 14.9 Schipluiden</SimpleData>
+					<SimpleData name="latitude_">51.9945</SimpleData>
+					<SimpleData name="longitude_">4.30606</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.306063369380895,51.994454418263,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>N470 1.2 MiniDrip (tunnel)</name>
+			<LookAt>
+				<longitude>4.33181078027965</longitude>
+				<latitude>51.98403466701057</latitude>
+				<altitude>0</altitude>
+				<heading>0.0003617342664030031</heading>
+				<tilt>0</tilt>
+				<range>102.6941086958293</range>
+				<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+			</LookAt>
+			<styleUrl>#pointStyleMap00</styleUrl>
+			<Point>
+				<gx:drawOrder>1</gx:drawOrder>
+				<coordinates>4.331795785074513,51.9840559370836,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>Plesmanlaan Leiden</name>
+			<styleUrl>#pointStyleMap210</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_DRIP_6csv_SDD">
+					<SimpleData name="naam_">Plesmanlaan Leiden</SimpleData>
+					<SimpleData name="latitude_">52.1655</SimpleData>
+					<SimpleData name="longitude_">4.45571</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.457385176139665,52.16533882153932,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

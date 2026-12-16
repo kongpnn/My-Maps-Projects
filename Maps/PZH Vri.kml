@@ -1,0 +1,3765 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>PZH Vri.kml</name>
+	<visibility>0</visibility>
+	<atom:link rel="app" href="https://www.google.com/earth/about/versions/#earth-pro" title="Google Earth Pro 7.3.7.1463"></atom:link>
+	<Schema name="assets VRI-4" id="S_assets_VRI_4_ISSSDD">
+		<SimpleField type="int" name="code">
+			<displayName>&lt;b&gt;code&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="naam">
+			<displayName>&lt;b&gt;naam&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="Naam2">
+			<displayName>&lt;b&gt;Naam2&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="string" name="leverancier">
+			<displayName>&lt;b&gt;leverancier&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="latitude">
+			<displayName>&lt;b&gt;latitude&lt;/b&gt;</displayName>
+		</SimpleField>
+		<SimpleField type="double" name="longitude">
+			<displayName>&lt;b&gt;longitude&lt;/b&gt;</displayName>
+		</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle0">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>code</b></td><td>$[assets VRI-4/code]</td></tr>
+  <tr><td><b>naam</b></td><td>$[assets VRI-4/naam]</td></tr>
+  <tr><td><b>Naam2</b></td><td>$[assets VRI-4/Naam2]</td></tr>
+  <tr><td><b>leverancier</b></td><td>$[assets VRI-4/leverancier]</td></tr>
+  <tr><td><b>latitude</b></td><td>$[assets VRI-4/latitude]</td></tr>
+  <tr><td><b>longitude</b></td><td>$[assets VRI-4/longitude]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle0">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>code</b></td><td>$[assets VRI-4/code]</td></tr>
+  <tr><td><b>naam</b></td><td>$[assets VRI-4/naam]</td></tr>
+  <tr><td><b>Naam2</b></td><td>$[assets VRI-4/Naam2]</td></tr>
+  <tr><td><b>leverancier</b></td><td>$[assets VRI-4/leverancier]</td></tr>
+  <tr><td><b>latitude</b></td><td>$[assets VRI-4/latitude]</td></tr>
+  <tr><td><b>longitude</b></td><td>$[assets VRI-4/longitude]</td></tr>
+</table>]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap1">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle0</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle0</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>PZH Vri.kmz</name>
+		<visibility>0</visibility>
+		<Camera>
+			<longitude>4.552815599860593</longitude>
+			<latitude>51.55652221181174</latitude>
+			<altitude>132522.4590830907</altitude>
+			<heading>0.1728889829398441</heading>
+			<tilt>14.51135720706158</tilt>
+			<roll>-0.6314238671487434</roll>
+			<gx:altitudeMode>relativeToSeaFloor</gx:altitudeMode>
+		</Camera>
+		<Placemark>
+			<name>K601 N206 - A44-West</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">601</SimpleData>
+					<SimpleData name="naam">N206 - A44-West</SimpleData>
+					<SimpleData name="Naam2">K601 N206 - A44-West</SimpleData>
+					<SimpleData name="leverancier">Swarco</SimpleData>
+					<SimpleData name="latitude">52.166</SimpleData>
+					<SimpleData name="longitude">4.449</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.44900000000001,52.16599999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K602 N206 - Torenvlietslaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">602</SimpleData>
+					<SimpleData name="naam">N206 - Torenvlietslaan</SimpleData>
+					<SimpleData name="Naam2">K602 N206 - Torenvlietslaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.17</SimpleData>
+					<SimpleData name="longitude">4.442</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.442000000000004,52.17000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K603 N206 - N441 - Wassenaarseweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">603</SimpleData>
+					<SimpleData name="naam">N206 - N441 - Wassenaarseweg</SimpleData>
+					<SimpleData name="Naam2">K603 N206 - N441 - Wassenaarseweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.186</SimpleData>
+					<SimpleData name="longitude">4.418</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.418000000000006,52.18599999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K604 N206 - Molentuinweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">604</SimpleData>
+					<SimpleData name="naam">N206 - Molentuinweg</SimpleData>
+					<SimpleData name="Naam2">K604 N206 - Molentuinweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.19</SimpleData>
+					<SimpleData name="longitude">4.421</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.420999999999986,52.18999999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K608 N206 - N447 - Churchilllaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">608</SimpleData>
+					<SimpleData name="naam">N206 - N447 - Churchilllaan</SimpleData>
+					<SimpleData name="Naam2">K608 N206 - N447 - Churchilllaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.14</SimpleData>
+					<SimpleData name="longitude">4.479</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.479000000000006,52.13999999999997,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K609 N206 - Rooseveltstraat</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">609</SimpleData>
+					<SimpleData name="naam">N206 - Rooseveltstraat</SimpleData>
+					<SimpleData name="Naam2">K609 N206 - Rooseveltstraat</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.141</SimpleData>
+					<SimpleData name="longitude">4.482</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.481999999999986,52.14099999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K610 N206 - Lammenschansplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">610</SimpleData>
+					<SimpleData name="naam">N206 - Lammenschansplein</SimpleData>
+					<SimpleData name="Naam2">K610 N206 - Lammenschansplein</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.141</SimpleData>
+					<SimpleData name="longitude">4.486</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.485999999999972,52.14099999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K611 N206 - A4-West - Hofvlietweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">611</SimpleData>
+					<SimpleData name="naam">N206 - A4-West - Hofvlietweg</SimpleData>
+					<SimpleData name="Naam2">K611 N206 - A4-West - Hofvlietweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.132</SimpleData>
+					<SimpleData name="longitude">4.491</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.491000000000005,52.132,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K612 N206 - A4-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">612</SimpleData>
+					<SimpleData name="naam">N206 - A4-Oost</SimpleData>
+					<SimpleData name="Naam2">K612 N206 - A4-Oost</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.129</SimpleData>
+					<SimpleData name="longitude">4.495</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.494999999999991,52.12899999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K613 N206 - Dirk v.Santhorstweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">613</SimpleData>
+					<SimpleData name="naam">N206 - Dirk v.Santhorstweg</SimpleData>
+					<SimpleData name="Naam2">K613 N206 - Dirk v.Santhorstweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.127</SimpleData>
+					<SimpleData name="longitude">4.495</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.494999999999991,52.12700000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K701 N207 - Burg. Bakhuizenlaan - Dr. StapensÃ©astraat</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">701</SimpleData>
+					<SimpleData name="naam">N207 - Burg. Bakhuizenlaan - Dr. StapensÃ©astraat</SimpleData>
+					<SimpleData name="Naam2">K701 N207 - Burg. Bakhuizenlaan - Dr. StapensÃ©astraat</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.224</SimpleData>
+					<SimpleData name="longitude">4.676</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.675999999999978,52.224,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K702 N207 - N446</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">702</SimpleData>
+					<SimpleData name="naam">N207 - N446</SimpleData>
+					<SimpleData name="Naam2">K702 N207 - N446</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.167</SimpleData>
+					<SimpleData name="longitude">4.667</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.666999999999999,52.16699999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K703 N207 - Oranje Nassaubrug - Kortsteekterweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">703</SimpleData>
+					<SimpleData name="naam">N207 - Oranje Nassaubrug - Kortsteekterweg</SimpleData>
+					<SimpleData name="Naam2">K703 N207 - Oranje Nassaubrug - Kortsteekterweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.12</SimpleData>
+					<SimpleData name="longitude">4.677</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.676999999999985,52.12,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K705 N207 - Hefbrug - Brugweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">705</SimpleData>
+					<SimpleData name="naam">N207 - Hefbrug - Brugweg</SimpleData>
+					<SimpleData name="Naam2">K705 N207 - Hefbrug - Brugweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.043</SimpleData>
+					<SimpleData name="longitude">4.66</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.659999999999993,52.04300000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K707 N207 - OTA</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">707</SimpleData>
+					<SimpleData name="naam">N207 - OTA</SimpleData>
+					<SimpleData name="Naam2">K707 N207 - OTA</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.11</SimpleData>
+					<SimpleData name="longitude">4.671</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.670999999999985,52.11000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K711 N207 - Limes-lus</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">711</SimpleData>
+					<SimpleData name="naam">N207 - Limes-lus</SimpleData>
+					<SimpleData name="Naam2">K711 N207 - Limes-lus</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.115</SimpleData>
+					<SimpleData name="longitude">4.677</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.676999999999985,52.11500000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K903 N209 - De Kulck - Leeuwenhoekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">903</SimpleData>
+					<SimpleData name="naam">N209 - De Kulck - Leeuwenhoekweg</SimpleData>
+					<SimpleData name="Naam2">K903 N209 - De Kulck - Leeuwenhoekweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.99</SimpleData>
+					<SimpleData name="longitude">4.514</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.513999999999996,51.98999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K907 N209 - Oosteindseweg - Schreyrackseweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">907</SimpleData>
+					<SimpleData name="naam">N209 - Oosteindseweg - Schreyrackseweg</SimpleData>
+					<SimpleData name="Naam2">K907 N209 - Oosteindseweg - Schreyrackseweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.994</SimpleData>
+					<SimpleData name="longitude">4.521</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.521000000000002,51.99400000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K908 N209/De Kulck/Leeuwenhoekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">908</SimpleData>
+					<SimpleData name="naam">N209/De Kulck/Leeuwenhoekweg</SimpleData>
+					<SimpleData name="Naam2">K908 N209/De Kulck/Leeuwenhoekweg</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">51.99</SimpleData>
+					<SimpleData name="longitude">4.514</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.513999999999996,51.98999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K909 N209 - Overbuurtseweg - Hoekeindseweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">909</SimpleData>
+					<SimpleData name="naam">N209 - Overbuurtseweg - Hoekeindseweg</SimpleData>
+					<SimpleData name="Naam2">K909 N209 - Overbuurtseweg - Hoekeindseweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.004</SimpleData>
+					<SimpleData name="longitude">4.526</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.525999999999994,52.004,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K910 N209 - Groendalseweg - Heulslootweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">910</SimpleData>
+					<SimpleData name="naam">N209 - Groendalseweg - Heulslootweg</SimpleData>
+					<SimpleData name="Naam2">K910 N209 - Groendalseweg - Heulslootweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.019</SimpleData>
+					<SimpleData name="longitude">4.533</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.533,52.01900000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K911 N209 - Veiling - Anjerweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">911</SimpleData>
+					<SimpleData name="naam">N209 - Veiling - Anjerweg</SimpleData>
+					<SimpleData name="Naam2">K911 N209 - Veiling - Anjerweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.027</SimpleData>
+					<SimpleData name="longitude">4.537</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.536999999999987,52.02699999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K914 N209 - Dorpsstraat</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">914</SimpleData>
+					<SimpleData name="naam">N209 - Dorpsstraat</SimpleData>
+					<SimpleData name="Naam2">K914 N209 - Dorpsstraat</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.096</SimpleData>
+					<SimpleData name="longitude">4.59</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.590000000000014,52.096,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K915 N209 - N11-Noord</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">915</SimpleData>
+					<SimpleData name="naam">N209 - N11-Noord</SimpleData>
+					<SimpleData name="Naam2">K915 N209 - N11-Noord</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.123</SimpleData>
+					<SimpleData name="longitude">4.583</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.583000000000008,52.12299999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K921 N209 - Laan van Mathenesse</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">921</SimpleData>
+					<SimpleData name="naam">N209 - Laan van Mathenesse</SimpleData>
+					<SimpleData name="Naam2">K921 N209 - Laan van Mathenesse</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.031</SimpleData>
+					<SimpleData name="longitude">4.539</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.539,52.03100000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K922 N209 - A12-Noord+Zuid</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">922</SimpleData>
+					<SimpleData name="naam">N209 - A12-Noord+Zuid</SimpleData>
+					<SimpleData name="Naam2">K922 N209 - A12-Noord+Zuid</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.036</SimpleData>
+					<SimpleData name="longitude">4.54</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.540000000000006,52.03600000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K923 N209 - Zoetermeerselaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">923</SimpleData>
+					<SimpleData name="naam">N209 - Zoetermeerselaan</SimpleData>
+					<SimpleData name="Naam2">K923 N209 - Zoetermeerselaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.04</SimpleData>
+					<SimpleData name="longitude">4.542</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.542000000000019,52.04,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K924 N209 - AustraliÃ«weg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">924</SimpleData>
+					<SimpleData name="naam">N209 - AustraliÃ«weg</SimpleData>
+					<SimpleData name="Naam2">K924 N209 - AustraliÃ«weg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.048</SimpleData>
+					<SimpleData name="longitude">4.546</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.546000000000006,52.04800000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K973 Zoetermeerselaan - Prismalaan-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">973</SimpleData>
+					<SimpleData name="naam">Zoetermeerselaan - Prismalaan-Oost</SimpleData>
+					<SimpleData name="Naam2">K973 Zoetermeerselaan - Prismalaan-Oost</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.04</SimpleData>
+					<SimpleData name="longitude">4.539</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.539,52.04,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1101 N211 - N213 - Voorstraat</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1101</SimpleData>
+					<SimpleData name="naam">N211 - N213 - Voorstraat</SimpleData>
+					<SimpleData name="Naam2">K1101 N211 - N213 - Voorstraat</SimpleData>
+					<SimpleData name="leverancier">Swarco</SimpleData>
+					<SimpleData name="latitude">52.022</SimpleData>
+					<SimpleData name="longitude">4.212</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.211999999999976,52.022,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1105 N211 - N220 - Nieuwlandsedijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1105</SimpleData>
+					<SimpleData name="naam">N211 - N220 - Nieuwlandsedijk</SimpleData>
+					<SimpleData name="Naam2">K1105 N211 - N220 - Nieuwlandsedijk</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.993</SimpleData>
+					<SimpleData name="longitude">4.14</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.139999999999984,51.99300000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1111 N211 - Dr.Weitjenslaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1111</SimpleData>
+					<SimpleData name="naam">N211 - Dr.Weitjenslaan</SimpleData>
+					<SimpleData name="Naam2">K1111 N211 - Dr.Weitjenslaan</SimpleData>
+					<SimpleData name="leverancier">Swarco</SimpleData>
+					<SimpleData name="latitude">5.202</SimpleData>
+					<SimpleData name="longitude">4.218</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.217999999999975,5.201999999999987,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1120 N211 - Laan van Wateringse Veld</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1120</SimpleData>
+					<SimpleData name="naam">N211 - Laan van Wateringse Veld</SimpleData>
+					<SimpleData name="Naam2">K1120 N211 - Laan van Wateringse Veld</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.014</SimpleData>
+					<SimpleData name="longitude">4.305</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.305000000000025,52.01400000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1121 N211 - A4 Harnaschknoop-West</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1121</SimpleData>
+					<SimpleData name="naam">N211 - A4 Harnaschknoop-West</SimpleData>
+					<SimpleData name="Naam2">K1121 N211 - A4 Harnaschknoop-West</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.013</SimpleData>
+					<SimpleData name="longitude">4.311</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.311000000000025,52.01300000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1122 N211 - A4 Harnaschknoop-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1122</SimpleData>
+					<SimpleData name="naam">N211 - A4 Harnaschknoop-Oost</SimpleData>
+					<SimpleData name="Naam2">K1122 N211 - A4 Harnaschknoop-Oost</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.012</SimpleData>
+					<SimpleData name="longitude">4.314</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.314000000000004,52.012,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1302 N213 - N222 Vlietpolderplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1302</SimpleData>
+					<SimpleData name="naam">N213 - N222 Vlietpolderplein</SimpleData>
+					<SimpleData name="Naam2">K1302 N213 - N222 Vlietpolderplein</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.981</SimpleData>
+					<SimpleData name="longitude">4.22</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.219999999999988,51.98100000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1303 N213 - Mr.Jan Tuningstraat - Lange Broekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1303</SimpleData>
+					<SimpleData name="naam">N213 - Mr.Jan Tuningstraat - Lange Broekweg</SimpleData>
+					<SimpleData name="Naam2">K1303 N213 - Mr.Jan Tuningstraat - Lange Broekweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.988</SimpleData>
+					<SimpleData name="longitude">4.221</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.220999999999995,51.98800000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1304 N213 - N465 - Middelbroekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1304</SimpleData>
+					<SimpleData name="naam">N213 - N465 - Middelbroekweg</SimpleData>
+					<SimpleData name="Naam2">K1304 N213 - N465 - Middelbroekweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.992</SimpleData>
+					<SimpleData name="longitude">4.222</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.222000000000001,51.99199999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1306 N213 - Nieuweweg - Bospolder Rolpaal</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1306</SimpleData>
+					<SimpleData name="naam">N213 - Nieuweweg - Bospolder Rolpaal</SimpleData>
+					<SimpleData name="Naam2">K1306 N213 - Nieuweweg - Bospolder Rolpaal</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.011</SimpleData>
+					<SimpleData name="longitude">4.215</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.214999999999995,52.01100000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1401 N214 - Veerweg - Parallelweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1401</SimpleData>
+					<SimpleData name="naam">N214 - Veerweg - Parallelweg</SimpleData>
+					<SimpleData name="Naam2">K1401 N214 - Veerweg - Parallelweg</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.841</SimpleData>
+					<SimpleData name="longitude">4.715</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.714999999999994,51.84100000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1540 N215 Snelheidsprojekt molendijk /128</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1540</SimpleData>
+					<SimpleData name="naam">N215 Snelheidsprojekt molendijk /128</SimpleData>
+					<SimpleData name="Naam2">K1540 N215 Snelheidsprojekt molendijk /128</SimpleData>
+					<SimpleData name="leverancier">Gatso</SimpleData>
+					<SimpleData name="latitude">51.719</SimpleData>
+					<SimpleData name="longitude">4.173</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.173,51.71900000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1601 N216 - A15-Oost De Banne</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1601</SimpleData>
+					<SimpleData name="naam">N216 - A15-Oost De Banne</SimpleData>
+					<SimpleData name="Naam2">K1601 N216 - A15-Oost De Banne</SimpleData>
+					<SimpleData name="leverancier">Swarco</SimpleData>
+					<SimpleData name="latitude">51.843</SimpleData>
+					<SimpleData name="longitude">4.943</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.943000000000008,51.84300000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1604 N216 - N214</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1604</SimpleData>
+					<SimpleData name="naam">N216 - N214</SimpleData>
+					<SimpleData name="Naam2">K1604 N216 - N214</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.88</SimpleData>
+					<SimpleData name="longitude">4.895</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.895000000000014,51.87999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1701 N217 - A29-West</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1701</SimpleData>
+					<SimpleData name="naam">N217 - A29-West</SimpleData>
+					<SimpleData name="Naam2">K1701 N217 - A29-West</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.817</SimpleData>
+					<SimpleData name="longitude">4.49</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.489999999999998,51.81700000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1702 N217 - A29-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1702</SimpleData>
+					<SimpleData name="naam">N217 - A29-Oost</SimpleData>
+					<SimpleData name="Naam2">K1702 N217 - A29-Oost</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.816</SimpleData>
+					<SimpleData name="longitude">4.491</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.491000000000005,51.81600000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1702 N217/A29 OOST</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1702</SimpleData>
+					<SimpleData name="naam">N217/A29 OOST</SimpleData>
+					<SimpleData name="Naam2">K1702 N217/A29 OOST</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.816</SimpleData>
+					<SimpleData name="longitude">4.491</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.491000000000005,51.81600000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1703 N217 - N489 - Reedijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1703</SimpleData>
+					<SimpleData name="naam">N217 - N489 - Reedijk</SimpleData>
+					<SimpleData name="Naam2">K1703 N217 - N489 - Reedijk</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.814</SimpleData>
+					<SimpleData name="longitude">4.495</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.494999999999991,51.81399999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1704 N217 - Vrouwe Huisjesweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1704</SimpleData>
+					<SimpleData name="naam">N217 - Vrouwe Huisjesweg</SimpleData>
+					<SimpleData name="Naam2">K1704 N217 - Vrouwe Huisjesweg</SimpleData>
+					<SimpleData name="leverancier">Dynniq</SimpleData>
+					<SimpleData name="latitude">51.804</SimpleData>
+					<SimpleData name="longitude">4.518</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.517999999999982,51.80400000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1770 N217 - Tienvoet</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1770</SimpleData>
+					<SimpleData name="naam">N217 - Tienvoet</SimpleData>
+					<SimpleData name="Naam2">K1770 N217 - Tienvoet</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">51.82</SimpleData>
+					<SimpleData name="longitude">4.478</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.478,51.81999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1800 N218 - A15-Noord+Zuid Hartelkruis</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1800</SimpleData>
+					<SimpleData name="naam">N218 - A15-Noord+Zuid Hartelkruis</SimpleData>
+					<SimpleData name="Naam2">K1800 N218 - A15-Noord+Zuid Hartelkruis</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.868</SimpleData>
+					<SimpleData name="longitude">4.307</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.306999999999999,51.86799999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1801 N218 - N493 - Hartelweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1801</SimpleData>
+					<SimpleData name="naam">N218 - N493 - Hartelweg</SimpleData>
+					<SimpleData name="Naam2">K1801 N218 - N493 - Hartelweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.856</SimpleData>
+					<SimpleData name="longitude">4.301</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.300999999999999,51.85599999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1802 N218 - Malledijk - Borgtweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1802</SimpleData>
+					<SimpleData name="naam">N218 - Malledijk - Borgtweg</SimpleData>
+					<SimpleData name="Naam2">K1802 N218 - Malledijk - Borgtweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.859</SimpleData>
+					<SimpleData name="longitude">4.293</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.292999999999987,51.85900000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1804 N218 - Oude Singel - Polderweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1804</SimpleData>
+					<SimpleData name="naam">N218 - Oude Singel - Polderweg</SimpleData>
+					<SimpleData name="Naam2">K1804 N218 - Oude Singel - Polderweg</SimpleData>
+					<SimpleData name="leverancier">Swarco</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.261</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.260999999999977,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1806 N218 - Verdouwenhoeck - Stationsweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1806</SimpleData>
+					<SimpleData name="naam">N218 - Verdouwenhoeck - Stationsweg</SimpleData>
+					<SimpleData name="Naam2">K1806 N218 - Verdouwenhoeck - Stationsweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.861</SimpleData>
+					<SimpleData name="longitude">4.238</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.237999999999986,51.86099999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1807 N218 - N494 - Wellebrug</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1807</SimpleData>
+					<SimpleData name="naam">N218 - N494 - Wellebrug</SimpleData>
+					<SimpleData name="Naam2">K1807 N218 - N494 - Wellebrug</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.867</SimpleData>
+					<SimpleData name="longitude">4.224</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.223999999999974,51.86699999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1809 N218 - N57-West+Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1809</SimpleData>
+					<SimpleData name="naam">N218 - N57-West+Oost</SimpleData>
+					<SimpleData name="Naam2">K1809 N218 - N57-West+Oost</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.889</SimpleData>
+					<SimpleData name="longitude">4.197</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.196999999999997,51.88900000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1820 N218/Hartelcorridor Master</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1820</SimpleData>
+					<SimpleData name="naam">N218/Hartelcorridor Master</SimpleData>
+					<SimpleData name="Naam2">K1820 N218/Hartelcorridor Master</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.868</SimpleData>
+					<SimpleData name="longitude">4.307</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.306999999999999,51.86799999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1821 N218/Hartelcorridor Slave</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1821</SimpleData>
+					<SimpleData name="naam">N218/Hartelcorridor Slave</SimpleData>
+					<SimpleData name="Naam2">K1821 N218/Hartelcorridor Slave</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.862</SimpleData>
+					<SimpleData name="longitude">4.307</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.306999999999999,51.86199999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1871 N218 - AKI busbaan benzinepomp</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1871</SimpleData>
+					<SimpleData name="naam">N218 - AKI busbaan benzinepomp</SimpleData>
+					<SimpleData name="Naam2">K1871 N218 - AKI busbaan benzinepomp</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.247</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.247000000000005,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1872 N218 - AHOB busbaan - Ringdijk - Middeldijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1872</SimpleData>
+					<SimpleData name="naam">N218 - AHOB busbaan - Ringdijk - Middeldijk</SimpleData>
+					<SimpleData name="Naam2">K1872 N218 - AHOB busbaan - Ringdijk - Middeldijk</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.857</SimpleData>
+					<SimpleData name="longitude">4.251</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.250999999999991,51.857,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1873 N218 - GOP busbaan Malledijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1873</SimpleData>
+					<SimpleData name="naam">N218 - GOP busbaan Malledijk</SimpleData>
+					<SimpleData name="Naam2">K1873 N218 - GOP busbaan Malledijk</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.295</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.295,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1874 N218 - GOP busbaan Oude Singel</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1874</SimpleData>
+					<SimpleData name="naam">N218 - GOP busbaan Oude Singel</SimpleData>
+					<SimpleData name="Naam2">K1874 N218 - GOP busbaan Oude Singel</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.263</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.26299999999999,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1876 N218 - GOP busbaan Verdouwenhoeck</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1876</SimpleData>
+					<SimpleData name="naam">N218 - GOP busbaan Verdouwenhoeck</SimpleData>
+					<SimpleData name="Naam2">K1876 N218 - GOP busbaan Verdouwenhoeck</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.86</SimpleData>
+					<SimpleData name="longitude">4.238</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.237999999999986,51.86000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1901 N219 - A12-Noord+Zuid</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1901</SimpleData>
+					<SimpleData name="naam">N219 - A12-Noord+Zuid</SimpleData>
+					<SimpleData name="Naam2">K1901 N219 - A12-Noord+Zuid</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.02</SimpleData>
+					<SimpleData name="longitude">4.609</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.609000000000019,52.02000000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K1902 N219 - Kerklaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">1902</SimpleData>
+					<SimpleData name="naam">N219 - Kerklaan</SimpleData>
+					<SimpleData name="Naam2">K1902 N219 - Kerklaan</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.964</SimpleData>
+					<SimpleData name="longitude">4.622</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.622000000000024,51.96399999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2000 N220 - Nieuwelaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2000</SimpleData>
+					<SimpleData name="naam">N220 - Nieuwelaan</SimpleData>
+					<SimpleData name="Naam2">K2000 N220 - Nieuwelaan</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.985</SimpleData>
+					<SimpleData name="longitude">4.165</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.164999999999988,51.985,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2001 N220 - Heenweg - Papedijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2001</SimpleData>
+					<SimpleData name="naam">N220 - Heenweg - Papedijk</SimpleData>
+					<SimpleData name="Naam2">K2001 N220 - Heenweg - Papedijk</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">5.198</SimpleData>
+					<SimpleData name="longitude">4.179</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.178999999999999,5.198,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2201 N222 - N465 - Lange Broekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2201</SimpleData>
+					<SimpleData name="naam">N222 - N465 - Lange Broekweg</SimpleData>
+					<SimpleData name="Naam2">K2201 N222 - N465 - Lange Broekweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.99</SimpleData>
+					<SimpleData name="longitude">4.242</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.241999999999972,51.98999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2202 N222 - N211 - Wateringveldseweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2202</SimpleData>
+					<SimpleData name="naam">N222 - N211 - Wateringveldseweg</SimpleData>
+					<SimpleData name="Naam2">K2202 N222 - N211 - Wateringveldseweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.009</SimpleData>
+					<SimpleData name="longitude">4.289</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.289000000000001,52.00900000000004,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2300 N223 - N220 Maasdijkplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2300</SimpleData>
+					<SimpleData name="naam">N223 - N220 Maasdijkplein</SimpleData>
+					<SimpleData name="Naam2">K2300 N223 - N220 Maasdijkplein</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.969</SimpleData>
+					<SimpleData name="longitude">4.208</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.20799999999999,51.96900000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2301 N223 - Jogchem vd Houtweg - Leehove</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2301</SimpleData>
+					<SimpleData name="naam">N223 - Jogchem vd Houtweg - Leehove</SimpleData>
+					<SimpleData name="Naam2">K2301 N223 - Jogchem vd Houtweg - Leehove</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">5.197</SimpleData>
+					<SimpleData name="longitude">4.227</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.226999999999994,5.196999999999994,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2303 N223 - N468 - Lotsweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2303</SimpleData>
+					<SimpleData name="naam">N223 - N468 - Lotsweg</SimpleData>
+					<SimpleData name="Naam2">K2303 N223 - N468 - Lotsweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.996</SimpleData>
+					<SimpleData name="longitude">4.314</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.314000000000004,51.99600000000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2304 N223 - A4-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2304</SimpleData>
+					<SimpleData name="naam">N223 - A4-Oost</SimpleData>
+					<SimpleData name="Naam2">K2304 N223 - A4-Oost</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.995</SimpleData>
+					<SimpleData name="longitude">4.319</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.318999999999997,51.99500000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K2802 N228 - Goverwellesingel</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">2802</SimpleData>
+					<SimpleData name="naam">N228 - Goverwellesingel</SimpleData>
+					<SimpleData name="Naam2">K2802 N228 - Goverwellesingel</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.003</SimpleData>
+					<SimpleData name="longitude">4.741</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.741000000000004,52.00299999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K4401 N444 - A44-Noord Postviaduct</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">4401</SimpleData>
+					<SimpleData name="naam">N444 - A44-Noord Postviaduct</SimpleData>
+					<SimpleData name="Naam2">K4401 N444 - A44-Noord Postviaduct</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.203</SimpleData>
+					<SimpleData name="longitude">4.483</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.482999999999993,52.20299999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K4501 N445 - A4-West</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">4501</SimpleData>
+					<SimpleData name="naam">N445 - A4-West</SimpleData>
+					<SimpleData name="Naam2">K4501 N445 - A4-West</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">52.199</SimpleData>
+					<SimpleData name="longitude">4.613</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.613000000000005,52.199,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5101 N451 - N452</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5101</SimpleData>
+					<SimpleData name="naam">N451 - N452</SimpleData>
+					<SimpleData name="Naam2">K5101 N451 - N452</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.028</SimpleData>
+					<SimpleData name="longitude">4.674</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.674000000000005,52.028,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5102 N451 - A12-Noord</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5102</SimpleData>
+					<SimpleData name="naam">N451 - A12-Noord</SimpleData>
+					<SimpleData name="Naam2">K5102 N451 - A12-Noord</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.031</SimpleData>
+					<SimpleData name="longitude">4.681</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.681000000000011,52.03100000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5103 N451 - A12-Zuid - Goudse Poort</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5103</SimpleData>
+					<SimpleData name="naam">N451 - A12-Zuid - Goudse Poort</SimpleData>
+					<SimpleData name="Naam2">K5103 N451 - A12-Zuid - Goudse Poort</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.027</SimpleData>
+					<SimpleData name="longitude">4.683</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.682999999999984,52.02699999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5401 N454 - Coenecoop - Apollolaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5401</SimpleData>
+					<SimpleData name="naam">N454 - Coenecoop - Apollolaan</SimpleData>
+					<SimpleData name="Naam2">K5401 N454 - Coenecoop - Apollolaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">5.203</SimpleData>
+					<SimpleData name="longitude">4.654</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.653999999999994,5.202999999999993,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5701 N457 - Provinciale weg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5701</SimpleData>
+					<SimpleData name="naam">N457 - Provinciale weg</SimpleData>
+					<SimpleData name="Naam2">K5701 N457 - Provinciale weg</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.001</SimpleData>
+					<SimpleData name="longitude">4.656</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.656000000000007,52.00100000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5702 N457 - A20-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5702</SimpleData>
+					<SimpleData name="naam">N457 - A20-Oost</SimpleData>
+					<SimpleData name="Naam2">K5702 N457 - A20-Oost</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.002</SimpleData>
+					<SimpleData name="longitude">4.654</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.653999999999994,52.00200000000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5703 N457 - A20-West</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5703</SimpleData>
+					<SimpleData name="naam">N457 - A20-West</SimpleData>
+					<SimpleData name="Naam2">K5703 N457 - A20-West</SimpleData>
+					<SimpleData name="leverancier">Siemens</SimpleData>
+					<SimpleData name="latitude">52.004</SimpleData>
+					<SimpleData name="longitude">4.651</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.651000000000014,52.004,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5705 N457 - A12-Zuid - Overslagweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5705</SimpleData>
+					<SimpleData name="naam">N457 - A12-Zuid - Overslagweg</SimpleData>
+					<SimpleData name="Naam2">K5705 N457 - A12-Zuid - Overslagweg</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.018</SimpleData>
+					<SimpleData name="longitude">4.644</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.644000000000008,52.018,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5706 N457 - N451 - A12-Noord</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5706</SimpleData>
+					<SimpleData name="naam">N457 - N451 - A12-Noord</SimpleData>
+					<SimpleData name="Naam2">K5706 N457 - N451 - A12-Noord</SimpleData>
+					<SimpleData name="leverancier">KoHartog</SimpleData>
+					<SimpleData name="latitude">52.022</SimpleData>
+					<SimpleData name="longitude">4.641</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.640999999999988,52.022,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K5707 N457 - N453 - Beijerincklaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">5707</SimpleData>
+					<SimpleData name="naam">N457 - N453 - Beijerincklaan</SimpleData>
+					<SimpleData name="Naam2">K5707 N457 - N453 - Beijerincklaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.028</SimpleData>
+					<SimpleData name="longitude">4.63</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.629999999999996,52.028,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K6501 N465 - N466 - Middelbroekweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">6501</SimpleData>
+					<SimpleData name="naam">N465 - N466 - Middelbroekweg</SimpleData>
+					<SimpleData name="Naam2">K6501 N465 - N466 - Middelbroekweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.996</SimpleData>
+					<SimpleData name="longitude">4.228</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.228000000000001,51.99600000000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K6701 N467 - Opstalweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">6701</SimpleData>
+					<SimpleData name="naam">N467 - Opstalweg</SimpleData>
+					<SimpleData name="Naam2">K6701 N467 - Opstalweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.989</SimpleData>
+					<SimpleData name="longitude">4.195</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.194999999999984,51.98900000000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7001 N470 - A4-Oost</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7001</SimpleData>
+					<SimpleData name="naam">N470 - A4-Oost</SimpleData>
+					<SimpleData name="Naam2">K7001 N470 - A4-Oost</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.984</SimpleData>
+					<SimpleData name="longitude">4.331</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.330999999999996,51.98399999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7002 N470 - Laan der V.N. - Kerkpolderweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7002</SimpleData>
+					<SimpleData name="naam">N470 - Laan der V.N. - Kerkpolderweg</SimpleData>
+					<SimpleData name="Naam2">K7002 N470 - Laan der V.N. - Kerkpolderweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.984</SimpleData>
+					<SimpleData name="longitude">4.334</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.334000000000016,51.98399999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7004 N470 - Schoemakerstraat</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7004</SimpleData>
+					<SimpleData name="naam">N470 - Schoemakerstraat</SimpleData>
+					<SimpleData name="Naam2">K7004 N470 - Schoemakerstraat</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.995</SimpleData>
+					<SimpleData name="longitude">4.385</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.38499999999999,51.99500000000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7005 N470 - A13-Oost+West Kruithuisplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7005</SimpleData>
+					<SimpleData name="naam">N470 - A13-Oost+West Kruithuisplein</SimpleData>
+					<SimpleData name="Naam2">K7005 N470 - A13-Oost+West Kruithuisplein</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.997</SimpleData>
+					<SimpleData name="longitude">4.389</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.389000000000016,51.99699999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7006 N470 - N471 Tolhekplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7006</SimpleData>
+					<SimpleData name="naam">N470 - N471 Tolhekplein</SimpleData>
+					<SimpleData name="Naam2">K7006 N470 - N471 Tolhekplein</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52</SimpleData>
+					<SimpleData name="longitude">4.451</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.450999999999983,52.00000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7007 N470 - Buitenhofdreef</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7007</SimpleData>
+					<SimpleData name="naam">N470 - Buitenhofdreef</SimpleData>
+					<SimpleData name="Naam2">K7007 N470 - Buitenhofdreef</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.986</SimpleData>
+					<SimpleData name="longitude">4.344</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.344000000000001,51.98599999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7008 N470 - Voorhofdreef - Tanthofdreef</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7008</SimpleData>
+					<SimpleData name="naam">N470 - Voorhofdreef - Tanthofdreef</SimpleData>
+					<SimpleData name="Naam2">K7008 N470 - Voorhofdreef - Tanthofdreef</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.989</SimpleData>
+					<SimpleData name="longitude">4.358</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.358000000000013,51.98900000000003,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7011 N470 - Scheglaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7011</SimpleData>
+					<SimpleData name="naam">N470 - Scheglaan</SimpleData>
+					<SimpleData name="Naam2">K7011 N470 - Scheglaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.032</SimpleData>
+					<SimpleData name="longitude">4.488</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.487999999999985,52.03199999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7012 N470 - Pastellaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7012</SimpleData>
+					<SimpleData name="naam">N470 - Pastellaan</SimpleData>
+					<SimpleData name="Naam2">K7012 N470 - Pastellaan</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.036</SimpleData>
+					<SimpleData name="longitude">4.499</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.498999999999977,52.03600000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7013 N470 - Lansinghageweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7013</SimpleData>
+					<SimpleData name="naam">N470 - Lansinghageweg</SimpleData>
+					<SimpleData name="Naam2">K7013 N470 - Lansinghageweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">5.203</SimpleData>
+					<SimpleData name="longitude">4.502</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.501999999999997,5.202999999999993,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7014 N470 - Zuidweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7014</SimpleData>
+					<SimpleData name="naam">N470 - Zuidweg</SimpleData>
+					<SimpleData name="Naam2">K7014 N470 - Zuidweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">52.041</SimpleData>
+					<SimpleData name="longitude">4.504</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.50400000000001,52.041,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7055 N470 - Laan van Ruyven - Zuidpoldersingel</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7055</SimpleData>
+					<SimpleData name="naam">N470 - Laan van Ruyven - Zuidpoldersingel</SimpleData>
+					<SimpleData name="Naam2">K7055 N470 - Laan van Ruyven - Zuidpoldersingel</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.997</SimpleData>
+					<SimpleData name="longitude">4.396</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.395999999999982,51.99699999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K7102 N471 - A16-Noord+Zuid</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">7102</SimpleData>
+					<SimpleData name="naam">N471 - A16-Noord+Zuid</SimpleData>
+					<SimpleData name="Naam2">K7102 N471 - A16-Noord+Zuid</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.967</SimpleData>
+					<SimpleData name="longitude">4.456</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.455999999999976,51.967,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9201 N492 - A15-Noord+Zuid GroeneKruisplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9201</SimpleData>
+					<SimpleData name="naam">N492 - A15-Noord+Zuid GroeneKruisplein</SimpleData>
+					<SimpleData name="Naam2">K9201 N492 - A15-Noord+Zuid GroeneKruisplein</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.867</SimpleData>
+					<SimpleData name="longitude">4.443</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.44300000000001,51.86699999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9203 N492 - Rivierweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9203</SimpleData>
+					<SimpleData name="naam">N492 - Rivierweg</SimpleData>
+					<SimpleData name="Naam2">K9203 N492 - Rivierweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.861</SimpleData>
+					<SimpleData name="longitude">4.43</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.430000000000005,51.86099999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9204 N492 - Dorpsdijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9204</SimpleData>
+					<SimpleData name="naam">N492 - Dorpsdijk</SimpleData>
+					<SimpleData name="Naam2">K9204 N492 - Dorpsdijk</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.418</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.418000000000006,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9205 N492 - Schroeder vd Kolklaan</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9205</SimpleData>
+					<SimpleData name="naam">N492 - Schroeder vd Kolklaan</SimpleData>
+					<SimpleData name="Naam2">K9205 N492 - Schroeder vd Kolklaan</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.858</SimpleData>
+					<SimpleData name="longitude">4.408</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.407999999999981,51.858,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9206 N492 - F. vd P.Clementlaan - Hofhoek</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9206</SimpleData>
+					<SimpleData name="naam">N492 - F. vd P.Clementlaan - Hofhoek</SimpleData>
+					<SimpleData name="Naam2">K9206 N492 - F. vd P.Clementlaan - Hofhoek</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.859</SimpleData>
+					<SimpleData name="longitude">4.395</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.395000000000016,51.85900000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9207 N492 - Kerkachterweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9207</SimpleData>
+					<SimpleData name="naam">N492 - Kerkachterweg</SimpleData>
+					<SimpleData name="Naam2">K9207 N492 - Kerkachterweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.86</SimpleData>
+					<SimpleData name="longitude">4.389</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.389000000000016,51.86000000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9208 N492 - Duifhuisweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9208</SimpleData>
+					<SimpleData name="naam">N492 - Duifhuisweg</SimpleData>
+					<SimpleData name="Naam2">K9208 N492 - Duifhuisweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.861</SimpleData>
+					<SimpleData name="longitude">4.383</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.383000000000017,51.86099999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9209 N492 - Kouwenaardseweg - Karvelsedijk</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9209</SimpleData>
+					<SimpleData name="naam">N492 - Kouwenaardseweg - Karvelsedijk</SimpleData>
+					<SimpleData name="Naam2">K9209 N492 - Kouwenaardseweg - Karvelsedijk</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.864</SimpleData>
+					<SimpleData name="longitude">4.368</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.367999999999999,51.86399999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9210 N492 - Koddeweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9210</SimpleData>
+					<SimpleData name="naam">N492 - Koddeweg</SimpleData>
+					<SimpleData name="Naam2">K9210 N492 - Koddeweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.862</SimpleData>
+					<SimpleData name="longitude">4.375</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.375000000000004,51.86199999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9301 N493 - Baljuwplein</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9301</SimpleData>
+					<SimpleData name="naam">N493 - Baljuwplein</SimpleData>
+					<SimpleData name="Naam2">K9301 N493 - Baljuwplein</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.85</SimpleData>
+					<SimpleData name="longitude">4.31</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.310000000000018,51.84999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9302 N493 - Sportlaan - Edisonweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9302</SimpleData>
+					<SimpleData name="naam">N493 - Sportlaan - Edisonweg</SimpleData>
+					<SimpleData name="Naam2">K9302 N493 - Sportlaan - Edisonweg</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.853</SimpleData>
+					<SimpleData name="longitude">4.306</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.305999999999992,51.85300000000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9303 N493 - GOP busbaan Edisonweg</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9303</SimpleData>
+					<SimpleData name="naam">N493 - GOP busbaan Edisonweg</SimpleData>
+					<SimpleData name="Naam2">K9303 N493 - GOP busbaan Edisonweg</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.854</SimpleData>
+					<SimpleData name="longitude">4.303</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.303000000000012,51.85399999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9304 N493 - GOP busbaan Baljuwtunnel</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9304</SimpleData>
+					<SimpleData name="naam">N493 - GOP busbaan Baljuwtunnel</SimpleData>
+					<SimpleData name="Naam2">K9304 N493 - GOP busbaan Baljuwtunnel</SimpleData>
+					<SimpleData name="leverancier">Vialis</SimpleData>
+					<SimpleData name="latitude">51.851</SimpleData>
+					<SimpleData name="longitude">4.313</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.312999999999998,51.851,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<name>K9371 N493 - Baljuwtunnel</name>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap1</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</IconStyle>
+				<LineStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffffffff</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_assets_VRI_4_ISSSDD">
+					<SimpleData name="code">9371</SimpleData>
+					<SimpleData name="naam">N493 - Baljuwtunnel</SimpleData>
+					<SimpleData name="Naam2">K9371 N493 - Baljuwtunnel</SimpleData>
+					<SimpleData name="leverancier">Peek</SimpleData>
+					<SimpleData name="latitude">51.85</SimpleData>
+					<SimpleData name="longitude">4.312</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>4.312000000000031,51.84999999999999,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>
