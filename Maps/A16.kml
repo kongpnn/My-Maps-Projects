@@ -1,0 +1,1670 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>A16</name>
+    <description/>
+    <Style id="icon-1899-DB4436-labelson-nodesc">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>Kast</name>
+      <Placemark>
+        <name>A16 15.300 f</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535085,51.951069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.400 h</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.528964,51.950389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.410 h DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.530429,51.950256,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.530 f DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.53244,51.950146,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.680 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.532175,51.948293,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.716 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.529895,51.948029,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 15.850 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.532336,51.947216,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.300 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.532279,51.943717,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.480 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.53378,51.942582,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.578 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.533622,51.94071,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.600 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.534522,51.940625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.935 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.53566,51.937856,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.036 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535217,51.936554,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.299 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537083,51.934395,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.463 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536811,51.933079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.748 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538759,51.930467,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.759 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537716,51.930433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.000 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.539286,51.928402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.200 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538931,51.926395,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.229 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537866,51.92646,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.543 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536555,51.9239,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.689 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536871,51.922356,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.900 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.534508,51.920637,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.964 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535504,51.92008,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.242 y DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535176,51.917733,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.313 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.533682,51.917062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.539 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535718,51.915206,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.700 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.535904,51.91354,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.862 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536507,51.912297,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 19.955 b DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537004,51.911616,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.012 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538237,51.911253,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.162 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538217,51.909779,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.300 Li brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.539499,51.908713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.543 x brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.54086,51.906805,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.600 Li brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.541275,51.906232,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.000 Re brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.543261,51.903413,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.100 Li brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.544182,51.902129,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.115 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.544186,51.901903,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.500 Re brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.546644,51.899268,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.600 Li brug</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.547455,51.898667,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.900 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.550805,51.896698,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 21.900 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.550852,51.896679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.033 x DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.551681,51.896368,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.200 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.554799,51.896001,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.400 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.557547,51.894074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.600 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.560131,51.893135,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.700 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.560164,51.892077,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.100 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.562943,51.889046,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.180 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.562466,51.887854,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.500 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.563397,51.885295,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.504 r</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.563467,51.88516,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.647 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.565082,51.88385,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.662 r</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.564034,51.883608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.896 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566457,51.881905,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.929 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.565011,51.881178,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.026 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566279,51.880552,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.209 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.565422,51.878709,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.296 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.568274,51.87849,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.324 r</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566649,51.877779,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.394 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.56785,51.877482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.500 y DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.569274,51.876876,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.600 r DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566235,51.875822,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.600 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.569025,51.875639,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.658 x DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.568552,51.876025,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.714 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.570209,51.87488,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.909 x</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.571313,51.873492,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.014 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.562573,51.872718,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.100 x ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.572853,51.872089,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.200 x DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.574089,51.871191,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.204 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.57459,51.87147,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.228 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.575365,51.871626,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.660 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.579231,51.86856,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.678 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.580233,51.868705,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.800 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.580293,51.86719,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.050 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.584384,51.866681,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.075 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.58347,51.865847,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.450 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.587482,51.863526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.480 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.58896,51.864017,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.950 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.593787,51.860923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 26.960 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.593996,51.86078,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.205 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.592433,51.857928,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.484 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.596979,51.856916,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.600 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.599344,51.855912,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.604 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.597261,51.855628,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.665 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.599307,51.855948,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.699 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.598559,51.854943,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 27.944 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.601805,51.853392,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 28.294 y</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.604128,51.850842,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 28.320 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.603441,51.850123,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 28.650 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.605607,51.847754,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 28.735 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.607205,51.84734,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 28.780 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.606762,51.846644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.015 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.609336,51.845184,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.285 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.61055,51.842836,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.364 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.611764,51.842755,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.775 a DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.614102,51.839065,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.054 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.617063,51.837361,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.195 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.618198,51.836234,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.400 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.619267,51.835095,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.400 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.618608,51.834474,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.715 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.620983,51.831941,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.725 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.621828,51.832054,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 31.255 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.623855,51.82739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 31.430 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.625531,51.826225,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 31.744 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.626134,51.82316,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 31.800 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.627162,51.822964,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 31.800 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.627536,51.822923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.220 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.628223,51.819206,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.402 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.629923,51.817982,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.496 b</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.629546,51.815818,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.514 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.629925,51.816769,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.756 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.632147,51.815054,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.851 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.633721,51.814892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.933 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.634251,51.813977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.129 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.637088,51.813565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.131 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.636772,51.813043,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.358 n</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.640054,51.812731,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.434 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.640845,51.811961,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.604 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.643056,51.811472,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.617 n</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64341,51.811944,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.778 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646363,51.81031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.784 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646659,51.810455,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.848 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646888,51.809989,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.904 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647399,51.809967,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 33.958 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647312,51.809725,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.000 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647861,51.809622,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.000 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647559,51.809526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.018 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.6481,51.809443,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.068 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647952,51.809221,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.130 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64849,51.809116,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.178 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648313,51.808866,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.200 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648809,51.808793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.225 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648976,51.808622,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.300 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648769,51.808376,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.304 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648918,51.80818,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.335 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649453,51.80805,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.44 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649706,51.805921,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.448 n</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.650537,51.805988,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.605 n</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.650687,51.804607,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.622 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649662,51.804426,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 34.835 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649413,51.802491,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.201 Li AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64988,51.801739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.317 Re AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649761,51.800793,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.484 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.650067,51.799158,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.665 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649096,51.797764,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.704 d</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.651212,51.797713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.719 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64854,51.797251,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 35.764 c</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649691,51.796749,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.074 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64861,51.793655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.154 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648591,51.793311,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.359 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648679,51.791443,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.500 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649031,51.789611,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.610 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649098,51.789274,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 37.000 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64989,51.785663,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 37.005 MINI FEB</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649912,51.785633,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 37.600 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.65029,51.780401,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 37.700 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.650826,51.779197,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 37.810 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64995,51.77853,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.100 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649176,51.775917,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.220 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649146,51.774858,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.450 Re SK</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648762,51.772986,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.500 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648444,51.772368,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.730 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.648148,51.77036,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 38.815 b</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.647387,51.769546,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 39.250 m DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646682,51.765871,581.43
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 39.300 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646858,51.765277,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 39.675 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.645551,51.761984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 39.700 Li ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.646442,51.7614,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 39.875 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.64519,51.760215,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.050 DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.644386,51.758783,580.52
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.390 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.643047,51.755795,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.400 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.643332,51.755631,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.845 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.641098,51.751889,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.930 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.641071,51.751087,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 41.440 m</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.638616,51.746776,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 41.530 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.638422,51.745934,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 41.900 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.636486,51.742348,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 41.960 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.636414,51.742259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 42.610 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.6338,51.736467,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 43.100 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.63196,51.732494,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 43.145 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.632104,51.731975,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 43.710 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.63156,51.727105,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 44.265 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.633436,51.722001,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
