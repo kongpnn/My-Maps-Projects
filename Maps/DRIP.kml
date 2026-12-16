@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>DRIP</name>
+    <description/>
+    <Style id="icon-1899-DB4436-labelson-nodesc">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>Drip</name>
+      <Placemark>
+        <name>A12 4.900 Re dBD 176</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.357018,52.067727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.950 u dBD 93</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.371876,52.06018,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 6.225 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.374136,52.06269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 9.610 Li dBD 190 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.419869,52.052317,549.65
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 10,250 Re dBD 124</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.428923,52.051276,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 10.600 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.434183,52.051253,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 19,907 Li dBD 123</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.56441,52.030511,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 21,650 Re dBD 125</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.58746,52.024225,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 28.900 Li dG D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.687325,52.032117,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 30.650 Li dBD184</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.706551,52.041676,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 37.325 Li dBD185 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.783933,52.06603,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 4.650 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.358379,52.047246,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 4.800 Re dBD178</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.349086,52.046419,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 7.292 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.360975,52.026255,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 7.500 Li dBD174 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.362889,52.02477,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 13,495 Li dBD85</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.398051,51.975989,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 13.600 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.397662,51.975376,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 15.300 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.406793,51.961791,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 17.060 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.420187,51.946864,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 17.345 Re dBD121</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.4219,51.945381,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 17.460 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.42348,51.944569,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A13 17.500 Re dBD167 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.423677,51.943858,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 8.300 dBD148</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.737233,51.833573,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 47.300 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.341029,51.872917,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 61.975 Re dbd38</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.54741,51.865108,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 61.980 y dBD173</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.547237,51.866084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 62.835 y dBD43</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.557236,51.870056,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 63.350 m dBD71</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.564492,51.871487,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 64.500 y NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.57721,51.871259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 64.800 Re dBD159</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.582444,51.866433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 65.784 Li dBD41</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.589955,51.863428,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 71.445 dBD40</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.619088,51.856679,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 71.600 Li dBD175 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.62145,51.856694,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 74.940 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.669582,51.855758,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 76.870 Re dBD151</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.691076,51.844862,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A15 101.380 Li dBD187 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            5.031302,51.841048,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 16.836 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.53436,51.938526,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.774 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538764,51.930365,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17,970 Li dBD122</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538919,51.928713,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.180 x dBD46</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537955,51.926894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 18.400 Li dBD173 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.537725,51.924367,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.150 x NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538071,51.909913,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 20.235 x dBD79</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538621,51.909196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.190 y dBD83</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.555382,51.8958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.400 y NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.557945,51.894655,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 22.640 Re dBD42</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.559632,51.892595,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.300 r dBD70</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.56287,51.886745,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.408 r NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.563155,51.885937,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 23.700 y NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.565265,51.88344,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 24.000 y dBD103</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566823,51.881566,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.025 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.573967,51.872695,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 25.385 Li dBD47</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.577175,51.870522,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.640 Li dBD39</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.614101,51.840409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 29.800 Li dBD171 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.61529,51.839283,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 30.400 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.619853,51.834558,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 32.875 Re dBD154</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.633478,51.814345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 36.900 Re dBD150</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.649696,51.786572,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 40.100 Li dBD104</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.645257,51.758169,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 14.050 Li dBD105</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.243085,51.941463,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 21.650 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.339711,51.919927,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 23.550 r NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.364738,51.922854,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 24.978 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.386366,51.926349,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 25.440 Li dBD33</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.393036,51.927158,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 26.500 Re dBD177 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.407165,51.92433,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 26.730 dBD76</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.409874,51.923176,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 26.930 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.412907,51.922962,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 27.800 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.424488,51.925276,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 29.500 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.445132,51.933652,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 29.690 Re dBD75</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.447493,51.934377,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 30.420 Li dBD74</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.456853,51.937089,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 30.557 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.458644,51.937722,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 31.660 Li dBD78</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.473898,51.941078,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 31.878 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.476576,51.941482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 33,835 Re dBD49</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.503989,51.945648,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 36.938 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.547519,51.952941,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 38.100 Li dBD168 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.563738,51.95625,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 38.385 dBD31</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.567246,51.95739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 39.600 Re NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.581349,51.963832,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 40.150 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.587241,51.966541,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 44.100 Re dBD126</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.633166,51.988405,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A27 34.080 Re dBD188 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.940326,51.822196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A29 15.300 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.501092,51.822919,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A29 17.930 Li dBD149</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.47305,51.806954,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A29 93.620 Re dBD180</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.41259,51.743559,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 19.850 Re dBD82</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.580204,51.883769,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 15.750 Re dBD92</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.678491,52.254976,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 16.895 Re dBD172 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.667414,52.247214,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 22.000 Re dBD91</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.623457,52.210358,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 30.990 Re dBD189 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.536205,52.152469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 41.900 Re dBD169 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.41953,52.088042,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 42.350 Re NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.414021,52.084979,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 44.550 m NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.39028,52.072066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 45.500 Re dBD94</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.380037,52.066284,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 46.200 h NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.375161,52.060174,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 47.000 Re NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.361203,52.050473,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 48.075 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.358148,52.047621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 50.217 Re NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.334162,52.035314,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 50.600 Li dBD170 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.331124,52.032581,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 50.900 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.328071,52.030409,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 52.675 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.315793,52.016605,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 54.860 Li NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.315627,51.998228,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 57.000 Re NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.330391,51.98163,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 70.200 Re NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.365833,51.924271,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 70.950 Li dBD120</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.367396,51.917632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 71.550 Li dAS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369241,51.912444,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 73.746 n NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.377248,51.894198,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 73.840 Re dBD69</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.376889,51.893259,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A4 211.780 Li dBD153</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.407195,51.650467,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A44 16.700 dBD179 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.456021,52.175696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N11L 14.170 dBD158</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.693966,52.109069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N11R 11.930 dBD157</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.662003,52.110546,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 19.075 f dBD140</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.005554,51.935262,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 23.700 Li dBD57</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.068614,51.933531,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 24.350 Re dBD63</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.078096,51.933923,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N210 1.080 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.597068,51.907804,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N211 21.290 Re dBD56</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.296039,52.011402,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N218 11.900 Li dBD54</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.191312,51.892153,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N219 6.500 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.573369,51.927771,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N3 3.020 Li dBD155</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.708192,51.815814,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N3 4.900 Re dBD156</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.694991,51.801372,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N44 26.150 Re dBD186 D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.369753,52.11284,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N440 1.800 Li dAP D</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.338374,52.112086,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N471 4.400 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.448015,51.986669,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N492 6.270 Li NBC P+R</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.370282,51.863427,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N57 3.300 Li dBD118</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.210047,51.900753,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N57 6.090 Li dBD53</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.192124,51.879109,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N59 48.900 Re dBD152</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.371758,51.701204,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 5.280MB NBC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.360988,52.066334,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 28.L520 dBD48</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.432701,51.929079,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A20 28.R200 dBD77</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.429239,51.927269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>VK</name>
+      <Placemark>
+        <name>A15 47.300 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.341067,51.873359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A16 17.970 Li</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.538743,51.930454,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Gemeente Drip</name>
+      <Placemark>
+        <name>Delft - Schoemakerstraat Zuid dBD90</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.382946,51.993616,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Delft- Schoemakerstraat Noord dBD98</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.381145,51.996136,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Den Haag - Zoetermeerse Rijweg dAL</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.396216,52.073282,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hellevoetsluis - Kanaalweg dBD110</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.164427,51.841006,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hellevoetsluis - Nijverheidsw dBD111</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.169648,51.841553,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hoogvliet - Aveling dBD108</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.353988,51.861169,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Hoogvliet - Groene Kruisweg dBD109</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.356108,51.863669,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Leiden - Haagweg dBD95</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.472727,52.156363,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rijswijk -Prinses Beatrixlaan dBD55</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.326314,52.023822,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Botlekstraat dBD116</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.261441,51.890011,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Botlekweg dBD117</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.263157,51.893657,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Chemieweg dBD115</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.264365,51.877342,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Coloradoweg AMPT dBD146</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.027434,51.954693,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Coloradoweg ECT dBD147</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.027969,51.954482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Europaweg AMPT2 dBD145</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.019034,51.956366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Matlingeweg dY</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.416187,51.926642,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Oude Maasweg dBD113</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.311685,51.869956,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Tjalklaan dZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.423867,51.919565,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Vaanplein stad uit dAC</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.512179,51.873737,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - W.Barentzstraat dAS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.430673,51.874922,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rotterdam - Welplaatweg dBD114</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.278683,51.869952,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spijkenisse - Baljuwlaan dBD106</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.311806,51.84858,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spijkenisse - Groene Kruisweg dBD112</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.296117,51.858532,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Spijkenisse - Schenkelweg dBD107</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.332235,51.851833,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zoetermeer - Australieweg dBD97</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.515792,52.056206,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zoetermeer - Europaweg dBD160</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.48638,52.06229,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zoetermeer - Oostweg Noord dBD96</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.522361,52.055577,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

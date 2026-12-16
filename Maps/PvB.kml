@@ -1,0 +1,1008 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>A12 PvB</name>
+    <description/>
+    <Style id="icon-1899-0288D1-labelson">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-0288D1-labelson-nodesc">
+      <IconStyle>
+        <color>ffd18802</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>WKS</name>
+      <Placemark>
+        <name>A12 63.925 Re WKS</name>
+        <description>Via Berm</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1601355,52.0593193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 64.390 Re WKS</name>
+        <description>Via Berm</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.166194,52.0610622,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 64.770 Re WKS</name>
+        <description>Via Achterdijk</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1715131,52.0617081,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 65.265 Re WKS</name>
+        <description>Via De Forten</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1786757,52.0619653,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 65.398 Re WKS</name>
+        <description>Via De Forten</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1806479,52.0620043,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 65.950 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1886149,52.0620399,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 66.500 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1964265,52.0612075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 66.640 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1984695,52.0609638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 67.000 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2037348,52.0603727,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 67.241 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2071077,52.0600099,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 67.740 Re WKS</name>
+        <description>Berm tussen a en b baan / mogelijk lopen vanaf Parallelweg </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2142943,52.0595253,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 68.080 Re WKS</name>
+        <description>Via Boerderij - Bunnik</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2193302,52.0592325,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 68.280 Re WKS</name>
+        <description>Via Boerderij - Bunnik</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2221807,52.0591397,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 68.680 Re WKS</name>
+        <description>Via Boerderij - Bunnik</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2280082,52.0588309,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 69.120 Re WKS</name>
+        <description>Via Boerderij - Bunnik</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2344171,52.0585469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 69.655 Re WKS</name>
+        <description>Via Boerderij - Bunnik</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2421984,52.0581714,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 70.400 Re WKS</name>
+        <description>Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.253057,52.0577685,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 70.900 Re WKS</name>
+        <description>Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2603218,52.0586638,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 71.300 Re WKS</name>
+        <description>Via Hoofdstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2654764,52.0604366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 71.780 Re WKS</name>
+        <description>Via Hoofdstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2714304,52.0626524,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 72.340 Re WKS</name>
+        <description>Via Patrimoniumstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2787474,52.064574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 72.740 Re WKS</name>
+        <description>Via Patrimoniumstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2845038,52.0648672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 73.340 Re WKS</name>
+        <description>Via maaidoorsteek </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2932483,52.0650097,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 74.100 Re WKS</name>
+        <description>Via maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3043258,52.0651191,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 75.000 Re WKS</name>
+        <description>Achter uit rijden achter geleiderails</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3174469,52.0652196,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 75.900 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3305675,52.0652998,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 76.480 Re WKS</name>
+        <description>Via maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3390273,52.0652907,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 76.800 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3436991,52.0652927,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 77.080 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3477838,52.0652928,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 77.300 Re WKS</name>
+        <description>Via Bergweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3501493,52.0652496,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 77.880 Re WKS</name>
+        <description>Via Plattenberg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3594312,52.0653301,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 78.450 Re WKS</name>
+        <description>Via Plattenberg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3673994,52.0642882,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 79.200 Re WKS</name>
+        <description>Rijden vanaf parkeerplaats Kapelweg 1</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3776468,52.0618979,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 80.100 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3896388,52.0587146,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 80.850 Re WKS</name>
+        <description>Via Hof Ter Heideweg </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3992664,52.0554338,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 81.300 Re WKS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4053936,52.0539339,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 82.200 Re WKS</name>
+        <description>Via Parallelweg </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4183474,52.0524248,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 83.100 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4314017,52.0518105,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 84.000 Re WKS</name>
+        <description>Via Haarweg bij 83,580</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4444779,52.0512919,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 84.650 Re WKS</name>
+        <description>Rijden vanaf Laagerfseweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4539622,52.0508945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 85.500 Re WKS</name>
+        <description>Via Bloemheuvel</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4663146,52.0503968,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 86.250 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4770993,52.0493513,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 86.400 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4791937,52.0491037,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 87.150 Re WKS</name>
+        <description>Via Heuvelsesteeg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.490016,52.0479602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 88.050 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5030757,52.0469071,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 88.950 Re WKS</name>
+        <description>Via Maaidoorsteek bij 88,500</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5160585,52.0458055,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 89.850 Re WKS</name>
+        <description>Lopen vanaf boerderij Veenendaal</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5286418,52.0436187,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 90.720 Re WKS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5412587,52.0426484,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 91.500 Re WKS</name>
+        <description>Lopen vanaf Nieuweweg-Noord</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5526252,52.0423644,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 91.960 Re WKS</name>
+        <description>Niet meer in Project / Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5592713,52.0420649,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>DS</name>
+      <Placemark>
+        <name>A12 65.100 Re DS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1762789,52.0618075,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 66.120 Re DS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1909256,52.0617878,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 66.395 Re DS</name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1949632,52.0613703,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 70.020 Re DS</name>
+        <description>Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2474937,52.0579141,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 73.095 Re DS</name>
+        <description>Via maaidoorsteek 73,340</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2882851,52.0649286,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 73.700 Re DS</name>
+        <description>Via maaidoorsteek 73,340</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2984974,52.0650689,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 74.550 Re DS</name>
+        <description>Via maaidoorsteek 74,100 of founahek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3109305,52.0651276,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 75.450 Re DS</name>
+        <description>Parkeer bij CVR</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3238293,52.0652395,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 77.680 Re DS</name>
+        <description>Via Bergweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3560607,52.0651198,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 78.850 Re DS</name>
+        <description>Lopen vanaf Raadhuislaan</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3734642,52.0628877,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 79.800 Re DS</name>
+        <description>Via Maaidoorsteek 80,100</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3857139,52.0598744,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 80.460 Re DS</name>
+        <description>Via Hof Ter Heideweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3951866,52.0569214,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 81.700 Re DS</name>
+        <description>Via Parallelweg bij 81,300</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.409977,52.0532482,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 82.650 Re DS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4242276,52.0521074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 83.580 Re DS</name>
+        <description>Via Haarweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4386865,52.05152,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 85.050 Re DS</name>
+        <description>Via Bloemheuvel </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4597808,52.0505226,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 85.800 Re DS</name>
+        <description>Via Bloemheuvel</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4706732,52.0500666,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 86.700 Re DS</name>
+        <description>Via Maaidoorsteek bij 86,400</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4833355,52.0486215,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 87.500 Re DS</name>
+        <description>Via Heuvelsesteeg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4949938,52.0475544,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 88.500 Re DS</name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5095719,52.046369,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 89.400 Re DS</name>
+        <description>Lopen vanaf boerderij Veenendaal</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5222285,52.0447561,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 90.350 Re DS</name>
+        <description>Lopen vanaf Kooiweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5358616,52.0428041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A12 91.180 Re DS</name>
+        <description>Via Maaidoorsteek bij 90,720</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5477902,52.0424418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>VP</name>
+      <Placemark>
+        <name><![CDATA[A12 64.835 Li VP 'H']]></name>
+        <description>Via Achterdijk</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1722689,52.0622918,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 65.300 Re VP 'I']]></name>
+        <description>Via De Forten</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1792863,52.0611846,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 65.305 Re VP 'I' 2]]></name>
+        <description>Via De Forten</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1793433,52.0611851,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 66.550 Re VP 'J']]></name>
+        <description>Via Parallelweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.1972649,52.0611102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 67.809 Li VP 'K']]></name>
+        <description>Via Schoudermantal</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2150806,52.0600207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 67.814 Li VP 'K' 2]]></name>
+        <description>Via Schoudermantal</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2149519,52.0600207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 69.695 Re VP 'L' 2]]></name>
+        <description>Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2467572,52.0578646,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 69.965 Re VP 'L']]></name>
+        <description>Via Fietspad</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2467036,52.0578671,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 71.465 Re VP 'M']]></name>
+        <description>Via Hoofdstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2675914,52.0611671,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 71.470 Re VP 'M' 2]]></name>
+        <description>Via Hoofdstraat</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2676826,52.0612083,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 73.332 Re VP 'N']]></name>
+        <styleUrl>#icon-1899-0288D1-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            5.2931494,52.0650092,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 73.337 Re VP 'N' 2]]></name>
+        <description>Via maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.2930609,52.0650093,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 74.820 Re VP 'O']]></name>
+        <description>Via Founahek </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3147722,52.0651672,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 75.400 Re VP 'P' CVR]]></name>
+        <description>Via CVR hek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3232729,52.0650293,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 77.420 Re VP 'Q']]></name>
+        <description>Via Bergweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3527581,52.0652466,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 78.850 Re VP 'R']]></name>
+        <description>Lopen vanaf Raadhuislaan</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3733972,52.0629041,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 80.850 Re VP 'S']]></name>
+        <description>Via Hof Ter Heideweg </description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.3992021,52.0554602,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 82.600 Re VP 'T']]></name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4241552,52.0521074,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 84.642 Re VP 'U']]></name>
+        <description>Rijden vanaf Laagerfseweg</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4538254,52.0509102,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 85.290 Re VP 'V']]></name>
+        <description>Via Bloemheuvel</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4632311,52.050381,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 86.395 Re VP 'W']]></name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.4788275,52.0491418,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 88.340 Re VP 'X']]></name>
+        <description>Via Maaidoorsteek</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5072624,52.0465563,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 89.930 Re VP 'Y']]></name>
+        <description>Lopen vanaf boerderij Veenendaal</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5299171,52.0433207,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name><![CDATA[A12 91.650 Li VP 'Z']]></name>
+        <description>Lopen vanaf Nieuweweg-Noord</description>
+        <styleUrl>#icon-1899-0288D1-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            5.5548471,52.0428911,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>N15</name>
+    <description/>
+    <Style id="icon-1899-DB4436-labelson">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-labelson-nodesc">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>Kast</name>
+      <Placemark>
+        <name>N15 18,672 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.0231769,51.9504963,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 19.300 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.026058,51.945542,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 19.850 Re Ene</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.015937,51.932618,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 20.000 Li Ene</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.029777,51.939676,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 20.000 Li</name>
+        <description><![CDATA[N15<br>20.000<br>Links]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.029755,51.939716,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 20.655 Li</name>
+        <description><![CDATA[N15<br>20.655<br>Links]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.033057,51.934173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 20.700 f</name>
+        <description><![CDATA[N15<br>20.700<br>f baan]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.027589,51.930062,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 20.800 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.033799,51.932956,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.020 f DS</name>
+        <description><![CDATA[N15<br>21.020<br>f baan<br>Detectie Station]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.031762,51.928781,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.100 Li DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.035308,51.930368,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.410 g</name>
+        <description><![CDATA[N15<br>21.410<br>g baan]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.038324,51.927894,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.480 g DS</name>
+        <description><![CDATA[N15<br>21.480<br>g baan<br>Detectie Station]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.024972,51.931252,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.500 Li</name>
+        <description><![CDATA[N15<br>21.500<br>Links]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.038402,51.927888,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.505 f</name>
+        <description><![CDATA[N15<br>25,740<br>f baan]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.038302,51.926895,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 21.785 Re</name>
+        <description><![CDATA[N15<br>21.785<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.042868,51.9273,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 22.100 Re Ene</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.046448,51.928177,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 22.110 Re</name>
+        <description><![CDATA[N15<br>22.110<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.046911,51.928282,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 22.400 Re</name>
+        <description><![CDATA[N15<br>22.400<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.05112,51.929291,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 22.700 Re Ene</name>
+        <description><![CDATA[N15<br>22.700<br>Rechts<br>Energie Kast]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.055035,51.930179,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 22.900 Re</name>
+        <description><![CDATA[N15<br>22.900<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.057832,51.930903,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 23.100 Re DS</name>
+        <description><![CDATA[N15<br>23.100<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.061554,51.931742,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 23.600 Re</name>
+        <description><![CDATA[N15<br>23,600<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.067373,51.933014,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 24.200 Re</name>
+        <description><![CDATA[N15<br>24,200<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.075834,51.93387,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 24.580 Re DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.081345,51.933761,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 24.600 Re Ene</name>
+        <description><![CDATA[N15<br>24.600<br>Rechts<br>Energie Kant]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.081807,51.933744,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 24.900 Re</name>
+        <description><![CDATA[N15<br>24,900<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.086061,51.933533,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 25.300 Re</name>
+        <description><![CDATA[N15<br>25,300<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.091716,51.932812,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 25.740 Re</name>
+        <description><![CDATA[N15<br>25,740<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.097932,51.931956,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 26.000 Re Ene</name>
+        <description><![CDATA[N15<br>26.00<br>Rechts<br>Energie Kast]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.103157,51.932441,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 26.060 Re</name>
+        <description><![CDATA[N15<br>26,060<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.103107,51.932422,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>N15 26.340 Re</name>
+        <description><![CDATA[N15<br>26,340<br>Rechts]]></description>
+        <styleUrl>#icon-1899-DB4436-labelson</styleUrl>
+        <Point>
+          <coordinates>
+            4.105708,51.934116,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

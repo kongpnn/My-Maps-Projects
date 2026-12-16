@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>A38</name>
+    <description/>
+    <Style id="icon-1899-DB4436-labelson-nodesc">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+      <BalloonStyle>
+        <text><![CDATA[<h3>$[name]</h3>]]></text>
+      </BalloonStyle>
+    </Style>
+    <Folder>
+      <name>Kast</name>
+      <Placemark>
+        <name>A38 20.045 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.579702,51.882071,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 20.054 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.577183,51.877881,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 20.556 w</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.572041,51.874308,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 20.750 Li DS AFZ</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.57644,51.875726,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 21.000 Re ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.572687,51.875574,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 21.051 p ENE</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.572089,51.877384,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 21.054 Re</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.571666,51.875172,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 21.104 p</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.570145,51.87739,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>A38 21.600 p DS</name>
+        <styleUrl>#icon-1899-DB4436-labelson-nodesc</styleUrl>
+        <Point>
+          <coordinates>
+            4.566823,51.880331,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
