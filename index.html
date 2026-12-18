@@ -976,10 +976,14 @@
             to   { opacity: 1; transform: translateY(0); }
         }
 
+        /* the pin that is in the search box keeps a red frame for as long as
+           it stays there, so you can always see which one it is */
         .selected-marker {
-            outline: 3px solid #ff0000 !important;
-            outline-offset: 1px;
-            border-radius: 50%;
+            outline: 3px solid #ff3b30 !important;
+            outline-offset: 3px;
+            border-radius: 4px;
+            background: rgba(255, 59, 48, 0.12);
+            box-shadow: 0 0 0 7px rgba(255, 59, 48, 0.18);
             z-index: 1000 !important;
         }
 
@@ -2591,12 +2595,29 @@
             }
         }
 
+        // Leaflet builds a new element for a pin each time it goes back on the
+        // map, so the red frame is put on again whenever that happens
+        function applyPickedStyle() {
+            const item = highlightedItem;
+            if (!item || !item.marker) return;
+            try {
+                const el = item.marker.getElement ? item.marker.getElement() : null;
+                if (el) el.classList.add('selected-marker');
+                setPickedLabel(item.marker, true);
+            } catch (err) {
+                /* not drawn yet */
+            }
+        }
+        function onPickedMarkerAdd() { setTimeout(applyPickedStyle, 0); }
+        map.on('zoomend moveend', applyPickedStyle);
+
         function handleMarkerHighlight(item) {
             const prevItem = highlightedItem;
             let clusterChanged = false;
 
             if (prevItem && prevItem.marker && (!item || prevItem.marker !== item.marker)) {
                 try {
+                    prevItem.marker.off('add', onPickedMarkerAdd);
                     if (prevItem.marker.getElement) {
                         const el = prevItem.marker.getElement();
                         if (el) el.classList.remove('selected-marker');
@@ -2632,15 +2653,11 @@
                         item.marker.bringToFront();
                     }
 
-                    setTimeout(() => {
-                        if (item.marker.getElement) {
-                            const el = item.marker.getElement();
-                            if (el) el.classList.add('selected-marker');
-                        }
-                        setPickedLabel(item.marker, true);
-                    }, 50);
-
                     highlightedItem = item;
+                    item.marker.off('add', onPickedMarkerAdd);
+                    item.marker.on('add', onPickedMarkerAdd);
+                    applyPickedStyle();
+                    setTimeout(applyPickedStyle, 50);
                 } catch (err) {
                     console.warn("Unable to highlight marker:", err);
                 }
@@ -2898,7 +2915,7 @@
                 !e.target.closest('.cluster-controls-box') &&
                 !e.target.closest('.leaflet-popup') &&
                 !e.target.closest('.marker-label')) {
-                handleMarkerHighlight(null);
+                // only close the box: the pin in the search box keeps its red frame
                 setSearchExpanded(false);
             }
             if (!e.target.closest('.cluster-controls-box')) {
