@@ -1,0 +1,41 @@
+# When a .kml in Maps is added, changed or deleted, rebuild Maps/geojson
+# so the map keeps opening fast. Nothing to do by hand.
+name: KML to GeoJSON
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Maps/**.kml'
+      - 'tools/kml_to_geojson.js'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kml-to-geojson
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install --no-save togeojson@0.13.0 @xmldom/xmldom@0.8.10
+      - run: node tools/kml_to_geojson.js
+      - name: Commit the GeoJSON files
+        run: |
+          git add -A Maps/geojson
+          if git diff --cached --quiet; then
+            echo "GeoJSON already up to date"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Maps/geojson from KML"
+          git pull --rebase origin main
+          git push
