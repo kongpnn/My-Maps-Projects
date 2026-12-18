@@ -2292,11 +2292,24 @@
             kmlLayers[layerName] = { markers: [], visible: visible };
             ensureLayerCheckbox(layerName, visible);
 
-            const runLayer = omnivore.kml(fileInfo.url, null, buildGeoJsonFeatureHandler(layerName));
+            // Maps/geojson/<name>.geojson is the same pins already converted
+            // (tools/kml_to_geojson.js, run by GitHub when a KML changes), so the
+            // phone does not have to parse KML; without it, the KML is read
+            const geojsonUrl = GITHUB_CONFIG.folder + '/geojson/' + encodeURIComponent(layerName + '.geojson');
+            let runLayer = omnivore.geojson(geojsonUrl, null, buildGeoJsonFeatureHandler(layerName));
             runLayer.on('ready', function() {
                 refreshVisibleMarkers();
             });
             runLayer.on('error', function() {
+                kmlLayers[layerName].markers = [];
+                markerDatabase = markerDatabase.filter(item => item.layerName !== layerName);
+                runLayer = omnivore.kml(fileInfo.url, null, buildGeoJsonFeatureHandler(layerName));
+                runLayer.on('ready', function() {
+                    refreshVisibleMarkers();
+                });
+                runLayer.on('error', kmlFailed);
+            });
+            function kmlFailed() {
                 console.warn('Could not load KML file:', fileInfo.url);
                 showToast('File ' + layerName + '.kml not found. Check that the name in list.txt matches the file in the Maps folder', 'warn');
 
@@ -2312,7 +2325,7 @@
                     setPref('selectedLayer', null);
                 }
                 refreshLayerOptions();
-            });
+            }
         }
 
         const toastStack = document.getElementById('toastStack');
