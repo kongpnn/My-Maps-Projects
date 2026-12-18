@@ -701,49 +701,64 @@
             height: 44px !important;
         }
 
-        .copy-gmaps-btn {
+        .pin-actions {
+            flex: 0 0 auto;
+            position: sticky;
+            bottom: 0;
+            display: flex;
+            gap: 6px;
             margin-top: 8px;
-            flex: 0 0 auto;
-            position: sticky;
-            bottom: 0;
-            padding: 10px;
-            background-color: #ffffff;
-            color: #202124;
-            border: 1px solid #c9ccd1;
-            border-radius: 4px;
-            cursor: pointer;
-            font-size: 13px;
-            font-weight: 500;
-            width: 100%;
+            background: #ffffff;
         }
 
-        .copy-gmaps-btn:hover {
-            background-color: #f1f3f4;
-        }
-
-        .streetview-btn {
-            margin-top: 6px;
-            flex: 0 0 auto;
-            position: sticky;
-            bottom: 0;
-            display: block;
+        .pin-action-btn {
+            flex: 1 1 0;
+            min-width: 0;
+            min-height: 44px;
             box-sizing: border-box;
-            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 3px;
+            padding: 6px 2px;
             background-color: #ffffff;
             color: #202124;
             border: 1px solid #c9ccd1;
-            border-radius: 4px;
+            border-radius: 6px;
             cursor: pointer;
-            font-size: 13px;
+            font: inherit;
+            font-size: 12px;
             font-weight: 500;
-            width: 100%;
+            line-height: 1.15;
             text-align: center;
             text-decoration: none;
+            white-space: nowrap;
         }
 
-        .streetview-btn:hover {
-            background-color: #f1f3f4;
+        .pin-action-btn svg {
+            width: 18px;
+            height: 18px;
+            flex: 0 0 auto;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
         }
+
+        .pin-action-btn:hover { background-color: #f1f3f4; }
+
+        .pin-action-btn.navigate-btn {
+            background-color: #1a73e8;
+            border-color: #1a73e8;
+            color: #ffffff;
+        }
+
+        .pin-action-btn.navigate-btn:hover { background-color: #1765cc; }
+
+        .leaflet-popup-content a.pin-action-btn { color: #202124; }
+        .leaflet-popup-content a.pin-action-btn.navigate-btn { color: #ffffff; }
 
         /* popup details */
         .pin-popup {
@@ -1013,10 +1028,10 @@
                 <div class="fixed-search-bar" id="searchBar">
                     <span class="bar-layer" id="barLayer" aria-hidden="true"></span>
                     <span class="bar-divider"></span>
-                    <input type="text" id="searchInput" placeholder="เช่น 80.800" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" inputmode="search">
+                    <input type="text" id="searchInput" placeholder="e.g. 80.800" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" inputmode="search">
                     <span class="search-count" id="searchCount">0</span>
-                    <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="ล้างคำค้นหา">&times;</button>
-                    <button type="button" class="go-search-btn" id="goSearchBtn" aria-label="ไปที่หมุดนี้" title="ไปที่หมุดนี้">
+                    <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Clear search">&times;</button>
+                    <button type="button" class="go-search-btn" id="goSearchBtn" aria-label="Go to this pin" title="Go to this pin">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
                             <circle cx="11" cy="11" r="7"></circle>
                             <line x1="16.2" y1="16.2" x2="21" y2="21"></line>
@@ -1167,7 +1182,7 @@
             const closeBtn = document.createElement('button');
             closeBtn.type = 'button';
             closeBtn.className = 'layers-close-btn';
-            closeBtn.textContent = 'ปิด \u2715';
+            closeBtn.textContent = 'Close \u2715';
             closeBtn.onclick = function(e) {
                 e.preventDefault();
                 e.stopPropagation();
@@ -1192,7 +1207,7 @@
             const addBtn = document.createElement('button');
             addBtn.type = 'button';
             addBtn.className = 'add-layer-btn';
-            addBtn.textContent = '+ เพิ่มเลเยอร์ (.kml)';
+            addBtn.textContent = '+ Add layer (.kml)';
             addBtn.onclick = function(e) {
                 e.stopPropagation();
                 document.getElementById('kmlFileInput').click();
@@ -1209,7 +1224,7 @@
                 const container = L.DomUtil.create('div', 'leaflet-bar');
                 const zoomInBtn = L.DomUtil.create('a', 'custom-zoom-btn', container);
                 zoomInBtn.href = '#';
-                zoomInBtn.title = 'ซูมเข้า';
+                zoomInBtn.title = 'Zoom in';
                 zoomInBtn.innerHTML = '+';
                 zoomInBtn.onclick = function(e) {
                     e.preventDefault();
@@ -1218,7 +1233,7 @@
 
                 const zoomOutBtn = L.DomUtil.create('a', 'custom-zoom-btn', container);
                 zoomOutBtn.href = '#';
-                zoomOutBtn.title = 'ซูมออก';
+                zoomOutBtn.title = 'Zoom out';
                 zoomOutBtn.innerHTML = '-';
                 zoomOutBtn.onclick = function(e) {
                     e.preventDefault();
@@ -1239,7 +1254,7 @@
         const locateBtn = document.createElement('a');
         locateBtn.href = '#';
         locateBtn.className = 'custom-zoom-btn locate-btn';
-        locateBtn.title = 'ตำแหน่งปัจจุบัน';
+        locateBtn.title = 'My location';
         locateBtn.innerHTML = '&#9678;';
         locateBox.appendChild(locateBtn);
         L.DomEvent.disableClickPropagation(locateBox);
@@ -1269,7 +1284,7 @@
             }
 
             if (!navigator.geolocation) {
-                alert('เบราว์เซอร์นี้ไม่รองรับการระบุตำแหน่ง');
+                alert('This browser does not support location');
                 return;
             }
 
@@ -1330,10 +1345,10 @@
         }
 
         function onGeoError(err) {
-            let msg = 'ไม่สามารถอ่านตำแหน่งได้';
-            if (err && err.code === 1) msg = 'ไม่ได้รับอนุญาตให้เข้าถึงตำแหน่ง กรุณาอนุญาตในเบราว์เซอร์';
-            else if (err && err.code === 2) msg = 'หาสัญญาณตำแหน่งไม่เจอ ลองใหม่อีกครั้ง';
-            else if (err && err.code === 3) msg = 'อ่านตำแหน่งนานเกินไป ลองใหม่อีกครั้ง';
+            let msg = 'Could not read your location';
+            if (err && err.code === 1) msg = 'Location access was denied. Please allow it in your browser';
+            else if (err && err.code === 2) msg = 'No location signal found. Please try again';
+            else if (err && err.code === 3) msg = 'Reading your location took too long. Please try again';
             alert(msg);
             stopLocate();
         }
@@ -1350,7 +1365,7 @@
         const clusterBox = document.createElement('div');
         clusterBox.className = 'cluster-controls-box';
         clusterBox.innerHTML = `
-            <button type="button" class="cluster-btn" id="clusterBtn" title="ระยะรวมหมุด">
+            <button type="button" class="cluster-btn" id="clusterBtn" title="Pin grouping distance">
                 <svg viewBox="0 0 24 24" fill="currentColor">
                     <circle cx="8" cy="9" r="3"></circle>
                     <circle cx="16" cy="8" r="2.2"></circle>
@@ -1359,7 +1374,7 @@
                 <span id="cluster-radius-value">80</span>
             </button>
             <div class="cluster-popover" id="clusterPopover">
-                <div class="cluster-popover-title">ระยะรวมหมุด</div>
+                <div class="cluster-popover-title">Pin grouping distance</div>
                 <input type="range" id="cluster-radius" min="5" max="150" step="5" value="80">
             </div>
         `;
@@ -1394,7 +1409,7 @@
         function setControlsHidden(hidden) {
             document.body.classList.toggle('controls-hidden', hidden);
             controlsToggleBtn.classList.toggle('is-on', !hidden);
-            controlsToggleBtn.title = hidden ? 'แสดงเครื่องมือ' : 'ซ่อนเครื่องมือ';
+            controlsToggleBtn.title = hidden ? 'Show tools' : 'Hide tools';
             setPref('controlsHidden', hidden);
             setTimeout(() => map.invalidateSize({ pan: false }), 320);
         }
@@ -1456,7 +1471,7 @@
             const url = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
             if (navigator.clipboard && navigator.clipboard.writeText) {
                 navigator.clipboard.writeText(url).then(() => {
-                    alert('คัดลอกลิงก์ Google Maps แล้ว:\n' + url);
+                    alert('Google Maps link copied:\n' + url);
                 }).catch(() => {
                     fallbackCopyText(url);
                 });
@@ -1472,7 +1487,7 @@
             tempInput.select();
             document.execCommand('copy');
             document.body.removeChild(tempInput);
-            alert('คัดลอกลิงก์ Google Maps แล้ว:\n' + text);
+            alert('Google Maps link copied:\n' + text);
         }
 
         /* ---------------- pin details ---------------- */
@@ -1546,19 +1561,28 @@
                         <small>${lat.toFixed(6)}, ${lng.toFixed(6)}</small>
                     </div>
                     <div class="pin-popup-body">
-                        ${detail || '<div class="pin-detail-empty">ไม่มีรายละเอียดเพิ่มเติมในไฟล์ KML</div>'}
+                        ${detail || '<div class="pin-detail-empty">No extra details in the KML file</div>'}
                     </div>
-                    <button type="button" class="copy-gmaps-btn" onclick="copyGoogleMapsLink(${lat}, ${lng})">
-                        คัดลอกลิงก์ Google Maps
-                    </button>
-                    <a class="streetview-btn" target="_blank" rel="noopener noreferrer"
-                       href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}">
-                        เปิด Street View
-                    </a>
+                    <div class="pin-actions">
+                        <button type="button" class="pin-action-btn copy-gmaps-btn" onclick="copyGoogleMapsLink(${lat}, ${lng})" title="Copy Google Maps link">
+                            <svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>
+                            <span>Copy link</span>
+                        </button>
+                        <a class="pin-action-btn streetview-btn" target="_blank" rel="noopener noreferrer" title="Open Street View"
+                           href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}">
+                            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M9 21v-6H7.5v-4.5A2.5 2.5 0 0 1 10 8h4a2.5 2.5 0 0 1 2.5 2.5V15H15v6z"/></svg>
+                            <span>Street View</span>
+                        </a>
+                        <a class="pin-action-btn navigate-btn" target="_blank" rel="noopener noreferrer" title="Start navigation in Google Maps"
+                           href="https://www.google.com/maps/dir/?api=1&destination=${lat},${lng}&travelmode=driving">
+                            <svg viewBox="0 0 24 24"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+                            <span>Navigate</span>
+                        </a>
+                    </div>
                 </div>
             `;
 
-            layer.bindPopup(content, { maxWidth: 300, minWidth: 180, autoPan: true, closeButton: true });
+            layer.bindPopup(content, { maxWidth: 300, minWidth: 260, autoPan: true, closeButton: true });
 
             // tap the pin or its label once to show the details, tap again to hide them
             layer.off('click');
@@ -1600,7 +1624,7 @@
 
         /* ---------------- the left wheel: which project / road ---------------- */
         // null means "every project", and it always sits at the top of the wheel
-        const ALL_LAYERS = 'ทั้งหมด';
+        const ALL_LAYERS = 'All';
         let layerOptions = [ALL_LAYERS];
         let layerIndex = 0;
         let layerRowPool = {};
@@ -1629,8 +1653,8 @@
             // wheel and CSS hides this text; collapsed, it names the file
             barLayer.textContent = selectedLayer || ALL_LAYERS;
             searchInput.placeholder = selectedLayer
-                ? 'เลื่อนดูทั้งไฟล์ หรือพิมพ์ เช่น 80.800'
-                : 'เช่น A13 6.7';
+                ? 'Scroll the whole file, or type e.g. 80.800'
+                : 'e.g. A13 6.7';
         }
 
         function renderLayerReel() {
@@ -1921,7 +1945,7 @@
             if (selectedLayer && q.nums.length === 0 && words.length === 0) {
                 list.unshift({
                     __none: true,
-                    name: '— ไม่เลือกหมุด —',
+                    name: '— No pin selected —',
                     layerName: selectedLayer,
                     layerKey: '',
                     layerPrefix: '',
@@ -2086,7 +2110,7 @@
                 if (!emptyNote) {
                     emptyNote = document.createElement('div');
                     emptyNote.className = 'reel-empty';
-                    emptyNote.textContent = 'ไม่พบหมุดที่ตรงกับคำค้นหา';
+                    emptyNote.textContent = 'No pins match your search';
                     reelContainer.appendChild(emptyNote);
                 }
             } else if (emptyNote) {
@@ -2271,8 +2295,8 @@
                 refreshVisibleMarkers();
             });
             runLayer.on('error', function() {
-                console.warn('ไม่สามารถโหลดไฟล์ KML ได้:', fileInfo.url);
-                showToast('หาไฟล์ ' + layerName + '.kml ไม่เจอ ตรวจชื่อใน list.txt กับในโฟลเดอร์ Maps ให้ตรงกัน', 'warn');
+                console.warn('Could not load KML file:', fileInfo.url);
+                showToast('File ' + layerName + '.kml not found. Check that the name in list.txt matches the file in the Maps folder', 'warn');
 
                 // drop the entry so an empty project does not sit in the wheel
                 delete kmlLayers[layerName];
@@ -2351,7 +2375,7 @@
 
                 return kmlItems.length > 0 ? kmlItems : FALLBACK_KML_FILES;
             } catch (err) {
-                console.warn("ดึงรายชื่อจาก GitHub API ไม่สำเร็จ ใช้รายการสำรองแทน:", err);
+                console.warn("Could not get the file list from the GitHub API, using the backup list instead:", err);
                 return FALLBACK_KML_FILES;
             }
         }
