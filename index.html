@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Leaflet Map Complete</title>
+    <title>Map</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" />
@@ -707,17 +707,42 @@
             position: sticky;
             bottom: 0;
             padding: 10px;
-            background-color: #1a73e8;
-            color: #fff;
-            border: none;
+            background-color: #ffffff;
+            color: #202124;
+            border: 1px solid #c9ccd1;
             border-radius: 4px;
             cursor: pointer;
-            font-size: 12px;
+            font-size: 13px;
+            font-weight: 500;
             width: 100%;
         }
 
         .copy-gmaps-btn:hover {
-            background-color: #1558b0;
+            background-color: #f1f3f4;
+        }
+
+        .streetview-btn {
+            margin-top: 6px;
+            flex: 0 0 auto;
+            position: sticky;
+            bottom: 0;
+            display: block;
+            box-sizing: border-box;
+            padding: 10px;
+            background-color: #ffffff;
+            color: #202124;
+            border: 1px solid #c9ccd1;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            width: 100%;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        .streetview-btn:hover {
+            background-color: #f1f3f4;
         }
 
         /* popup details */
@@ -970,7 +995,7 @@
 <body>
 
     <div id="map"></div>
-    <div id="zoom-indicator">Zoom: 8</div>
+    <div id="zoom-indicator">Zoom 8</div>
 
     <div class="top-center-wrapper">
         <div class="custom-controls">
@@ -1106,7 +1131,7 @@
 
         const zoomIndicator = document.getElementById('zoom-indicator');
         function updateZoomIndicator() {
-            zoomIndicator.textContent = "Zoom: " + map.getZoom();
+            zoomIndicator.textContent = "Zoom " + map.getZoom();
         }
         map.on('zoomend', updateZoomIndicator);
 
@@ -1124,10 +1149,10 @@
         updateLabelVisibility();
 
         var baseMaps = {
-            "Satellite (Esri)": esriSatellite,
-            "Luchtfoto NL (PDOK)": pdokLuchtfoto,
-            "Kaart NL (PDOK)": pdokKaart,
-            "OpenStreetMap": openStreetMap
+            "Satellite photo": esriSatellite,
+            "Photo from above (NL)": pdokLuchtfoto,
+            "Street map (NL)": pdokKaart,
+            "Street map (world)": openStreetMap
         };
 
         const layersControl = L.control.layers(baseMaps, null, { position: 'bottomright' }).addTo(map);
@@ -1156,7 +1181,7 @@
 
             const title = document.createElement('div');
             title.className = 'leaflet-layers-kml-title';
-            title.textContent = 'Filter Layers';
+            title.textContent = 'Show or hide pins';
             kmlSection.appendChild(title);
 
             layersControlKmlList.style.display = 'flex';
@@ -1524,8 +1549,12 @@
                         ${detail || '<div class="pin-detail-empty">ไม่มีรายละเอียดเพิ่มเติมในไฟล์ KML</div>'}
                     </div>
                     <button type="button" class="copy-gmaps-btn" onclick="copyGoogleMapsLink(${lat}, ${lng})">
-                        คัดลอกไป Google Maps
+                        คัดลอกลิงก์ Google Maps
                     </button>
+                    <a class="streetview-btn" target="_blank" rel="noopener noreferrer"
+                       href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${lat},${lng}">
+                        เปิด Street View
+                    </a>
                 </div>
             `;
 
@@ -2854,5 +2883,6 @@
             }
         });
     </script>
+
 </body>
 </html>
