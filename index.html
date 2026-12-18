@@ -978,6 +978,27 @@
 
         /* the pin that is in the search box keeps a red frame for as long as
            it stays there, so you can always see which one it is */
+        /* postcode areas overlay (off by default, loaded only when ticked) */
+        .pc-label {
+            background: rgba(255, 255, 255, 0.88);
+            border: 1.5px solid #7c3aed;
+            border-radius: 4px;
+            box-shadow: none;
+            color: #3b0764;
+            font-weight: 800;
+            font-size: 12px;
+            padding: 1px 6px;
+            font-variant-numeric: tabular-nums;
+            pointer-events: none;
+        }
+        .pc-label:before { display: none; }
+        .pc-loading {
+            position: absolute; left: 50%; bottom: 28px; transform: translateX(-50%);
+            z-index: 1000; background: #3b0764; color: #fff; font-size: 13px; font-weight: 600;
+            padding: 7px 14px; border-radius: 999px; display: none; pointer-events: none;
+        }
+        .pc-loading.is-on { display: block; }
+
         .selected-marker {
             outline: 3px solid #ff0000 !important;
             outline-offset: 1px;
@@ -2921,6 +2942,167 @@
                 clusterBtn.classList.remove('is-on');
             }
         });
+        // ---------- postcode areas (PC4, CBS via PDOK) ----------
+        // An overlay in the layer menu. Nothing is downloaded until it is ticked.
+        // Like the pin clusters, zoomed out it shows the big areas ("2-"), and
+        // zooming in splits them: "26-", "261-" and finally the full "2616".
+        // The files are made by tools/build_postcode_layers.py; the 4-digit
+        // areas come in pieces, and only the pieces on screen are downloaded.
+        const POSTCODE_FOLDER = 'Postcode';
+        const POSTCODE_LEVELS = [
+            { digits: 1, minZoom: 0 },
+            { digits: 2, minZoom: 9 },
+            { digits: 3, minZoom: 11 },
+            { digits: 4, minZoom: 13 }
+        ];
+        const postcodeCache = {};      // file name -> promise of GeoJSON
+        const postcodeRenderer = L.canvas({ padding: 0.3 });
+        const postcodeLayer = L.layerGroup();
+        const postcodeShapes = L.layerGroup().addTo(postcodeLayer);
+        const postcodeLabels = L.layerGroup().addTo(postcodeLayer);
+        let postcodeShownDigits = 0;
+        let postcodeShown = {};        // file name -> { geo, layer } on the map now
+        let postcodeRun = 0;
+
+        const pcLoadingEl = document.createElement('div');
+        pcLoadingEl.className = 'pc-loading';
+        pcLoadingEl.textContent = 'Loading postcode areas…';
+        map.getContainer().appendChild(pcLoadingEl);
+
+        function postcodeDigitsForZoom(z) {
+            let d = 1;
+            POSTCODE_LEVELS.forEach(l => { if (z >= l.minZoom) d = l.digits; });
+            return d;
+        }
+
+        function postcodeText(code, digits) {
+            return digits < 4 ? code + '-' : code;
+        }
+
+        function loadPostcodeFile(name) {
+            if (!postcodeCache[name]) {
+                postcodeCache[name] = fetch(`${POSTCODE_FOLDER}/${name}`)
+                    .then(r => {
+                        if (!r.ok) throw new Error('HTTP ' + r.status);
+                        return r.json();
+                    })
+                    .catch(err => {
+                        delete postcodeCache[name];
+                        throw err;
+                    });
+            }
+            return postcodeCache[name];
+        }
+
+        // which files the current zoom and view need: one file per level,
+        // except the 4-digit areas, which come in pieces per first two digits
+        function postcodeFilesNeeded(digits) {
+            if (digits < 4) return Promise.resolve([`pc${digits}.json`]);
+            return loadPostcodeFile('pc4/index.json').then(index => {
+                const view = map.getBounds().pad(0.2);
+                return Object.keys(index)
+                    .filter(prefix => {
+                        const bb = index[prefix];
+                        return view.intersects(L.latLngBounds([bb[1], bb[0]], [bb[3], bb[2]]));
+                    })
+                    .map(prefix => `pc4/${prefix}.json`);
+            });
+        }
+
+        // only the labels inside the screen are drawn, there are ~4000 areas
+        function drawPostcodeLabels() {
+            postcodeLabels.clearLayers();
+            if (!map.hasLayer(postcodeLayer)) return;
+            const view = map.getBounds().pad(0.1);
+            Object.keys(postcodeShown).forEach(name => {
+                postcodeShown[name].geo.features.forEach(f => {
+                    const p = f.properties;
+                    const ll = L.latLng(p.ly, p.lx);
+                    if (!view.contains(ll)) return;
+                    L.tooltip({
+                        permanent: true,
+                        direction: 'center',
+                        className: 'pc-label',
+                        interactive: false
+                    }).setLatLng(ll).setContent(postcodeText(p.pc, postcodeShownDigits)).addTo(postcodeLabels);
+                });
+            });
+        }
+
+        function postcodeStyle(digits) {
+            return {
+                color: '#7c3aed',
+                weight: digits === 4 ? 1.5 : 2.5,
+                opacity: 0.9,
+                fillColor: '#a78bfa',
+                fillOpacity: 0.06
+            };
+        }
+
+        function clearPostcodeShapes() {
+            postcodeShapes.clearLayers();
+            postcodeLabels.clearLayers();
+            postcodeShown = {};
+            postcodeShownDigits = 0;
+        }
+
+        function updatePostcodeLayer() {
+            if (!map.hasLayer(postcodeLayer)) return;
+            const run = ++postcodeRun;
+            const digits = postcodeDigitsForZoom(map.getZoom());
+            const stillCurrent = () => run === postcodeRun && map.hasLayer(postcodeLayer);
+
+            postcodeFilesNeeded(digits).then(names => {
+                if (!stillCurrent()) return;
+                if (digits !== postcodeShownDigits) clearPostcodeShapes();
+                postcodeShownDigits = digits;
+
+                // drop the pieces that went off screen
+                Object.keys(postcodeShown).forEach(name => {
+                    if (names.indexOf(name) < 0) {
+                        postcodeShapes.removeLayer(postcodeShown[name].layer);
+                        delete postcodeShown[name];
+                    }
+                });
+                const missing = names.filter(name => !postcodeShown[name]);
+                if (missing.length === 0) {
+                    drawPostcodeLabels();
+                    return;
+                }
+                pcLoadingEl.classList.add('is-on');
+                return Promise.all(missing.map(name => loadPostcodeFile(name).then(geo => {
+                    if (!stillCurrent() || postcodeShown[name] || postcodeShownDigits !== digits) return;
+                    const layer = L.geoJSON(geo, {
+                        renderer: postcodeRenderer,
+                        interactive: false,
+                        style: postcodeStyle(digits)
+                    }).addTo(postcodeShapes);
+                    postcodeShown[name] = { geo: geo, layer: layer };
+                }))).then(() => {
+                    if (run === postcodeRun) pcLoadingEl.classList.remove('is-on');
+                    if (stillCurrent()) drawPostcodeLabels();
+                });
+            }).catch(err => {
+                pcLoadingEl.classList.remove('is-on');
+                console.warn('Could not load postcode areas:', err);
+                if (typeof showToast === 'function') showToast('Could not load postcode areas', 'warn');
+            });
+        }
+
+        postcodeLayer.on('add', function() {
+            clearPostcodeShapes();
+            updatePostcodeLayer();
+            setPref('postcodeLayer', true);
+        });
+        postcodeLayer.on('remove', function() {
+            postcodeRun++;
+            clearPostcodeShapes();
+            pcLoadingEl.classList.remove('is-on');
+            setPref('postcodeLayer', false);
+        });
+        map.on('zoomend moveend', updatePostcodeLayer);
+        layersControl.addOverlay(postcodeLayer, 'Postcode areas');
+        if (prefs.postcodeLayer === true) postcodeLayer.addTo(map);
     </script>
 
 </body>
